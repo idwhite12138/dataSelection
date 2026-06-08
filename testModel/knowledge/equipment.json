@@ -1,0 +1,98 @@
+[
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "掘进机",
+        "knowledge": "掘进机运行时严禁人员靠近截割头",
+        "risk_level": "high",
+        "reason": "截割头高速旋转可能造成严重伤害"
+    },
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "皮带运输机",
+        "knowledge": "皮带运输机运行时禁止跨越或触碰",
+        "risk_level": "high",
+        "reason": "可能卷入造成伤害"
+    },
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "液压支架",
+        "knowledge": "液压支架操作区域必须保持无人状态",
+        "risk_level": "high",
+        "reason": "支架移动可能挤压人员"
+    },
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "矿车",
+        "knowledge": "矿车运行时人员应保持安全距离",
+        "risk_level": "medium",
+        "reason": "惯性可能导致碰撞事故"
+    },
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "皮带输送机",
+        "knowledge": "皮带输送机运行时严禁清理滚筒附近煤料",
+        "risk_level": "high",
+        "reason": "可能卷入设备"
+    },
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "刮板输送机",
+        "knowledge": "刮板输送机运行期间禁止人员跨越",
+        "risk_level": "high",
+        "reason": "存在夹伤风险"
+    },
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "电机车",
+        "knowledge": "电机车运行时必须鸣笛警示",
+        "risk_level": "medium",
+        "reason": "提醒前方人员避让"
+    },
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "转载机",
+        "knowledge": "转载机运转区域禁止人员停留",
+        "risk_level": "high",
+        "reason": "物料可能飞溅"
+    },
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "采煤机",
+        "knowledge": "采煤机运行时人员不得进入滚筒附近",
+        "risk_level": "high",
+        "reason": "滚筒高速旋转"
+    },
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "液压支架",
+        "knowledge": "液压支架移架前必须确认无人",
+        "risk_level": "high",
+        "reason": "可能挤压人员"
+    },
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "刮板输送机",
+        "knowledge": "采煤工作面刮板机运行时禁止检修",
+        "risk_level": "high",
+        "reason": "存在夹伤风险"
+    },
+    {
+        "category": "equipment",
+        "type": "machine",
+        "entity": "喷雾降尘装置",
+        "knowledge": "采煤时需开启喷雾降尘系统",
+        "risk_level": "medium",
+        "reason": "降低粉尘危害"
+    }
+]

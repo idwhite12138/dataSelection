@@ -1,0 +1,98 @@
+[
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "掘进工作面",
+        "knowledge": "掘进工作面空间狭窄，设备密集，人员活动范围有限",
+        "risk_level": "medium",
+        "reason": "空间受限容易发生碰撞或误操作"
+    },
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "煤矿巷道",
+        "knowledge": "煤矿巷道照明条件通常较差",
+        "risk_level": "medium",
+        "reason": "低照度会影响人员观察与判断"
+    },
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "作业区域",
+        "knowledge": "掘进区域通常存在粉尘浓度较高情况",
+        "risk_level": "high",
+        "reason": "粉尘可能导致爆炸或职业病"
+    },
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "工作面地面",
+        "knowledge": "工作面地面可能存在积水或煤渣",
+        "risk_level": "medium",
+        "reason": "容易造成滑倒风险"
+    },
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "运输巷道",
+        "knowledge": "运输巷道中车辆与人员共用通道",
+        "risk_level": "high",
+        "reason": "容易发生车辆与人员碰撞"
+    },
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "运输线路",
+        "knowledge": "运输线路通常存在噪声较大情况",
+        "risk_level": "medium",
+        "reason": "影响人员对危险信号的感知"
+    },
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "转运点",
+        "knowledge": "转运点物料集中且设备运行频繁",
+        "risk_level": "high",
+        "reason": "人员误入可能造成伤害"
+    },
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "运输工作面地面",
+        "knowledge": "运输区域可能存在散落煤块",
+        "risk_level": "medium",
+        "reason": "增加滑倒或绊倒风险"
+    },
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "采煤工作面",
+        "knowledge": "采煤工作面设备连续运行且人员密集",
+        "risk_level": "high",
+        "reason": "多设备协同增加事故风险"
+    },
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "采煤面顶板",
+        "knowledge": "采煤过程中顶板稳定性可能变化",
+        "risk_level": "high",
+        "reason": "存在冒顶风险"
+    },
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "采煤区域",
+        "knowledge": "采煤区域粉尘浓度较高",
+        "risk_level": "high",
+        "reason": "可能引发爆炸或健康危害"
+    },
+    {
+        "category": "scene",
+        "type": "environment",
+        "entity": "支护区域",
+        "knowledge": "支护区域属于动态危险区域",
+        "risk_level": "high",
+        "reason": "支架移动不可预测"
+    }
+]

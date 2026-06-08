@@ -1,0 +1,10 @@
+先跑compare_three_models.py得出三模型评估结果比较
+然后跑question_with_judge.py得到之后用于生成多个答案的jsonl文件
+之后跑infer.sh 用微调后的模型在不同temperature下重新跑三次答案
+之后跑infer_with_answers.py形成新的compare_answers.jsonl
+之后用getBest.sh得出answers_comparation.jsonl
+之后再用select_best.py来挑选出最优答案
+最后可以用再给最优答案打个分，然后跟之前的比较一下，用compare_score.py
+再用judge_bestanswer.py重新打一下分
+之后可以用compare_score.py来跟之前的结果进行比较
+用answers2sft可以将结果变成蒸馏格式数据（仅筛选分数大于90的）

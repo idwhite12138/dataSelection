@@ -1,0 +1,340 @@
+[
+    {
+        "scene": "采煤",
+        "scene_id": "coal_mining",
+        "rules": [
+            {
+                "rule_id": "CM_R1",
+                "rule_name": "人员靠近运行采煤机",
+                "trigger_conditions": [
+                    "采煤机处于运行状态",
+                    "滚筒存在旋转或机身移动",
+                    "人员靠近采煤机"
+                ],
+                "risk_level": "extremely_high",
+                "risk_type": [
+                    "卷入",
+                    "碰撞",
+                    "飞煤伤害"
+                ],
+                "visual_cues": [
+                    "滚筒转动",
+                    "煤流移动",
+                    "采煤机位移",
+                    "人员贴近设备"
+                ],
+                "safe_conditions": [
+                    "采煤机停机",
+                    "人员处于安全距离外"
+                ],
+                "decision_logic": "运行中的采煤机附近禁止人员停留或接近"
+            },
+            {
+                "rule_id": "CM_R2",
+                "rule_name": "人员跨越刮板输送机",
+                "trigger_conditions": [
+                    "刮板输送机运行",
+                    "人员存在跨越动作"
+                ],
+                "risk_level": "high",
+                "risk_type": [
+                    "跌落",
+                    "卷入链条"
+                ],
+                "visual_cues": [
+                    "输送机运行",
+                    "人员迈步跨越",
+                    "链条运动"
+                ],
+                "safe_conditions": [
+                    "输送机停止运行",
+                    "通过专用过桥通道"
+                ],
+                "decision_logic": "运行中的刮板输送机禁止人员直接跨越"
+            },
+            {
+                "rule_id": "CM_R3",
+                "rule_name": "人员进入支架危险区域",
+                "trigger_conditions": [
+                    "液压支架动作",
+                    "人员位于支架间"
+                ],
+                "risk_level": "extremely_high",
+                "risk_type": [
+                    "挤压",
+                    "顶板伤害"
+                ],
+                "visual_cues": [
+                    "支架移动",
+                    "支架升降",
+                    "人员位于支架区域"
+                ],
+                "safe_conditions": [
+                    "支架停止动作",
+                    "人员撤离危险区域"
+                ],
+                "decision_logic": "液压支架动作期间禁止人员进入支架间"
+            },
+            {
+                "rule_id": "CM_R4",
+                "rule_name": "采煤机停机检修",
+                "trigger_conditions": [
+                    "采煤机停止运行",
+                    "人员携带工具接近设备"
+                ],
+                "risk_level": "normal_operation",
+                "risk_type": [],
+                "visual_cues": [
+                    "设备静止",
+                    "检修工具",
+                    "人员检查设备"
+                ],
+                "safe_conditions": [
+                    "已断电停机",
+                    "存在检修行为"
+                ],
+                "decision_logic": "停机检修属于正常作业行为，不应误判为危险"
+            }
+        ]
+    },
+    {
+        "scene": "主运巷道",
+        "scene_id": "main_belt_transport",
+        "rules": [
+            {
+                "rule_id": "MB_R1",
+                "rule_name": "人员跨越运行皮带",
+                "trigger_conditions": [
+                    "皮带处于运行状态",
+                    "人员跨越皮带"
+                ],
+                "risk_level": "extremely_high",
+                "risk_type": [
+                    "卷入",
+                    "跌落"
+                ],
+                "visual_cues": [
+                    "皮带运动",
+                    "人员跨越动作",
+                    "煤流移动"
+                ],
+                "safe_conditions": [
+                    "皮带停止运行",
+                    "使用过桥通道"
+                ],
+                "decision_logic": "运行中的皮带禁止人员直接跨越"
+            },
+            {
+                "rule_id": "MB_R2",
+                "rule_name": "人员靠近滚筒",
+                "trigger_conditions": [
+                    "滚筒处于旋转状态",
+                    "人员近距离停留"
+                ],
+                "risk_level": "extremely_high",
+                "risk_type": [
+                    "卷入",
+                    "机械伤害"
+                ],
+                "visual_cues": [
+                    "滚筒旋转",
+                    "人员靠近滚筒",
+                    "皮带运行"
+                ],
+                "safe_conditions": [
+                    "滚筒停止",
+                    "存在防护装置"
+                ],
+                "decision_logic": "运行滚筒附近禁止人员长时间停留"
+            },
+            {
+                "rule_id": "MB_R3",
+                "rule_name": "皮带停机检修",
+                "trigger_conditions": [
+                    "皮带停止运行",
+                    "人员进行检修作业"
+                ],
+                "risk_level": "normal_operation",
+                "risk_type": [],
+                "visual_cues": [
+                    "皮带静止",
+                    "人员检修",
+                    "工具设备"
+                ],
+                "safe_conditions": [
+                    "已停机断电",
+                    "检修流程规范"
+                ],
+                "decision_logic": "停机检修属于正常维护行为"
+            }
+        ]
+    },
+    {
+        "scene": "掘进",
+        "scene_id": "roadway_excavation",
+        "rules": [
+            {
+                "rule_id": "RE_R1",
+                "rule_name": "人员靠近运行掘进机",
+                "trigger_conditions": [
+                    "掘进机处于运行状态",
+                    "截割头存在旋转或摆动",
+                    "人员靠近掘进机"
+                ],
+                "risk_level": "extremely_high",
+                "risk_type": [
+                    "卷入",
+                    "碰撞",
+                    "飞石伤害"
+                ],
+                "visual_cues": [
+                    "截割头旋转",
+                    "煤岩掉落",
+                    "掘进机移动",
+                    "人员靠近设备"
+                ],
+                "safe_conditions": [
+                    "掘进机停机",
+                    "人员位于安全区域"
+                ],
+                "decision_logic": "运行中的掘进机附近禁止人员停留或靠近"
+            },
+            {
+                "rule_id": "RE_R2",
+                "rule_name": "人员进入截割区域",
+                "trigger_conditions": [
+                    "截割头正在工作",
+                    "人员进入截割臂活动范围"
+                ],
+                "risk_level": "extremely_high",
+                "risk_type": [
+                    "机械伤害",
+                    "飞石打击",
+                    "卷入"
+                ],
+                "visual_cues": [
+                    "截割臂摆动",
+                    "煤岩飞溅",
+                    "人员位于迎头区域"
+                ],
+                "safe_conditions": [
+                    "截割头停止",
+                    "人员撤离危险区域"
+                ],
+                "decision_logic": "截割头工作期间禁止人员进入截割危险区域"
+            },
+            {
+                "rule_id": "RE_R3",
+                "rule_name": "空顶作业",
+                "trigger_conditions": [
+                    "顶板未支护",
+                    "人员在迎头区域停留或作业"
+                ],
+                "risk_level": "extremely_high",
+                "risk_type": [
+                    "冒顶",
+                    "顶板坍塌"
+                ],
+                "visual_cues": [
+                    "裸露顶板",
+                    "缺少支护",
+                    "人员位于迎头"
+                ],
+                "safe_conditions": [
+                    "支护完成",
+                    "人员撤离空顶区域"
+                ],
+                "decision_logic": "未完成支护前禁止人员在空顶区域作业"
+            },
+            {
+                "rule_id": "RE_R4",
+                "rule_name": "锚杆钻机作业人员站位异常",
+                "trigger_conditions": [
+                    "锚杆钻机运行",
+                    "人员站位靠近钻杆或运动机构"
+                ],
+                "risk_level": "high",
+                "risk_type": [
+                    "机械碰撞",
+                    "钻杆伤害"
+                ],
+                "visual_cues": [
+                    "钻杆旋转",
+                    "人员贴近钻机",
+                    "机械臂运动"
+                ],
+                "safe_conditions": [
+                    "人员位于安全操作区域"
+                ],
+                "decision_logic": "锚杆钻机运行时人员需保持安全站位"
+            },
+            {
+                "rule_id": "RE_R5",
+                "rule_name": "人员跨越运行转载机",
+                "trigger_conditions": [
+                    "转载机运行",
+                    "人员存在跨越行为"
+                ],
+                "risk_level": "high",
+                "risk_type": [
+                    "跌落",
+                    "卷入"
+                ],
+                "visual_cues": [
+                    "转载机运行",
+                    "链条运动",
+                    "人员跨越设备"
+                ],
+                "safe_conditions": [
+                    "转载机停止",
+                    "使用安全通道"
+                ],
+                "decision_logic": "运行中的转载机禁止人员直接跨越"
+            },
+            {
+                "rule_id": "RE_R6",
+                "rule_name": "掘进机停机检修",
+                "trigger_conditions": [
+                    "掘进机停止运行",
+                    "人员携带工具检查设备"
+                ],
+                "risk_level": "normal_operation",
+                "risk_type": [],
+                "visual_cues": [
+                    "设备静止",
+                    "检修工具",
+                    "人员检查设备"
+                ],
+                "safe_conditions": [
+                    "设备断电停机",
+                    "存在规范检修行为"
+                ],
+                "decision_logic": "停机检修属于正常作业行为，不应误判为危险"
+            },
+            {
+                "rule_id": "RE_R7",
+                "rule_name": "迎头区域多人聚集",
+                "trigger_conditions": [
+                    "迎头区域多人同时停留",
+                    "设备仍处于运行或待运行状态"
+                ],
+                "risk_level": "medium_high",
+                "risk_type": [
+                    "碰撞",
+                    "逃生受阻",
+                    "误操作"
+                ],
+                "visual_cues": [
+                    "多人聚集",
+                    "空间狭窄",
+                    "设备邻近"
+                ],
+                "safe_conditions": [
+                    "人员分散作业",
+                    "设备停机"
+                ],
+                "decision_logic": "狭窄迎头区域多人聚集会增加作业风险"
+            }
+        ]
+    }
+]

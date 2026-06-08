@@ -1,0 +1,42 @@
+[
+    {
+        "category": "behavior",
+        "type": "safe",
+        "entity": "停机检修摘帽",
+        "knowledge": "设备完全停机并完成挂牌上锁后，检修人员在确认无坠物风险情况下可短时调整安全帽或摘下进行精细操作",
+        "risk_level": "low",
+        "reason": "避免影响检修视野与操作精度"
+    },
+    {
+        "category": "behavior",
+        "type": "safe",
+        "entity": "巡检人员短暂停留",
+        "knowledge": "巡检或管理人员在安全确认后可在非作业位置短暂停留观察设备运行状态",
+        "risk_level": "low",
+        "reason": "用于设备运行检查与安全巡查"
+    },
+    {
+        "category": "behavior",
+        "type": "safe",
+        "entity": "协同作业站位",
+        "knowledge": "多人协同安装或检修时，经统一指挥可在设备附近短时集中作业",
+        "risk_level": "medium",
+        "reason": "完成协同操作需要"
+    },
+    {
+        "category": "behavior",
+        "type": "safe",
+        "entity": "运输暂停通行",
+        "knowledge": "运输设备停止运行并确认闭锁后，人员可临时进入运输线路进行检查或通过",
+        "risk_level": "low",
+        "reason": "设备无运动风险"
+    },
+    {
+        "category": "behavior",
+        "type": "safe",
+        "entity": "防护装备视觉遮挡",
+        "knowledge": "井下低照度或遮挡环境中，防护装备可能因光线或角度无法清晰识别，应结合行为综合判断",
+        "risk_level": "low",
+        "reason": "视觉条件受限"
+    }
+]

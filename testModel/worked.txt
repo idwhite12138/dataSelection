@@ -1,0 +1,6 @@
+带规则的测试题：/disk_10T/projects/mllm/data/data_0129/test/jsonl/video_pidai_rule_prompt.jsonl
+不带规则的测试题：/disk_10T/projects/mllm/data/data_0129/test/jsonl/video_pidai_noanswer.jsonl
+上述两个测试题的未微调版本qwen3.5-27B回答：/disk_10T/projects/mllm/data/data_0129/test/jsonl/qwen35_27B_infer
+蒸馏数据仅问题：/disk_10T/projects/mllm/data/data_0317/accurate/ori/video_juejin_noanswer.jsonl
+仅不安全行为识别带系统提示词的蒸馏数据：/disk_10T/projects/mllm/data/data_0317/accurate/ori/sysprompt_video_juejin_train.jsonl
+仅问题的蒸馏数据刘曦微调版本qwen3.5-27B回答的答案：/disk_10T/projects/mllm/data/data_0317/accurate/qwen3_5_27B/answer_video_caimei.jsonl

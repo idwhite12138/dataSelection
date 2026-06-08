@@ -1,0 +1,2937 @@
+nohup: ignoring input
+bash: /disk_10T/conda/envs/qwen3.5/lib/libtinfo.so.6: no version information available (required by bash)
+/disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.4.3)/charset_normalizer (3.4.7) doesn't match a supported version!
+  warnings.warn(
+run sh: `/disk_10T/conda/envs/qwen3.5/bin/python3.12 /disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/swift/cli/infer.py --model /disk_10T/projects/mllm/models/pretrained/Qwen3.5-27B --infer_backend vllm --vllm_tensor_parallel_size 2 --val_dataset /disk_10T/projects/mllm/data/data_0317/accurate/paper/qwen3.5-27B/judge_video_pidai.jsonl --max_batch_size 2 --max_new_tokens 256 --temperature 0 --result_path /disk_10T/projects/mllm/data/data_0317/accurate/paper/judge/score_qwen3.5-27B_video_pidai.jsonl --enable_thinking false`
+/disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.4.3)/charset_normalizer (3.4.7) doesn't match a supported version!
+  warnings.warn(
+[INFO:swift] Successfully registered `/disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/swift/dataset/data/dataset_info.json`.
+[INFO:swift] rank: -1, local_rank: -1, world_size: 1, local_world_size: 1
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[INFO:swift] Setting torch_dtype: torch.bfloat16
+[INFO:swift] Because len(args.val_dataset) > 0, setting split_dataset_ratio: 0.0
+[INFO:swift] Setting args.eval_human: False
+[INFO:swift] Setting args.lazy_tokenize: True
+[INFO:swift] args: InferArguments(use_ray=False, ray_exp_name=None, device_groups=None, model='/disk_10T/projects/mllm/models/pretrained/Qwen3.5-27B', model_type='qwen3_5', model_revision=None, task_type='causal_lm', torch_dtype=torch.bfloat16, attn_impl=None, experts_impl=None, new_special_tokens=[], num_labels=None, problem_type=None, rope_scaling=None, device_map=None, max_memory={}, max_model_len=None, local_repo_path=None, init_strategy=None, template='qwen3_5', system=None, max_length=262144, truncation_strategy='delete', max_pixels=None, agent_template=None, norm_bbox=None, use_chat_template=True, padding_side='right', padding_free=False, loss_scale='default', sequence_parallel_size=1, template_backend='swift', response_prefix=None, enable_thinking=False, add_non_thinking_prefix=True, dataset=[], val_dataset=['/disk_10T/projects/mllm/data/data_0317/accurate/paper/qwen3.5-27B/judge_video_pidai.jsonl'], cached_dataset=[], cached_val_dataset=[], split_dataset_ratio=0.0, data_seed=42, dataset_num_proc=1, load_from_cache_file=False, dataset_shuffle=True, val_dataset_shuffle=False, streaming=False, interleave_prob=None, stopping_strategy='first_exhausted', shuffle_buffer_size=1000, download_mode='reuse_dataset_if_exists', columns={}, strict=False, remove_unused_columns=True, disable_auto_column_mapping=False, model_name=None, model_author=None, custom_dataset_info=[], quant_method=None, quant_bits=None, hqq_axis=None, bnb_4bit_compute_dtype=torch.bfloat16, bnb_4bit_quant_type='nf4', bnb_4bit_use_double_quant=True, bnb_4bit_quant_storage=None, max_new_tokens=256, temperature=0.0, top_k=None, top_p=None, repetition_penalty=None, num_beams=1, stream=False, stop_words=[], logprobs=False, top_logprobs=None, structured_outputs_regex=None, tuner_backend='peft', tuner_type='lora', adapters=[], external_plugins=[], custom_register_path=[], seed=42, model_kwargs={}, enable_npu_model_patch=True, load_args=True, load_data_args=False, packing=False, packing_length=None, packing_num_proc=1, lazy_tokenize=True, use_hf=False, hub_token=None, ddp_timeout=18000000, ddp_backend=None, ignore_args_error=False, use_swift_lora=False, vllm_gpu_memory_utilization=0.9, vllm_tensor_parallel_size=2, vllm_pipeline_parallel_size=1, vllm_enable_expert_parallel=False, vllm_max_num_seqs=256, vllm_max_model_len=None, vllm_disable_custom_all_reduce=True, vllm_enforce_eager=False, vllm_limit_mm_per_prompt=None, vllm_max_lora_rank=16, vllm_enable_prefix_caching=None, vllm_use_async_engine=False, vllm_quantization=None, vllm_reasoning_parser=None, vllm_disable_cascade_attn=False, vllm_mm_processor_cache_gb=None, vllm_speculative_config=None, vllm_engine_kwargs={}, vllm_data_parallel_size=1, sglang_tp_size=1, sglang_pp_size=1, sglang_dp_size=1, sglang_ep_size=1, sglang_enable_ep_moe=False, sglang_mem_fraction_static=None, sglang_context_length=None, sglang_disable_cuda_graph=False, sglang_quantization=None, sglang_kv_cache_dtype='auto', sglang_enable_dp_attention=False, sglang_disable_custom_all_reduce=True, sglang_speculative_algorithm=None, sglang_speculative_num_steps=None, sglang_speculative_eagle_topk=None, sglang_speculative_num_draft_tokens=None, lmdeploy_tp=1, lmdeploy_session_len=None, lmdeploy_cache_max_entry_count=0.8, lmdeploy_quant_policy=0, lmdeploy_vision_batch_size=1, merge_lora=False, safe_serialization=True, max_shard_size='5GB', infer_backend='vllm', result_path='/disk_10T/projects/mllm/data/data_0317/accurate/paper/judge/score_qwen3.5-27B_video_pidai.jsonl', write_batch_size=1000, metric=None, max_batch_size=2, val_dataset_sample=None, reranker_use_activation=True)
+[INFO:swift] Global seed set to 42
+[INFO:swift] Setting max_ratio: 200. You can adjust this hyperparameter through the environment variable: `MAX_RATIO`.
+[INFO:swift] Setting frame_factor: 2. You can adjust this hyperparameter through the environment variable: `FRAME_FACTOR`.
+[INFO:swift] Setting fps: 2.0. You can adjust this hyperparameter through the environment variable: `FPS`.
+[INFO:swift] Setting fps_min_frames: 4. You can adjust this hyperparameter through the environment variable: `FPS_MIN_FRAMES`.
+[INFO:swift] Using environment variable `FPS_MAX_FRAMES`, Setting fps_max_frames: 8.
+[INFO:swift] Setting image_max_token_num: 16384. You can adjust this hyperparameter through the environment variable: `IMAGE_MAX_TOKEN_NUM`.
+[INFO:swift] Setting image_min_token_num: 4. You can adjust this hyperparameter through the environment variable: `IMAGE_MIN_TOKEN_NUM`.
+[INFO:swift] Setting spatial_merge_size: 2. You can adjust this hyperparameter through the environment variable: `SPATIAL_MERGE_SIZE`.
+[INFO:swift] Using environment variable `VIDEO_MAX_TOKEN_NUM`, Setting video_max_token_num: 64.
+[INFO:swift] Setting video_min_token_num: 128. You can adjust this hyperparameter through the environment variable: `VIDEO_MIN_TOKEN_NUM`.
+[INFO:swift] default_system: None
+[INFO:swift] max_length: 262144
+[INFO:swift] response_prefix: '<think>\n\n</think>\n\n'
+[INFO:swift] agent_template: qwen3_5
+[INFO:swift] norm_bbox: norm1000
+[INFO:swift] Setting ROOT_IMAGE_DIR: None. You can adjust this hyperparameter through the environment variable: `ROOT_IMAGE_DIR`.
+[INFO:swift] Setting QWENVL_BBOX_FORMAT: legacy. You can adjust this hyperparameter through the environment variable: `QWENVL_BBOX_FORMAT`.
+[transformers] The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+[transformers] `layer_type_validation` is deprecated and will be removed in v5.20. Use `PreTrainedConfig.validate_layer_type` instead
+INFO 05-28 17:32:06 [model.py:533] Resolved architecture: Qwen3_5ForConditionalGeneration
+INFO 05-28 17:32:06 [model.py:1582] Using max model len 262144
+INFO 05-28 17:32:06 [scheduler.py:231] Chunked prefill is enabled with max_num_batched_tokens=2048.
+[transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+INFO 05-28 17:32:06 [config.py:212] Setting attention block size to 784 tokens to ensure that attention page size is >= mamba page size.
+INFO 05-28 17:32:06 [config.py:243] Padding mamba page size by 0.13% to ensure that mamba page size and attention page size are exactly equal.
+INFO 05-28 17:32:06 [vllm.py:754] Asynchronous scheduling is enabled.
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+/disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.4.3)/charset_normalizer (3.4.7) doesn't match a supported version!
+  warnings.warn(
+[INFO:swift] Successfully registered `/disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/swift/dataset/data/dataset_info.json`.
+(EngineCore pid=1307123) INFO 05-28 17:32:17 [core.py:103] Initializing a V1 LLM engine (v0.18.0) with config: model='/disk_10T/projects/mllm/models/pretrained/Qwen3.5-27B', speculative_config=None, tokenizer='/disk_10T/projects/mllm/models/pretrained/Qwen3.5-27B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=262144, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=True, quantization=None, enforce_eager=False, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=42, served_model_name=/disk_10T/projects/mllm/models/pretrained/Qwen3.5-27B, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::kda_attention', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 512, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': True, 'static_all_moe_layers': []}
+(EngineCore pid=1307123) WARNING 05-28 17:32:17 [multiproc_executor.py:997] Reducing Torch parallelism from 64 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+(EngineCore pid=1307123) INFO 05-28 17:32:17 [multiproc_executor.py:134] DP group leader: node_rank=0, node_rank_within_dp=0, master_addr=127.0.0.1, mq_connect_ip=172.16.17.208 (local), world_size=2, local_world_size=2
+/disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.4.3)/charset_normalizer (3.4.7) doesn't match a supported version!
+  warnings.warn(
+/disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.4.3)/charset_normalizer (3.4.7) doesn't match a supported version!
+  warnings.warn(
+[INFO:swift] Successfully registered `/disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/swift/dataset/data/dataset_info.json`.
+[INFO:swift] Successfully registered `/disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/swift/dataset/data/dataset_info.json`.
+[transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+[transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+(Worker pid=1307559) INFO 05-28 17:32:27 [parallel_state.py:1395] world_size=2 rank=0 local_rank=0 distributed_init_method=tcp://127.0.0.1:36973 backend=nccl
+(Worker pid=1307560) INFO 05-28 17:32:27 [parallel_state.py:1395] world_size=2 rank=1 local_rank=1 distributed_init_method=tcp://127.0.0.1:36973 backend=nccl
+(Worker pid=1307559) <frozen importlib._bootstrap_external>:1301: FutureWarning: The cuda.cudart module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.runtime module instead.
+(Worker pid=1307559) <frozen importlib._bootstrap_external>:1301: FutureWarning: The cuda.nvrtc module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.nvrtc module instead.
+(Worker pid=1307560) <frozen importlib._bootstrap_external>:1301: FutureWarning: The cuda.cudart module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.runtime module instead.
+(Worker pid=1307560) <frozen importlib._bootstrap_external>:1301: FutureWarning: The cuda.nvrtc module is deprecated and will be removed in a future release, please switch to use the cuda.bindings.nvrtc module instead.
+(Worker pid=1307559) INFO 05-28 17:32:27 [pynccl.py:111] vLLM is using nccl==2.27.5
+(Worker pid=1307560) WARNING 05-28 17:32:28 [symm_mem.py:67] SymmMemCommunicator: Device capability 8.0 not supported, communicator is not available.
+(Worker pid=1307559) WARNING 05-28 17:32:28 [symm_mem.py:67] SymmMemCommunicator: Device capability 8.0 not supported, communicator is not available.
+(Worker pid=1307560) INFO 05-28 17:32:28 [parallel_state.py:1717] rank 1 in world size 2 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 1, EP rank N/A, EPLB rank N/A
+(Worker pid=1307559) INFO 05-28 17:32:28 [parallel_state.py:1717] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A
+(Worker pid=1307559) [transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+(Worker pid=1307560) [transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:34 [gpu_model_runner.py:4481] Starting to load model /disk_10T/projects/mllm/models/pretrained/Qwen3.5-27B...
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:34 [cuda.py:373] Using backend AttentionBackendEnum.FLASH_ATTN for vit attention
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:34 [mm_encoder_attention.py:230] Using AttentionBackendEnum.FLASH_ATTN for MMEncoderAttention.
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:34 [qwen3_next.py:198] Using Triton/FLA GDN prefill kernel
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:34 [cuda.py:317] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:34 [flash_attn.py:598] Using FlashAttention version 2
+(Worker_TP1 pid=1307560) INFO 05-28 17:32:34 [cuda.py:373] Using backend AttentionBackendEnum.FLASH_ATTN for vit attention
+(Worker_TP1 pid=1307560) INFO 05-28 17:32:34 [mm_encoder_attention.py:230] Using AttentionBackendEnum.FLASH_ATTN for MMEncoderAttention.
+(Worker_TP1 pid=1307560) INFO 05-28 17:32:34 [qwen3_next.py:198] Using Triton/FLA GDN prefill kernel
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards:   0% Completed | 0/11 [00:00<?, ?it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards:   9% Completed | 1/11 [00:00<00:03,  2.55it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards:  18% Completed | 2/11 [00:01<00:04,  1.87it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards:  27% Completed | 3/11 [00:01<00:04,  1.66it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards:  36% Completed | 4/11 [00:02<00:04,  1.59it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards:  45% Completed | 5/11 [00:03<00:03,  1.53it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards:  55% Completed | 6/11 [00:03<00:03,  1.48it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards:  64% Completed | 7/11 [00:04<00:02,  1.48it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards:  73% Completed | 8/11 [00:04<00:01,  1.61it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards:  82% Completed | 9/11 [00:05<00:01,  1.73it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards:  91% Completed | 10/11 [00:06<00:00,  1.62it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards: 100% Completed | 11/11 [00:06<00:00,  1.87it/s]
+(Worker_TP0 pid=1307559) Loading safetensors checkpoint shards: 100% Completed | 11/11 [00:06<00:00,  1.69it/s]
+(Worker_TP0 pid=1307559) 
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:41 [default_loader.py:384] Loading weights took 6.54 seconds
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:41 [gpu_model_runner.py:4566] Model loading took 25.68 GiB memory and 6.942068 seconds
+(Worker_TP1 pid=1307560) INFO 05-28 17:32:42 [gpu_model_runner.py:5488] Encoder cache will be initialized with a budget of 16384 tokens, and profiled with 1 image items of the maximum feature size.
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:42 [gpu_model_runner.py:5488] Encoder cache will be initialized with a budget of 16384 tokens, and profiled with 1 image items of the maximum feature size.
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:47 [backends.py:988] Using cache directory: /root/.cache/vllm/torch_compile_cache/05223335a0/rank_0_0/backbone for vLLM's torch.compile
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:47 [backends.py:1048] Dynamo bytecode transform time: 3.49 s
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:50 [backends.py:284] Directly load the compiled graph(s) for compile range (1, 2048) from the cache, took 2.082 s
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:50 [monitor.py:48] torch.compile took 6.10 s in total
+(Worker_TP0 pid=1307559) INFO 05-28 17:32:50 [decorators.py:296] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/7bc403d15c1294f321f74c6fa31baf357af900e61de27d1b34b8df810f7d4496/rank_0_0/model
+(Worker_TP1 pid=1307560) INFO 05-28 17:32:50 [decorators.py:296] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/7bc403d15c1294f321f74c6fa31baf357af900e61de27d1b34b8df810f7d4496/rank_1_0/model
+(Worker_TP0 pid=1307559) /disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/vllm/model_executor/layers/fla/ops/utils.py:113: UserWarning: Input tensor shape suggests potential format mismatch: seq_len (16) < num_heads (24). This may indicate the inputs were passed in head-first format [B, H, T, ...] when head_first=False was specified. Please verify your input tensor format matches the expected shape [B, T, H, ...].
+(Worker_TP0 pid=1307559)   return fn(*contiguous_args, **contiguous_kwargs)
+(Worker_TP1 pid=1307560) /disk_10T/conda/envs/qwen3.5/lib/python3.12/site-packages/vllm/model_executor/layers/fla/ops/utils.py:113: UserWarning: Input tensor shape suggests potential format mismatch: seq_len (16) < num_heads (24). This may indicate the inputs were passed in head-first format [B, H, T, ...] when head_first=False was specified. Please verify your input tensor format matches the expected shape [B, T, H, ...].
+(Worker_TP1 pid=1307560)   return fn(*contiguous_args, **contiguous_kwargs)
+(Worker_TP0 pid=1307559) INFO 05-28 17:33:11 [monitor.py:76] Initial profiling/warmup run took 21.20 s
+(Worker_TP1 pid=1307560) INFO 05-28 17:33:12 [kv_cache_utils.py:826] Overriding num_gpu_blocks=0 with num_gpu_blocks_override=512
+(Worker_TP0 pid=1307559) INFO 05-28 17:33:12 [kv_cache_utils.py:826] Overriding num_gpu_blocks=0 with num_gpu_blocks_override=512
+(Worker_TP1 pid=1307560) INFO 05-28 17:33:12 [gpu_model_runner.py:5607] Profiling CUDA graph memory: PIECEWISE=51 (largest=512), FULL=35 (largest=256)
+(Worker_TP0 pid=1307559) INFO 05-28 17:33:12 [gpu_model_runner.py:5607] Profiling CUDA graph memory: PIECEWISE=51 (largest=512), FULL=35 (largest=256)
+(Worker_TP1 pid=1307560) INFO 05-28 17:33:13 [gpu_model_runner.py:5686] Estimated CUDA graph memory: 2.44 GiB total
+(Worker_TP0 pid=1307559) INFO 05-28 17:33:13 [gpu_model_runner.py:5686] Estimated CUDA graph memory: 2.44 GiB total
+(Worker_TP0 pid=1307559) INFO 05-28 17:33:14 [gpu_worker.py:456] Available KV cache memory: 43.57 GiB
+(Worker_TP0 pid=1307559) INFO 05-28 17:33:14 [gpu_worker.py:490] In v0.19, CUDA graph memory profiling will be enabled by default (VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=1), which more accurately accounts for CUDA graph memory during KV cache allocation. To try it now, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=1 and increase --gpu-memory-utilization from 0.9000 to 0.9308 to maintain the same effective KV cache size.
+(Worker_TP1 pid=1307560) INFO 05-28 17:33:14 [gpu_worker.py:490] In v0.19, CUDA graph memory profiling will be enabled by default (VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=1), which more accurately accounts for CUDA graph memory during KV cache allocation. To try it now, set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=1 and increase --gpu-memory-utilization from 0.9000 to 0.9308 to maintain the same effective KV cache size.
+(EngineCore pid=1307123) INFO 05-28 17:33:14 [kv_cache_utils.py:1316] GPU KV cache size: 356,720 tokens
+(EngineCore pid=1307123) INFO 05-28 17:33:14 [kv_cache_utils.py:1321] Maximum concurrency for 262,144 tokens per request: 5.39x
+(Worker_TP0 pid=1307559) Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/51 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   2%|▏         | 1/51 [00:00<00:06,  7.69it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   4%|▍         | 2/51 [00:00<00:06,  7.82it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   6%|▌         | 3/51 [00:00<00:06,  7.81it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   8%|▊         | 4/51 [00:00<00:06,  7.75it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  10%|▉         | 5/51 [00:00<00:05,  7.68it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  12%|█▏        | 6/51 [00:00<00:05,  7.61it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  14%|█▎        | 7/51 [00:00<00:05,  7.56it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  16%|█▌        | 8/51 [00:01<00:05,  7.51it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  18%|█▊        | 9/51 [00:01<00:05,  7.85it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  20%|█▉        | 10/51 [00:01<00:05,  8.12it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  22%|██▏       | 11/51 [00:01<00:04,  8.27it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  24%|██▎       | 12/51 [00:01<00:04,  8.36it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  25%|██▌       | 13/51 [00:01<00:04,  8.51it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  27%|██▋       | 14/51 [00:01<00:04,  8.60it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  29%|██▉       | 15/51 [00:01<00:04,  8.65it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  31%|███▏      | 16/51 [00:01<00:04,  8.69it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  33%|███▎      | 17/51 [00:02<00:03,  8.79it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  35%|███▌      | 18/51 [00:02<00:03,  8.86it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  37%|███▋      | 19/51 [00:02<00:03,  8.90it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  39%|███▉      | 20/51 [00:02<00:03,  8.92it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  41%|████      | 21/51 [00:02<00:03,  8.84it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 22/51 [00:02<00:03,  8.87it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  45%|████▌     | 23/51 [00:02<00:03,  8.85it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  47%|████▋     | 24/51 [00:02<00:03,  8.80it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  49%|████▉     | 25/51 [00:02<00:02,  8.79it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  51%|█████     | 26/51 [00:03<00:02,  8.78it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  53%|█████▎    | 27/51 [00:03<00:02,  8.71it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  55%|█████▍    | 28/51 [00:03<00:02,  8.65it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 29/51 [00:03<00:02,  8.64it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  59%|█████▉    | 30/51 [00:03<00:02,  8.62it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  61%|██████    | 31/51 [00:03<00:02,  8.63it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  63%|██████▎   | 32/51 [00:03<00:02,  8.59it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  65%|██████▍   | 33/51 [00:03<00:02,  8.80it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  67%|██████▋   | 34/51 [00:04<00:01,  8.88it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  69%|██████▊   | 35/51 [00:04<00:01,  8.99it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  71%|███████   | 36/51 [00:04<00:01,  9.04it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  73%|███████▎  | 37/51 [00:04<00:01,  9.07it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  75%|███████▍  | 38/51 [00:04<00:01,  9.08it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  76%|███████▋  | 39/51 [00:04<00:01,  9.07it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  78%|███████▊  | 40/51 [00:04<00:01,  9.05it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  80%|████████  | 41/51 [00:04<00:01,  9.08it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  82%|████████▏ | 42/51 [00:04<00:00,  9.07it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  84%|████████▍ | 43/51 [00:05<00:00,  9.06it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  86%|████████▋ | 44/51 [00:05<00:00,  9.04it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  88%|████████▊ | 45/51 [00:05<00:00,  9.00it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  90%|█████████ | 46/51 [00:05<00:00,  8.93it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  92%|█████████▏| 47/51 [00:05<00:00,  8.80it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  94%|█████████▍| 48/51 [00:05<00:00,  8.74it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  96%|█████████▌| 49/51 [00:05<00:00,  8.69it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  98%|█████████▊| 50/51 [00:05<00:00,  8.65it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 51/51 [00:05<00:00,  8.59it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 51/51 [00:05<00:00,  8.61it/s]
+(Worker_TP0 pid=1307559) Capturing CUDA graphs (decode, FULL):   0%|          | 0/35 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL):   3%|▎         | 1/35 [00:00<00:04,  7.33it/s]Capturing CUDA graphs (decode, FULL):   6%|▌         | 2/35 [00:00<00:04,  7.47it/s]Capturing CUDA graphs (decode, FULL):   9%|▊         | 3/35 [00:00<00:04,  7.84it/s]Capturing CUDA graphs (decode, FULL):  11%|█▏        | 4/35 [00:00<00:03,  8.06it/s]Capturing CUDA graphs (decode, FULL):  14%|█▍        | 5/35 [00:00<00:03,  8.19it/s]Capturing CUDA graphs (decode, FULL):  17%|█▋        | 6/35 [00:00<00:03,  8.27it/s]Capturing CUDA graphs (decode, FULL):  20%|██        | 7/35 [00:00<00:03,  8.35it/s]Capturing CUDA graphs (decode, FULL):  23%|██▎       | 8/35 [00:00<00:03,  8.37it/s]Capturing CUDA graphs (decode, FULL):  26%|██▌       | 9/35 [00:01<00:03,  8.43it/s]Capturing CUDA graphs (decode, FULL):  29%|██▊       | 10/35 [00:01<00:02,  8.50it/s]Capturing CUDA graphs (decode, FULL):  31%|███▏      | 11/35 [00:01<00:02,  8.56it/s]Capturing CUDA graphs (decode, FULL):  34%|███▍      | 12/35 [00:01<00:02,  8.60it/s]Capturing CUDA graphs (decode, FULL):  37%|███▋      | 13/35 [00:01<00:02,  8.66it/s]Capturing CUDA graphs (decode, FULL):  40%|████      | 14/35 [00:01<00:02,  8.73it/s]Capturing CUDA graphs (decode, FULL):  43%|████▎     | 15/35 [00:01<00:02,  8.79it/s]Capturing CUDA graphs (decode, FULL):  46%|████▌     | 16/35 [00:01<00:02,  8.87it/s]Capturing CUDA graphs (decode, FULL):  49%|████▊     | 17/35 [00:01<00:02,  9.00it/s]Capturing CUDA graphs (decode, FULL):  51%|█████▏    | 18/35 [00:02<00:01,  9.15it/s]Capturing CUDA graphs (decode, FULL):  54%|█████▍    | 19/35 [00:02<00:01,  9.27it/s]Capturing CUDA graphs (decode, FULL):  57%|█████▋    | 20/35 [00:02<00:01,  9.35it/s]Capturing CUDA graphs (decode, FULL):  60%|██████    | 21/35 [00:02<00:01,  9.38it/s]Capturing CUDA graphs (decode, FULL):  63%|██████▎   | 22/35 [00:02<00:01,  9.42it/s]Capturing CUDA graphs (decode, FULL):  66%|██████▌   | 23/35 [00:02<00:01,  9.45it/s]Capturing CUDA graphs (decode, FULL):  69%|██████▊   | 24/35 [00:02<00:01,  9.48it/s]Capturing CUDA graphs (decode, FULL):  71%|███████▏  | 25/35 [00:02<00:01,  9.51it/s]Capturing CUDA graphs (decode, FULL):  74%|███████▍  | 26/35 [00:02<00:00,  9.52it/s]Capturing CUDA graphs (decode, FULL):  77%|███████▋  | 27/35 [00:03<00:00,  9.59it/s]Capturing CUDA graphs (decode, FULL):  80%|████████  | 28/35 [00:03<00:00,  9.42it/s]Capturing CUDA graphs (decode, FULL):  83%|████████▎ | 29/35 [00:03<00:00,  9.51it/s]Capturing CUDA graphs (decode, FULL):  86%|████████▌ | 30/35 [00:03<00:00,  9.33it/s]Capturing CUDA graphs (decode, FULL):  89%|████████▊ | 31/35 [00:03<00:00,  9.44it/s]Capturing CUDA graphs (decode, FULL):  91%|█████████▏| 32/35 [00:03<00:00,  9.49it/s]Capturing CUDA graphs (decode, FULL):  94%|█████████▍| 33/35 [00:03<00:00,  9.57it/s]Capturing CUDA graphs (decode, FULL):  97%|█████████▋| 34/35 [00:03<00:00,  9.61it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 35/35 [00:03<00:00,  9.63it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 35/35 [00:03<00:00,  9.00it/s]
+(Worker_TP1 pid=1307560) INFO 05-28 17:33:24 [gpu_worker.py:617] CUDA graph pool memory: 2.41 GiB (actual), 2.44 GiB (estimated), difference: 0.03 GiB (1.4%).
+(Worker_TP0 pid=1307559) INFO 05-28 17:33:24 [gpu_model_runner.py:5746] Graph capturing finished in 11 secs, took 2.41 GiB
+(Worker_TP0 pid=1307559) INFO 05-28 17:33:24 [gpu_worker.py:617] CUDA graph pool memory: 2.41 GiB (actual), 2.44 GiB (estimated), difference: 0.03 GiB (1.4%).
+(EngineCore pid=1307123) INFO 05-28 17:33:24 [core.py:281] init engine (profile, create kv cache, warmup model) took 42.52 seconds
+(EngineCore pid=1307123) [transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+(EngineCore pid=1307123) [transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+(EngineCore pid=1307123) INFO 05-28 17:33:31 [vllm.py:754] Asynchronous scheduling is enabled.
+[INFO:swift] Start time of running main: 2026-05-28 17:33:31.349257
+[INFO:swift] swift.__version__: 4.2.0
+[INFO:swift] request_config: RequestConfig(max_tokens=256, temperature=0.0, top_k=None, top_p=None, repetition_penalty=None, num_beams=1, stop=[], seed=None, stream=False, logprobs=False, top_logprobs=None, n=1, best_of=None, presence_penalty=0.0, frequency_penalty=0.0, length_penalty=1.0, return_details=False, structured_outputs_regex=None)
+Map (num_proc=1): 100%|██████████| 4983/4983 [00:00<?, ? examples/s]Map (num_proc=1): 5983 examples [00:00, 7754.82 examples/s]         Map (num_proc=1): 9966 examples [00:00, 19288.73 examples/s]Map (num_proc=1): 9966 examples [00:00, 10642.02 examples/s]
+[INFO:swift] val_dataset: Dataset({
+    features: ['messages', 'videos'],
+    num_rows: 4983
+})
+[INFO:swift] args.result_path: /disk_10T/projects/mllm/data/data_0317/accurate/paper/judge/score_qwen3.5-27B_video_pidai.jsonl
+  0%|          | 0/4983 [00:00<?, ?it/s]qwen-vl-utils using torchcodec to read video.
+qwen-vl-utils using torchcodec to read video.
+qwen-vl-utils using torchcodec to read video.
+qwen-vl-utils using torchcodec to read video.
+qwen-vl-utils using torchcodec to read video.
+qwen-vl-utils using torchcodec to read video.
+WARNING 05-28 17:34:40 [input_processor.py:227] Passing raw prompts to InputProcessor is deprecated and will be removed in v0.18. You should instead pass the outputs of Renderer.render_cmpl() or Renderer.render_chat().
+
+  0%|          | 0/1000 [00:00<?, ?it/s][A
+  0%|          | 1/1000 [00:21<6:05:39, 21.96s/it][A
+  0%|          | 3/1000 [00:22<1:36:53,  5.83s/it][A
+  0%|          | 4/1000 [00:23<1:09:47,  4.20s/it][A
+  0%|          | 5/1000 [00:25<58:55,  3.55s/it]  [A
+  1%|          | 6/1000 [00:27<47:59,  2.90s/it][A
+  1%|          | 7/1000 [00:28<38:53,  2.35s/it][A
+  1%|          | 8/1000 [00:29<34:39,  2.10s/it][A
+  1%|          | 9/1000 [00:30<25:56,  1.57s/it][A
+  1%|          | 10/1000 [00:30<19:57,  1.21s/it][A
+  1%|          | 11/1000 [00:31<15:48,  1.04it/s][A
+  1%|          | 12/1000 [00:34<26:32,  1.61s/it][A
+  1%|▏         | 13/1000 [00:35<24:21,  1.48s/it][A
+  1%|▏         | 14/1000 [00:36<22:50,  1.39s/it][A
+  2%|▏         | 15/1000 [00:37<19:51,  1.21s/it][A
+  2%|▏         | 16/1000 [00:37<15:55,  1.03it/s][A
+  2%|▏         | 17/1000 [00:38<13:05,  1.25it/s][A
+  2%|▏         | 18/1000 [00:38<13:02,  1.25it/s][A
+  2%|▏         | 20/1000 [00:39<08:30,  1.92it/s][A
+  2%|▏         | 21/1000 [00:39<08:00,  2.04it/s][A
+  2%|▏         | 23/1000 [00:40<07:20,  2.22it/s][A
+  2%|▎         | 25/1000 [00:41<07:00,  2.32it/s][A
+  3%|▎         | 28/1000 [00:41<04:50,  3.35it/s][A
+  3%|▎         | 30/1000 [00:42<06:17,  2.57it/s][A
+  3%|▎         | 31/1000 [00:43<06:18,  2.56it/s][A
+  3%|▎         | 32/1000 [00:43<06:19,  2.55it/s][A
+  3%|▎         | 33/1000 [00:44<06:20,  2.54it/s][A
+  3%|▎         | 34/1000 [00:44<07:53,  2.04it/s][A
+  4%|▎         | 36/1000 [00:45<05:58,  2.69it/s][A
+  4%|▎         | 37/1000 [00:45<06:03,  2.65it/s][A
+  4%|▍         | 38/1000 [00:46<06:08,  2.61it/s][A
+  4%|▍         | 39/1000 [00:46<06:11,  2.59it/s][A
+  4%|▍         | 41/1000 [00:47<06:15,  2.56it/s][A
+  4%|▍         | 42/1000 [00:48<07:49,  2.04it/s][A
+  4%|▍         | 44/1000 [00:48<05:58,  2.67it/s][A
+  5%|▍         | 47/1000 [00:48<04:10,  3.80it/s][A
+  5%|▍         | 49/1000 [00:49<03:51,  4.11it/s][A
+  5%|▌         | 51/1000 [00:49<03:38,  4.35it/s][A
+  5%|▌         | 52/1000 [00:50<04:05,  3.85it/s][A
+  5%|▌         | 53/1000 [00:50<04:31,  3.48it/s][A
+  6%|▌         | 57/1000 [00:50<02:55,  5.37it/s][A
+  6%|▌         | 58/1000 [00:51<03:26,  4.56it/s][A
+  6%|▌         | 59/1000 [00:51<03:57,  3.97it/s][A
+  6%|▌         | 61/1000 [00:52<03:38,  4.30it/s][A
+  6%|▌         | 62/1000 [00:52<04:12,  3.71it/s][A
+  6%|▋         | 63/1000 [00:52<04:37,  3.37it/s][A
+  6%|▋         | 65/1000 [00:53<04:01,  3.88it/s][A
+  7%|▋         | 67/1000 [00:53<03:40,  4.24it/s][A
+  7%|▋         | 68/1000 [00:54<04:09,  3.74it/s][A
+  7%|▋         | 69/1000 [00:54<04:34,  3.39it/s][A
+  7%|▋         | 73/1000 [00:54<02:50,  5.42it/s][A
+  7%|▋         | 74/1000 [00:55<03:22,  4.57it/s][A
+  8%|▊         | 77/1000 [00:56<03:37,  4.24it/s][A
+  8%|▊         | 79/1000 [00:56<03:26,  4.46it/s][A
+  8%|▊         | 80/1000 [00:56<03:51,  3.97it/s][A
+  8%|▊         | 83/1000 [00:57<03:03,  5.00it/s][A
+  8%|▊         | 84/1000 [00:57<03:34,  4.26it/s][A
+  9%|▊         | 87/1000 [00:57<02:53,  5.25it/s][A
+  9%|▉         | 91/1000 [00:58<02:15,  6.72it/s][A
+  9%|▉         | 94/1000 [00:59<02:45,  5.47it/s][A
+ 10%|▉         | 96/1000 [00:59<03:27,  4.36it/s][A
+ 10%|▉         | 98/1000 [01:00<03:18,  4.55it/s][A
+ 10%|█         | 101/1000 [01:00<02:48,  5.34it/s][A
+ 10%|█         | 104/1000 [01:01<02:29,  5.98it/s][A
+ 10%|█         | 105/1000 [01:01<02:55,  5.10it/s][A
+ 11%|█         | 106/1000 [01:01<03:21,  4.43it/s][A
+ 11%|█         | 107/1000 [01:02<03:51,  3.86it/s][A
+ 11%|█         | 108/1000 [01:02<04:13,  3.52it/s][A
+ 11%|█         | 111/1000 [01:02<03:05,  4.79it/s][A
+ 11%|█▏        | 113/1000 [01:04<05:36,  2.64it/s][A
+ 11%|█▏        | 114/1000 [01:05<06:37,  2.23it/s][A
+ 12%|█▏        | 115/1000 [01:05<07:34,  1.95it/s][A
+ 12%|█▏        | 117/1000 [01:06<05:47,  2.54it/s][A
+ 12%|█▏        | 118/1000 [01:06<05:44,  2.56it/s][A
+ 12%|█▏        | 120/1000 [01:07<04:41,  3.12it/s][A
+ 12%|█▏        | 122/1000 [01:08<05:57,  2.45it/s][A
+ 12%|█▏        | 124/1000 [01:08<04:53,  2.98it/s][A
+ 12%|█▎        | 125/1000 [01:09<05:00,  2.91it/s][A
+ 13%|█▎        | 126/1000 [01:09<05:07,  2.84it/s][A
+ 13%|█▎        | 127/1000 [01:09<05:12,  2.79it/s][A
+ 13%|█▎        | 128/1000 [01:10<08:05,  1.80it/s][A
+ 13%|█▎        | 130/1000 [01:11<05:51,  2.48it/s][A
+ 13%|█▎        | 132/1000 [01:11<04:44,  3.05it/s][A
+ 13%|█▎        | 133/1000 [01:12<04:54,  2.95it/s][A
+ 13%|█▎        | 134/1000 [01:12<05:02,  2.86it/s][A
+ 14%|█▍        | 138/1000 [01:12<02:56,  4.88it/s][A
+ 14%|█▍        | 139/1000 [01:13<04:16,  3.35it/s][A
+ 14%|█▍        | 141/1000 [01:14<03:46,  3.80it/s][A
+ 14%|█▍        | 142/1000 [01:14<04:04,  3.51it/s][A
+ 14%|█▍        | 143/1000 [01:14<04:21,  3.28it/s][A
+ 14%|█▍        | 144/1000 [01:15<05:51,  2.43it/s][A
+ 14%|█▍        | 145/1000 [01:15<05:44,  2.48it/s][A
+ 15%|█▍        | 146/1000 [01:18<12:53,  1.10it/s][A
+ 15%|█▍        | 147/1000 [01:18<10:51,  1.31it/s][A
+ 15%|█▍        | 149/1000 [01:18<07:17,  1.95it/s][A
+ 15%|█▌        | 151/1000 [01:19<06:34,  2.15it/s][A
+ 15%|█▌        | 153/1000 [01:20<05:11,  2.72it/s][A
+ 16%|█▌        | 156/1000 [01:20<03:43,  3.78it/s][A
+ 16%|█▌        | 158/1000 [01:20<03:24,  4.11it/s][A
+ 16%|█▌        | 159/1000 [01:21<03:47,  3.69it/s][A
+ 16%|█▌        | 160/1000 [01:21<04:05,  3.42it/s][A
+ 16%|█▌        | 162/1000 [01:22<03:34,  3.90it/s][A
+ 16%|█▋        | 163/1000 [01:22<03:56,  3.54it/s][A
+ 17%|█▋        | 166/1000 [01:22<02:55,  4.77it/s][A
+ 17%|█▋        | 167/1000 [01:23<03:20,  4.15it/s][A
+ 17%|█▋        | 168/1000 [01:23<03:44,  3.71it/s][A
+ 17%|█▋        | 169/1000 [01:23<04:04,  3.39it/s][A
+ 17%|█▋        | 170/1000 [01:24<04:22,  3.17it/s][A
+ 17%|█▋        | 171/1000 [01:24<04:35,  3.01it/s][A
+ 17%|█▋        | 172/1000 [01:25<04:46,  2.89it/s][A
+ 17%|█▋        | 174/1000 [01:25<03:49,  3.59it/s][A
+ 18%|█▊        | 175/1000 [01:25<04:13,  3.25it/s][A
+ 18%|█▊        | 177/1000 [01:27<07:47,  1.76it/s][A
+ 18%|█▊        | 178/1000 [01:28<07:12,  1.90it/s][A
+ 18%|█▊        | 179/1000 [01:28<08:00,  1.71it/s][A
+ 18%|█▊        | 182/1000 [01:29<04:48,  2.84it/s][A
+ 18%|█▊        | 185/1000 [01:30<04:13,  3.21it/s][A
+ 19%|█▊        | 186/1000 [01:30<05:17,  2.56it/s][A
+ 19%|█▊        | 187/1000 [01:31<05:16,  2.57it/s][A
+ 19%|█▉        | 188/1000 [01:32<06:22,  2.12it/s][A
+ 19%|█▉        | 189/1000 [01:32<06:05,  2.22it/s][A
+ 19%|█▉        | 192/1000 [01:32<03:53,  3.47it/s][A
+ 20%|█▉        | 195/1000 [01:33<02:58,  4.52it/s][A
+ 20%|█▉        | 197/1000 [01:33<02:50,  4.70it/s][A
+ 20%|█▉        | 199/1000 [01:33<02:45,  4.85it/s][A
+ 20%|██        | 200/1000 [01:34<03:08,  4.24it/s][A
+ 20%|██        | 203/1000 [01:35<03:58,  3.34it/s][A
+ 20%|██        | 204/1000 [01:36<04:59,  2.66it/s][A
+ 20%|██        | 205/1000 [01:37<05:58,  2.22it/s][A
+ 21%|██        | 206/1000 [01:37<05:46,  2.29it/s][A
+ 21%|██        | 207/1000 [01:38<06:47,  1.95it/s][A
+ 21%|██        | 210/1000 [01:38<05:03,  2.61it/s][A
+ 21%|██        | 212/1000 [01:39<04:13,  3.11it/s][A
+ 21%|██▏       | 213/1000 [01:39<04:21,  3.00it/s][A
+ 21%|██▏       | 214/1000 [01:40<04:29,  2.91it/s][A
+ 22%|██▏       | 216/1000 [01:40<04:44,  2.76it/s][A
+ 22%|██▏       | 217/1000 [01:41<04:47,  2.72it/s][A
+ 22%|██▏       | 218/1000 [01:42<07:09,  1.82it/s][A
+ 22%|██▏       | 220/1000 [01:43<06:16,  2.07it/s][A
+ 22%|██▏       | 222/1000 [01:43<04:54,  2.65it/s][A
+ 22%|██▏       | 223/1000 [01:43<04:54,  2.64it/s][A
+ 22%|██▎       | 225/1000 [01:44<04:00,  3.22it/s][A
+ 23%|██▎       | 227/1000 [01:46<07:48,  1.65it/s][A
+ 23%|██▎       | 228/1000 [01:47<07:14,  1.78it/s][A
+ 23%|██▎       | 230/1000 [01:47<05:30,  2.33it/s][A
+ 23%|██▎       | 231/1000 [01:47<05:23,  2.38it/s][A
+ 23%|██▎       | 233/1000 [01:48<05:13,  2.45it/s][A
+ 23%|██▎       | 234/1000 [01:49<07:13,  1.77it/s][A
+ 24%|██▎       | 235/1000 [01:50<06:45,  1.89it/s][A
+ 24%|██▎       | 237/1000 [01:50<06:02,  2.11it/s][A
+ 24%|██▍       | 238/1000 [01:51<05:47,  2.19it/s][A
+ 24%|██▍       | 239/1000 [01:51<05:34,  2.27it/s][A
+ 24%|██▍       | 240/1000 [01:52<05:24,  2.34it/s][A
+ 24%|██▍       | 241/1000 [01:52<05:16,  2.40it/s][A
+ 24%|██▍       | 243/1000 [01:53<05:07,  2.47it/s][A
+ 24%|██▍       | 245/1000 [01:54<05:02,  2.50it/s][A
+ 25%|██▍       | 246/1000 [01:55<07:10,  1.75it/s][A
+ 25%|██▍       | 247/1000 [01:56<07:47,  1.61it/s][A
+ 25%|██▍       | 248/1000 [01:56<07:04,  1.77it/s][A
+ 25%|██▌       | 251/1000 [01:56<04:14,  2.94it/s][A
+ 25%|██▌       | 254/1000 [01:57<03:48,  3.26it/s][A
+ 26%|██▌       | 257/1000 [01:58<02:58,  4.17it/s][A
+ 26%|██▌       | 259/1000 [01:58<02:48,  4.39it/s][A
+ 26%|██▌       | 261/1000 [01:58<02:41,  4.57it/s][A
+ 26%|██▌       | 262/1000 [01:59<03:02,  4.05it/s][A
+ 26%|██▋       | 264/1000 [01:59<03:37,  3.39it/s][A
+ 26%|██▋       | 265/1000 [02:00<03:49,  3.20it/s][A
+ 27%|██▋       | 266/1000 [02:00<04:01,  3.04it/s][A
+ 27%|██▋       | 267/1000 [02:01<04:11,  2.92it/s][A
+ 27%|██▋       | 268/1000 [02:01<05:29,  2.22it/s][A
+ 27%|██▋       | 269/1000 [02:02<06:32,  1.86it/s][A
+ 27%|██▋       | 272/1000 [02:03<03:54,  3.10it/s][A
+ 27%|██▋       | 273/1000 [02:03<05:01,  2.41it/s][A
+ 28%|██▊       | 276/1000 [02:04<03:24,  3.53it/s][A
+ 28%|██▊       | 278/1000 [02:04<03:06,  3.86it/s][A
+ 28%|██▊       | 279/1000 [02:05<03:23,  3.54it/s][A
+ 28%|██▊       | 282/1000 [02:05<02:35,  4.63it/s][A
+ 28%|██▊       | 283/1000 [02:05<02:55,  4.08it/s][A
+ 28%|██▊       | 284/1000 [02:06<03:15,  3.66it/s][A
+ 29%|██▊       | 287/1000 [02:06<02:27,  4.82it/s][A
+ 29%|██▉       | 289/1000 [02:07<02:24,  4.93it/s][A
+ 29%|██▉       | 292/1000 [02:07<02:02,  5.76it/s][A
+ 30%|██▉       | 295/1000 [02:07<01:50,  6.37it/s][A
+ 30%|██▉       | 296/1000 [02:08<02:13,  5.26it/s][A
+ 30%|███       | 300/1000 [02:08<01:42,  6.81it/s][A
+ 30%|███       | 301/1000 [02:08<02:05,  5.58it/s][A
+ 30%|███       | 302/1000 [02:09<02:28,  4.70it/s][A
+ 30%|███       | 303/1000 [02:10<04:35,  2.53it/s][A
+ 30%|███       | 305/1000 [02:11<05:17,  2.19it/s][A
+ 31%|███       | 307/1000 [02:11<04:15,  2.72it/s][A
+ 31%|███       | 311/1000 [02:12<02:41,  4.26it/s][A
+ 31%|███▏      | 313/1000 [02:13<03:06,  3.67it/s][A
+ 31%|███▏      | 314/1000 [02:13<03:18,  3.46it/s][A
+ 32%|███▏      | 316/1000 [02:13<02:56,  3.87it/s][A
+ 32%|███▏      | 319/1000 [02:14<02:21,  4.80it/s][A
+ 32%|███▏      | 320/1000 [02:15<03:21,  3.38it/s][A
+ 32%|███▏      | 321/1000 [02:16<05:54,  1.91it/s][A
+ 32%|███▏      | 322/1000 [02:16<05:34,  2.03it/s][A
+ 32%|███▏      | 323/1000 [02:17<05:16,  2.14it/s][A
+ 32%|███▏      | 324/1000 [02:17<05:01,  2.24it/s][A
+ 32%|███▎      | 325/1000 [02:18<04:49,  2.33it/s][A
+ 33%|███▎      | 326/1000 [02:18<05:54,  1.90it/s][A
+ 33%|███▎      | 327/1000 [02:19<05:27,  2.06it/s][A
+ 33%|███▎      | 329/1000 [02:20<04:55,  2.27it/s][A
+ 33%|███▎      | 332/1000 [02:20<03:12,  3.48it/s][A
+ 33%|███▎      | 333/1000 [02:20<03:23,  3.27it/s][A
+ 33%|███▎      | 334/1000 [02:21<03:34,  3.11it/s][A
+ 34%|███▎      | 335/1000 [02:21<03:43,  2.98it/s][A
+ 34%|███▎      | 337/1000 [02:21<03:04,  3.60it/s][A
+ 34%|███▍      | 339/1000 [02:22<02:42,  4.06it/s][A
+ 34%|███▍      | 340/1000 [02:22<03:00,  3.65it/s][A
+ 34%|███▍      | 341/1000 [02:23<03:16,  3.36it/s][A
+ 34%|███▍      | 342/1000 [02:23<03:29,  3.14it/s][A
+ 34%|███▍      | 343/1000 [02:23<03:43,  2.94it/s][A
+ 34%|███▍      | 344/1000 [02:24<03:50,  2.85it/s][A
+ 34%|███▍      | 345/1000 [02:24<03:55,  2.78it/s][A
+ 35%|███▍      | 346/1000 [02:25<03:59,  2.73it/s][A
+ 35%|███▍      | 347/1000 [02:25<04:01,  2.70it/s][A
+ 35%|███▍      | 349/1000 [02:25<03:08,  3.46it/s][A
+ 35%|███▌      | 350/1000 [02:27<06:24,  1.69it/s][A
+ 35%|███▌      | 351/1000 [02:27<05:48,  1.86it/s][A
+ 35%|███▌      | 352/1000 [02:28<05:21,  2.02it/s][A
+ 35%|███▌      | 354/1000 [02:28<03:57,  2.72it/s][A
+ 36%|███▌      | 355/1000 [02:28<03:59,  2.69it/s][A
+ 36%|███▌      | 356/1000 [02:29<04:01,  2.67it/s][A
+ 36%|███▌      | 357/1000 [02:29<04:02,  2.65it/s][A
+ 36%|███▌      | 358/1000 [02:30<05:11,  2.06it/s][A
+ 36%|███▌      | 361/1000 [02:30<03:06,  3.43it/s][A
+ 36%|███▌      | 362/1000 [02:31<03:18,  3.22it/s][A
+ 36%|███▋      | 363/1000 [02:31<03:28,  3.06it/s][A
+ 36%|███▋      | 364/1000 [02:31<03:36,  2.94it/s][A
+ 36%|███▋      | 365/1000 [02:32<04:46,  2.22it/s][A
+ 37%|███▋      | 369/1000 [02:33<02:30,  4.18it/s][A
+ 37%|███▋      | 371/1000 [02:33<02:59,  3.51it/s][A
+ 37%|███▋      | 372/1000 [02:34<03:09,  3.31it/s][A
+ 37%|███▋      | 373/1000 [02:34<03:19,  3.15it/s][A
+ 38%|███▊      | 375/1000 [02:35<03:33,  2.93it/s][A
+ 38%|███▊      | 378/1000 [02:35<02:34,  4.04it/s][A
+ 38%|███▊      | 380/1000 [02:36<02:23,  4.33it/s][A
+ 38%|███▊      | 381/1000 [02:36<02:39,  3.89it/s][A
+ 38%|███▊      | 383/1000 [02:37<03:03,  3.36it/s][A
+ 38%|███▊      | 384/1000 [02:38<04:00,  2.56it/s][A
+ 39%|███▊      | 387/1000 [02:38<02:46,  3.68it/s][A
+ 39%|███▉      | 388/1000 [02:38<02:57,  3.44it/s][A
+ 39%|███▉      | 391/1000 [02:39<02:47,  3.64it/s][A
+ 39%|███▉      | 392/1000 [02:40<03:37,  2.80it/s][A
+ 39%|███▉      | 394/1000 [02:40<03:03,  3.31it/s][A
+ 40%|███▉      | 396/1000 [02:41<02:40,  3.75it/s][A
+ 40%|███▉      | 397/1000 [02:41<02:53,  3.48it/s][A
+ 40%|███▉      | 398/1000 [02:41<03:04,  3.26it/s][A
+ 40%|████      | 400/1000 [02:42<02:37,  3.81it/s][A
+ 40%|████      | 402/1000 [02:43<04:22,  2.28it/s][A
+ 40%|████      | 404/1000 [02:44<03:32,  2.81it/s][A
+ 40%|████      | 405/1000 [02:44<04:18,  2.31it/s][A
+ 41%|████      | 407/1000 [02:45<03:26,  2.88it/s][A
+ 41%|████      | 410/1000 [02:46<04:05,  2.40it/s][A
+ 41%|████      | 411/1000 [02:47<04:01,  2.44it/s][A
+ 41%|████▏     | 413/1000 [02:47<03:20,  2.93it/s][A
+ 42%|████▏     | 416/1000 [02:47<02:27,  3.95it/s][A
+ 42%|████▏     | 417/1000 [02:48<02:39,  3.65it/s][A
+ 42%|████▏     | 418/1000 [02:48<02:51,  3.40it/s][A
+ 42%|████▏     | 419/1000 [02:49<03:01,  3.20it/s][A
+ 42%|████▏     | 421/1000 [02:50<03:57,  2.44it/s][A
+ 42%|████▏     | 422/1000 [02:50<03:53,  2.48it/s][A
+ 42%|████▎     | 425/1000 [02:51<02:36,  3.68it/s][A
+ 43%|████▎     | 426/1000 [02:51<03:27,  2.76it/s][A
+ 43%|████▎     | 427/1000 [02:53<05:49,  1.64it/s][A
+ 43%|████▎     | 428/1000 [02:54<07:50,  1.21it/s][A
+ 43%|████▎     | 430/1000 [02:55<05:26,  1.74it/s][A
+ 43%|████▎     | 432/1000 [02:55<04:07,  2.29it/s][A
+ 43%|████▎     | 434/1000 [02:56<03:19,  2.83it/s][A
+ 44%|████▎     | 437/1000 [02:56<02:25,  3.88it/s][A
+ 44%|████▍     | 439/1000 [02:56<02:13,  4.19it/s][A
+ 44%|████▍     | 440/1000 [02:57<02:29,  3.75it/s][A
+ 44%|████▍     | 441/1000 [02:57<02:41,  3.46it/s][A
+ 44%|████▍     | 444/1000 [02:58<03:04,  3.02it/s][A
+ 45%|████▍     | 446/1000 [02:59<03:44,  2.47it/s][A
+ 45%|████▍     | 448/1000 [03:00<03:39,  2.51it/s][A
+ 45%|████▌     | 450/1000 [03:01<03:04,  2.97it/s][A
+ 45%|████▌     | 452/1000 [03:01<02:40,  3.42it/s][A
+ 45%|████▌     | 453/1000 [03:02<03:27,  2.63it/s][A
+ 46%|████▌     | 456/1000 [03:03<03:27,  2.62it/s][A
+ 46%|████▌     | 457/1000 [03:03<03:27,  2.62it/s][A
+ 46%|████▌     | 459/1000 [03:04<02:52,  3.13it/s][A
+ 46%|████▌     | 460/1000 [03:04<02:58,  3.02it/s][A
+ 46%|████▌     | 462/1000 [03:06<04:56,  1.81it/s][A
+ 47%|████▋     | 467/1000 [03:07<02:57,  3.01it/s][A
+ 47%|████▋     | 470/1000 [03:07<02:42,  3.25it/s][A
+ 47%|████▋     | 472/1000 [03:08<02:27,  3.57it/s][A
+ 47%|████▋     | 473/1000 [03:08<02:35,  3.39it/s][A
+ 47%|████▋     | 474/1000 [03:09<03:17,  2.66it/s][A
+ 48%|████▊     | 475/1000 [03:09<03:17,  2.65it/s][A
+ 48%|████▊     | 476/1000 [03:10<03:18,  2.64it/s][A
+ 48%|████▊     | 479/1000 [03:11<03:52,  2.24it/s][A
+ 48%|████▊     | 481/1000 [03:12<03:09,  2.73it/s][A
+ 48%|████▊     | 485/1000 [03:12<02:02,  4.20it/s][A
+ 49%|████▊     | 486/1000 [03:13<02:41,  3.18it/s][A
+ 49%|████▊     | 487/1000 [03:14<03:20,  2.55it/s][A
+ 49%|████▉     | 489/1000 [03:14<02:46,  3.07it/s][A
+ 49%|████▉     | 490/1000 [03:14<02:51,  2.97it/s][A
+ 49%|████▉     | 491/1000 [03:15<02:56,  2.88it/s][A
+ 49%|████▉     | 493/1000 [03:16<03:05,  2.74it/s][A
+ 50%|████▉     | 495/1000 [03:17<03:41,  2.28it/s][A
+ 50%|████▉     | 496/1000 [03:17<04:14,  1.98it/s][A
+ 50%|████▉     | 498/1000 [03:18<03:52,  2.16it/s][A
+ 50%|█████     | 500/1000 [03:19<03:05,  2.70it/s][A
+ 50%|█████     | 501/1000 [03:19<03:06,  2.68it/s][A
+ 51%|█████     | 506/1000 [03:19<01:38,  4.99it/s][A
+ 51%|█████     | 508/1000 [03:20<01:37,  5.05it/s][A
+ 51%|█████     | 509/1000 [03:20<01:50,  4.43it/s][A
+ 51%|█████     | 510/1000 [03:21<02:39,  3.08it/s][A
+ 51%|█████     | 512/1000 [03:22<02:48,  2.90it/s][A
+ 51%|█████▏    | 514/1000 [03:22<02:23,  3.39it/s][A
+ 52%|█████▏    | 517/1000 [03:23<02:14,  3.60it/s][A
+ 52%|█████▏    | 521/1000 [03:24<02:14,  3.55it/s][A
+ 52%|█████▏    | 524/1000 [03:24<01:50,  4.31it/s][A
+ 52%|█████▎    | 525/1000 [03:25<01:59,  3.97it/s][A
+ 53%|█████▎    | 527/1000 [03:26<02:16,  3.46it/s][A
+ 53%|█████▎    | 528/1000 [03:26<02:23,  3.29it/s][A
+ 53%|█████▎    | 529/1000 [03:26<02:30,  3.14it/s][A
+ 53%|█████▎    | 531/1000 [03:27<02:39,  2.94it/s][A
+ 53%|█████▎    | 532/1000 [03:28<03:18,  2.35it/s][A
+ 53%|█████▎    | 534/1000 [03:29<03:10,  2.45it/s][A
+ 54%|█████▎    | 536/1000 [03:31<04:38,  1.67it/s][A
+ 54%|█████▎    | 537/1000 [03:31<04:52,  1.58it/s][A
+ 54%|█████▍    | 539/1000 [03:32<03:38,  2.11it/s][A
+ 54%|█████▍    | 540/1000 [03:32<03:29,  2.19it/s][A
+ 54%|█████▍    | 542/1000 [03:33<03:16,  2.33it/s][A
+ 54%|█████▍    | 544/1000 [03:33<02:38,  2.87it/s][A
+ 55%|█████▍    | 545/1000 [03:34<02:41,  2.81it/s][A
+ 55%|█████▍    | 547/1000 [03:34<02:14,  3.37it/s][A
+ 55%|█████▍    | 549/1000 [03:35<02:28,  3.03it/s][A
+ 55%|█████▌    | 551/1000 [03:36<03:04,  2.44it/s][A
+ 55%|█████▌    | 552/1000 [03:37<03:34,  2.09it/s][A
+ 56%|█████▌    | 555/1000 [03:37<02:23,  3.10it/s][A
+ 56%|█████▌    | 559/1000 [03:37<01:36,  4.59it/s][A
+ 56%|█████▌    | 560/1000 [03:38<01:46,  4.15it/s][A
+ 56%|█████▌    | 562/1000 [03:39<02:27,  2.97it/s][A
+ 56%|█████▋    | 564/1000 [03:39<02:08,  3.40it/s][A
+ 57%|█████▋    | 566/1000 [03:40<01:56,  3.74it/s][A
+ 57%|█████▋    | 567/1000 [03:40<02:04,  3.48it/s][A
+ 57%|█████▋    | 569/1000 [03:41<01:50,  3.91it/s][A
+ 57%|█████▋    | 570/1000 [03:41<02:00,  3.58it/s][A
+ 57%|█████▋    | 571/1000 [03:42<02:44,  2.61it/s][A
+ 57%|█████▋    | 573/1000 [03:42<02:12,  3.22it/s][A
+ 57%|█████▋    | 574/1000 [03:42<02:18,  3.07it/s][A
+ 57%|█████▊    | 575/1000 [03:43<02:23,  2.95it/s][A
+ 58%|█████▊    | 578/1000 [03:44<02:05,  3.37it/s][A
+ 58%|█████▊    | 579/1000 [03:44<02:44,  2.56it/s][A
+ 58%|█████▊    | 581/1000 [03:46<03:10,  2.20it/s][A
+ 58%|█████▊    | 582/1000 [03:46<03:04,  2.27it/s][A
+ 58%|█████▊    | 583/1000 [03:46<02:58,  2.33it/s][A
+ 58%|█████▊    | 584/1000 [03:47<02:53,  2.40it/s][A
+ 59%|█████▊    | 587/1000 [03:47<01:51,  3.71it/s][A
+ 59%|█████▉    | 588/1000 [03:47<02:00,  3.43it/s][A
+ 59%|█████▉    | 589/1000 [03:48<02:42,  2.53it/s][A
+ 59%|█████▉    | 590/1000 [03:49<03:57,  1.72it/s][A
+ 59%|█████▉    | 591/1000 [03:50<03:37,  1.88it/s][A
+ 59%|█████▉    | 592/1000 [03:51<04:02,  1.68it/s][A
+ 59%|█████▉    | 594/1000 [03:51<02:51,  2.37it/s][A
+ 60%|█████▉    | 596/1000 [03:51<02:15,  2.99it/s][A
+ 60%|█████▉    | 599/1000 [03:52<01:36,  4.14it/s][A
+ 60%|██████    | 600/1000 [03:53<02:40,  2.48it/s][A
+ 60%|██████    | 601/1000 [03:53<02:39,  2.51it/s][A
+ 60%|██████    | 602/1000 [03:54<02:37,  2.52it/s][A
+ 60%|██████    | 603/1000 [03:54<02:38,  2.51it/s][A
+ 60%|██████    | 604/1000 [03:55<03:15,  2.02it/s][A
+ 60%|██████    | 605/1000 [03:55<03:03,  2.15it/s][A
+ 61%|██████    | 607/1000 [03:56<02:49,  2.32it/s][A
+ 61%|██████    | 609/1000 [03:56<02:13,  2.93it/s][A
+ 61%|██████    | 612/1000 [03:58<02:20,  2.77it/s][A
+ 61%|██████▏   | 614/1000 [03:58<02:00,  3.21it/s][A
+ 62%|██████▏   | 615/1000 [03:58<02:04,  3.08it/s][A
+ 62%|██████▏   | 617/1000 [03:59<02:38,  2.42it/s][A
+ 62%|██████▏   | 621/1000 [04:00<01:37,  3.87it/s][A
+ 62%|██████▎   | 625/1000 [04:01<01:41,  3.70it/s][A
+ 63%|██████▎   | 627/1000 [04:01<01:34,  3.96it/s][A
+ 63%|██████▎   | 628/1000 [04:02<01:40,  3.69it/s][A
+ 63%|██████▎   | 630/1000 [04:02<01:31,  4.02it/s][A
+ 63%|██████▎   | 631/1000 [04:03<01:40,  3.69it/s][A
+ 63%|██████▎   | 632/1000 [04:03<01:47,  3.41it/s][A
+ 63%|██████▎   | 633/1000 [04:04<02:57,  2.06it/s][A
+ 63%|██████▎   | 634/1000 [04:04<02:48,  2.17it/s][A
+ 64%|██████▎   | 636/1000 [04:05<02:08,  2.84it/s][A
+ 64%|██████▍   | 638/1000 [04:05<01:46,  3.40it/s][A
+ 64%|██████▍   | 641/1000 [04:06<01:19,  4.52it/s][A
+ 64%|██████▍   | 643/1000 [04:06<01:15,  4.71it/s][A
+ 64%|██████▍   | 644/1000 [04:07<01:49,  3.25it/s][A
+ 64%|██████▍   | 645/1000 [04:07<01:54,  3.09it/s][A
+ 65%|██████▍   | 646/1000 [04:08<01:59,  2.97it/s][A
+ 65%|██████▍   | 648/1000 [04:08<01:38,  3.57it/s][A
+ 65%|██████▌   | 651/1000 [04:08<01:14,  4.67it/s][A
+ 66%|██████▌   | 655/1000 [04:09<00:54,  6.30it/s][A
+ 66%|██████▌   | 656/1000 [04:09<01:23,  4.10it/s][A
+ 66%|██████▌   | 657/1000 [04:10<01:31,  3.75it/s][A
+ 66%|██████▌   | 659/1000 [04:11<02:04,  2.74it/s][A
+ 66%|██████▌   | 660/1000 [04:12<02:29,  2.27it/s][A
+ 66%|██████▌   | 662/1000 [04:12<01:59,  2.84it/s][A
+ 66%|██████▋   | 664/1000 [04:13<01:40,  3.35it/s][A
+ 67%|██████▋   | 666/1000 [04:13<01:28,  3.79it/s][A
+ 67%|██████▋   | 670/1000 [04:13<01:01,  5.40it/s][A
+ 67%|██████▋   | 673/1000 [04:14<00:53,  6.07it/s][A
+ 67%|██████▋   | 674/1000 [04:14<01:20,  4.06it/s][A
+ 68%|██████▊   | 675/1000 [04:15<01:47,  3.03it/s][A
+ 68%|██████▊   | 677/1000 [04:17<02:30,  2.14it/s][A
+ 68%|██████▊   | 680/1000 [04:17<01:45,  3.05it/s][A
+ 68%|██████▊   | 681/1000 [04:17<01:47,  2.97it/s][A
+ 68%|██████▊   | 684/1000 [04:18<01:36,  3.29it/s][A
+ 68%|██████▊   | 685/1000 [04:19<01:39,  3.16it/s][A
+ 69%|██████▊   | 686/1000 [04:19<02:05,  2.50it/s][A
+ 69%|██████▉   | 688/1000 [04:20<02:02,  2.55it/s][A
+ 69%|██████▉   | 690/1000 [04:20<01:40,  3.08it/s][A
+ 69%|██████▉   | 691/1000 [04:21<01:43,  2.99it/s][A
+ 69%|██████▉   | 692/1000 [04:21<01:45,  2.91it/s][A
+ 69%|██████▉   | 693/1000 [04:22<01:48,  2.84it/s][A
+ 69%|██████▉   | 694/1000 [04:22<02:20,  2.18it/s][A
+ 70%|██████▉   | 695/1000 [04:23<02:13,  2.28it/s][A
+ 70%|██████▉   | 696/1000 [04:24<02:39,  1.90it/s][A
+ 70%|██████▉   | 697/1000 [04:24<02:27,  2.06it/s][A
+ 70%|██████▉   | 699/1000 [04:25<02:12,  2.28it/s][A
+ 70%|███████   | 702/1000 [04:25<01:43,  2.87it/s][A
+ 70%|███████   | 705/1000 [04:26<01:15,  3.89it/s][A
+ 71%|███████   | 706/1000 [04:27<01:57,  2.49it/s][A
+ 71%|███████   | 707/1000 [04:27<01:57,  2.49it/s][A
+ 71%|███████   | 708/1000 [04:28<01:55,  2.52it/s][A
+ 71%|███████   | 709/1000 [04:30<03:38,  1.33it/s][A
+ 71%|███████   | 710/1000 [04:31<04:07,  1.17it/s][A
+ 71%|███████   | 711/1000 [04:31<03:31,  1.37it/s][A
+ 71%|███████   | 712/1000 [04:32<03:35,  1.34it/s][A
+ 71%|███████▏  | 714/1000 [04:33<02:48,  1.70it/s][A
+ 72%|███████▏  | 715/1000 [04:33<02:34,  1.84it/s][A
+ 72%|███████▏  | 716/1000 [04:34<02:22,  1.99it/s][A
+ 72%|███████▏  | 717/1000 [04:34<02:13,  2.12it/s][A
+ 72%|███████▏  | 718/1000 [04:34<02:06,  2.22it/s][A
+ 72%|███████▏  | 719/1000 [04:35<02:32,  1.84it/s][A
+ 72%|███████▏  | 721/1000 [04:35<01:48,  2.58it/s][A
+ 72%|███████▎  | 725/1000 [04:36<01:01,  4.45it/s][A
+ 73%|███████▎  | 726/1000 [04:37<01:45,  2.60it/s][A
+ 73%|███████▎  | 728/1000 [04:37<01:27,  3.09it/s][A
+ 73%|███████▎  | 730/1000 [04:38<01:16,  3.53it/s][A
+ 73%|███████▎  | 731/1000 [04:38<01:21,  3.31it/s][A
+ 73%|███████▎  | 733/1000 [04:39<01:10,  3.78it/s][A
+ 74%|███████▎  | 735/1000 [04:39<01:03,  4.15it/s][A
+ 74%|███████▎  | 736/1000 [04:40<01:30,  2.92it/s][A
+ 74%|███████▎  | 737/1000 [04:41<01:54,  2.30it/s][A
+ 74%|███████▍  | 739/1000 [04:42<02:28,  1.76it/s][A
+ 74%|███████▍  | 740/1000 [04:43<02:39,  1.63it/s][A
+ 74%|███████▍  | 741/1000 [04:44<02:49,  1.53it/s][A
+ 74%|███████▍  | 744/1000 [04:44<01:57,  2.19it/s][A
+ 74%|███████▍  | 745/1000 [04:45<01:53,  2.25it/s][A
+ 75%|███████▍  | 746/1000 [04:45<01:50,  2.31it/s][A
+ 75%|███████▍  | 748/1000 [04:46<01:26,  2.92it/s][A
+ 75%|███████▍  | 749/1000 [04:46<01:28,  2.83it/s][A
+ 75%|███████▌  | 752/1000 [04:46<01:01,  4.06it/s][A
+ 75%|███████▌  | 753/1000 [04:48<01:44,  2.37it/s][A
+ 75%|███████▌  | 754/1000 [04:48<02:02,  2.01it/s][A
+ 76%|███████▌  | 755/1000 [04:49<01:56,  2.11it/s][A
+ 76%|███████▌  | 757/1000 [04:49<01:28,  2.75it/s][A
+ 76%|███████▌  | 759/1000 [04:50<01:13,  3.30it/s][A
+ 76%|███████▌  | 760/1000 [04:50<01:17,  3.11it/s][A
+ 76%|███████▋  | 764/1000 [04:50<00:47,  4.98it/s][A
+ 77%|███████▋  | 766/1000 [04:51<00:46,  5.02it/s][A
+ 77%|███████▋  | 768/1000 [04:52<00:59,  3.91it/s][A
+ 77%|███████▋  | 770/1000 [04:52<01:07,  3.40it/s][A
+ 77%|███████▋  | 771/1000 [04:53<01:26,  2.66it/s][A
+ 77%|███████▋  | 772/1000 [04:54<01:44,  2.19it/s][A
+ 77%|███████▋  | 773/1000 [04:54<01:40,  2.26it/s][A
+ 78%|███████▊  | 775/1000 [04:55<01:18,  2.88it/s][A
+ 78%|███████▊  | 778/1000 [04:55<00:55,  4.02it/s][A
+ 78%|███████▊  | 780/1000 [04:55<00:51,  4.30it/s][A
+ 78%|███████▊  | 782/1000 [04:56<00:48,  4.53it/s][A
+ 78%|███████▊  | 783/1000 [04:56<00:54,  4.00it/s][A
+ 79%|███████▊  | 786/1000 [04:57<00:42,  4.98it/s][A
+ 79%|███████▊  | 787/1000 [04:57<01:03,  3.35it/s][A
+ 79%|███████▉  | 788/1000 [04:58<01:06,  3.17it/s][A
+ 79%|███████▉  | 789/1000 [04:58<01:09,  3.02it/s][A
+ 79%|███████▉  | 792/1000 [04:59<01:01,  3.39it/s][A
+ 79%|███████▉  | 793/1000 [04:59<01:04,  3.20it/s][A
+ 79%|███████▉  | 794/1000 [05:00<01:07,  3.05it/s][A
+ 80%|███████▉  | 795/1000 [05:00<01:10,  2.92it/s][A
+ 80%|███████▉  | 796/1000 [05:01<01:12,  2.83it/s][A
+ 80%|███████▉  | 797/1000 [05:01<01:13,  2.76it/s][A
+ 80%|███████▉  | 798/1000 [05:01<01:15,  2.67it/s][A
+ 80%|███████▉  | 799/1000 [05:02<01:15,  2.65it/s][A
+ 80%|████████  | 801/1000 [05:02<00:58,  3.38it/s][A
+ 80%|████████  | 802/1000 [05:02<01:02,  3.15it/s][A
+ 80%|████████  | 804/1000 [05:04<01:23,  2.36it/s][A
+ 80%|████████  | 805/1000 [05:05<01:55,  1.69it/s][A
+ 81%|████████  | 806/1000 [05:06<02:03,  1.57it/s][A
+ 81%|████████  | 808/1000 [05:06<01:27,  2.19it/s][A
+ 81%|████████  | 810/1000 [05:06<01:09,  2.75it/s][A
+ 81%|████████  | 811/1000 [05:08<01:40,  1.88it/s][A
+ 81%|████████  | 812/1000 [05:08<01:33,  2.00it/s][A
+ 81%|████████▏ | 814/1000 [05:09<01:24,  2.19it/s][A
+ 82%|████████▏ | 817/1000 [05:09<01:07,  2.73it/s][A
+ 82%|████████▏ | 818/1000 [05:10<01:07,  2.70it/s][A
+ 82%|████████▏ | 819/1000 [05:10<01:07,  2.67it/s][A
+ 82%|████████▏ | 820/1000 [05:11<01:08,  2.64it/s][A
+ 82%|████████▏ | 822/1000 [05:12<01:22,  2.16it/s][A
+ 82%|████████▏ | 823/1000 [05:12<01:19,  2.23it/s][A
+ 82%|████████▏ | 824/1000 [05:13<01:16,  2.30it/s][A
+ 83%|████████▎ | 828/1000 [05:13<00:41,  4.15it/s][A
+ 83%|████████▎ | 829/1000 [05:13<00:45,  3.75it/s][A
+ 83%|████████▎ | 831/1000 [05:14<00:41,  4.11it/s][A
+ 83%|████████▎ | 834/1000 [05:15<00:41,  4.00it/s][A
+ 84%|████████▎ | 835/1000 [05:15<00:44,  3.67it/s][A
+ 84%|████████▎ | 836/1000 [05:16<01:00,  2.71it/s][A
+ 84%|████████▎ | 837/1000 [05:16<01:01,  2.64it/s][A
+ 84%|████████▍ | 839/1000 [05:17<01:13,  2.19it/s][A
+ 84%|████████▍ | 842/1000 [05:18<00:48,  3.23it/s][A
+ 84%|████████▍ | 844/1000 [05:18<00:42,  3.63it/s][A
+ 85%|████████▍ | 847/1000 [05:18<00:33,  4.58it/s][A
+ 85%|████████▌ | 850/1000 [05:19<00:27,  5.36it/s][A
+ 85%|████████▌ | 851/1000 [05:19<00:32,  4.64it/s][A
+ 85%|████████▌ | 853/1000 [05:20<00:30,  4.79it/s][A
+ 86%|████████▌ | 855/1000 [05:20<00:29,  4.90it/s][A
+ 86%|████████▌ | 856/1000 [05:20<00:33,  4.25it/s][A
+ 86%|████████▌ | 857/1000 [05:21<00:38,  3.72it/s][A
+ 86%|████████▌ | 858/1000 [05:21<00:41,  3.39it/s][A
+ 86%|████████▌ | 859/1000 [05:22<00:44,  3.16it/s][A
+ 86%|████████▌ | 860/1000 [05:23<01:13,  1.91it/s][A
+ 86%|████████▋ | 864/1000 [05:23<00:31,  4.31it/s][A
+ 87%|████████▋ | 868/1000 [05:23<00:18,  7.18it/s][A
+ 87%|████████▋ | 870/1000 [05:23<00:15,  8.34it/s][A
+ 87%|████████▋ | 873/1000 [05:23<00:11, 10.82it/s][A
+ 88%|████████▊ | 877/1000 [05:23<00:08, 14.17it/s][A
+ 88%|████████▊ | 880/1000 [05:23<00:07, 16.76it/s][A
+ 88%|████████▊ | 883/1000 [05:24<00:08, 14.13it/s][A
+ 89%|████████▉ | 890/1000 [05:24<00:05, 21.74it/s][A
+ 89%|████████▉ | 893/1000 [05:24<00:05, 18.75it/s][A
+ 90%|████████▉ | 896/1000 [05:24<00:05, 19.52it/s][A
+ 90%|████████▉ | 899/1000 [05:24<00:05, 20.15it/s][A
+ 90%|█████████ | 904/1000 [05:25<00:03, 24.50it/s][A
+ 91%|█████████ | 908/1000 [05:25<00:04, 22.46it/s][A
+ 91%|█████████▏| 913/1000 [05:25<00:03, 23.26it/s][A
+ 92%|█████████▏| 918/1000 [05:25<00:03, 25.42it/s][A
+ 92%|█████████▏| 921/1000 [05:25<00:03, 25.43it/s][A
+ 93%|█████████▎| 927/1000 [05:25<00:02, 31.62it/s][A
+ 93%|█████████▎| 931/1000 [05:26<00:02, 27.88it/s][A
+ 93%|█████████▎| 934/1000 [05:26<00:02, 27.53it/s][A
+ 94%|█████████▍| 943/1000 [05:26<00:01, 38.24it/s][A
+ 95%|█████████▍| 947/1000 [05:26<00:01, 32.01it/s][A
+ 95%|█████████▌| 953/1000 [05:26<00:01, 36.23it/s][A
+ 96%|█████████▌| 958/1000 [05:26<00:01, 35.46it/s][A
+ 96%|█████████▋| 964/1000 [05:26<00:00, 39.54it/s][A
+ 97%|█████████▋| 970/1000 [05:26<00:00, 43.17it/s][A
+ 98%|█████████▊| 975/1000 [05:27<00:00, 41.01it/s][A
+ 98%|█████████▊| 980/1000 [05:27<00:00, 32.29it/s][A
+ 98%|█████████▊| 984/1000 [05:27<00:00, 30.40it/s][A
+ 99%|█████████▉| 988/1000 [05:27<00:00, 28.15it/s][A
+ 99%|█████████▉| 992/1000 [05:27<00:00, 25.69it/s][A
+100%|█████████▉| 996/1000 [05:27<00:00, 27.68it/s][A
+100%|█████████▉| 999/1000 [05:28<00:00, 18.95it/s][A100%|██████████| 1000/1000 [05:28<00:00,  3.04it/s]
+ 20%|██        | 1000/4983 [07:04<28:11,  2.35it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s][A
+  0%|          | 1/1000 [00:07<1:58:37,  7.12s/it][A
+  0%|          | 2/1000 [00:09<1:10:00,  4.21s/it][A
+  0%|          | 3/1000 [00:09<40:46,  2.45s/it]  [A
+  0%|          | 4/1000 [00:13<51:22,  3.09s/it][A
+  0%|          | 5/1000 [00:14<37:16,  2.25s/it][A
+  1%|          | 7/1000 [00:14<19:59,  1.21s/it][A
+  1%|          | 8/1000 [00:15<16:18,  1.01it/s][A
+  1%|          | 9/1000 [00:16<15:13,  1.09it/s][A
+  1%|          | 11/1000 [00:17<12:35,  1.31it/s][A
+  1%|          | 12/1000 [00:17<11:04,  1.49it/s][A
+  1%|▏         | 14/1000 [00:18<10:20,  1.59it/s][A
+  2%|▏         | 15/1000 [00:19<10:53,  1.51it/s][A
+  2%|▏         | 17/1000 [00:19<07:49,  2.09it/s][A
+  2%|▏         | 18/1000 [00:20<08:49,  1.85it/s][A
+  2%|▏         | 20/1000 [00:22<10:12,  1.60it/s][A
+  2%|▏         | 21/1000 [00:22<09:20,  1.75it/s][A
+  2%|▏         | 24/1000 [00:22<05:50,  2.78it/s][A
+  2%|▎         | 25/1000 [00:23<05:54,  2.75it/s][A
+  3%|▎         | 27/1000 [00:23<04:55,  3.30it/s][A
+  3%|▎         | 29/1000 [00:24<04:21,  3.71it/s][A
+  3%|▎         | 30/1000 [00:24<05:52,  2.75it/s][A
+  3%|▎         | 31/1000 [00:25<05:55,  2.72it/s][A
+  3%|▎         | 33/1000 [00:26<08:20,  1.93it/s][A
+  3%|▎         | 34/1000 [00:27<07:52,  2.05it/s][A
+  4%|▎         | 35/1000 [00:27<07:28,  2.15it/s][A
+  4%|▎         | 36/1000 [00:27<07:08,  2.25it/s][A
+  4%|▎         | 37/1000 [00:28<08:29,  1.89it/s][A
+  4%|▍         | 38/1000 [00:29<11:18,  1.42it/s][A
+  4%|▍         | 39/1000 [00:30<09:52,  1.62it/s][A
+  4%|▍         | 40/1000 [00:30<08:48,  1.82it/s][A
+  4%|▍         | 42/1000 [00:30<06:13,  2.56it/s][A
+  4%|▍         | 43/1000 [00:31<06:12,  2.57it/s][A
+  4%|▍         | 44/1000 [00:31<06:11,  2.58it/s][A
+  4%|▍         | 45/1000 [00:32<06:10,  2.58it/s][A
+  5%|▍         | 46/1000 [00:32<07:51,  2.02it/s][A
+  5%|▍         | 48/1000 [00:33<05:44,  2.76it/s][A
+  5%|▌         | 51/1000 [00:33<03:59,  3.97it/s][A
+  5%|▌         | 53/1000 [00:34<05:36,  2.82it/s][A
+  5%|▌         | 54/1000 [00:35<05:41,  2.77it/s][A
+  6%|▌         | 55/1000 [00:35<05:45,  2.73it/s][A
+  6%|▌         | 56/1000 [00:35<05:50,  2.69it/s][A
+  6%|▌         | 59/1000 [00:36<04:56,  3.18it/s][A
+  6%|▌         | 61/1000 [00:37<05:17,  2.96it/s][A
+  6%|▌         | 62/1000 [00:37<05:25,  2.89it/s][A
+  6%|▋         | 63/1000 [00:38<05:32,  2.82it/s][A
+  6%|▋         | 64/1000 [00:38<05:43,  2.72it/s][A
+  6%|▋         | 65/1000 [00:39<05:47,  2.69it/s][A
+  7%|▋         | 66/1000 [00:39<07:25,  2.10it/s][A
+  7%|▋         | 67/1000 [00:40<07:02,  2.21it/s][A
+  7%|▋         | 68/1000 [00:40<06:45,  2.30it/s][A
+  7%|▋         | 70/1000 [00:41<05:04,  3.05it/s][A
+  7%|▋         | 71/1000 [00:41<05:17,  2.92it/s][A
+  7%|▋         | 73/1000 [00:41<04:21,  3.55it/s][A
+  7%|▋         | 74/1000 [00:42<04:42,  3.27it/s][A
+  8%|▊         | 77/1000 [00:42<03:21,  4.57it/s][A
+  8%|▊         | 79/1000 [00:43<04:13,  3.64it/s][A
+  8%|▊         | 80/1000 [00:43<04:31,  3.39it/s][A
+  8%|▊         | 81/1000 [00:44<04:48,  3.18it/s][A
+  8%|▊         | 83/1000 [00:44<05:12,  2.93it/s][A
+  8%|▊         | 85/1000 [00:45<04:24,  3.46it/s][A
+  9%|▊         | 86/1000 [00:45<04:42,  3.24it/s][A
+  9%|▉         | 88/1000 [00:46<04:03,  3.75it/s][A
+  9%|▉         | 89/1000 [00:46<04:24,  3.44it/s][A
+  9%|▉         | 90/1000 [00:46<04:43,  3.21it/s][A
+  9%|▉         | 93/1000 [00:48<06:15,  2.42it/s][A
+ 10%|▉         | 96/1000 [00:49<06:03,  2.48it/s][A
+ 10%|▉         | 97/1000 [00:49<06:01,  2.50it/s][A
+ 10%|▉         | 98/1000 [00:50<07:04,  2.12it/s][A
+ 10%|█         | 100/1000 [00:51<05:35,  2.68it/s][A
+ 10%|█         | 102/1000 [00:51<05:39,  2.65it/s][A
+ 10%|█         | 103/1000 [00:52<05:40,  2.63it/s][A
+ 10%|█         | 104/1000 [00:52<05:41,  2.62it/s][A
+ 10%|█         | 105/1000 [00:53<07:08,  2.09it/s][A
+ 11%|█         | 107/1000 [00:53<05:25,  2.75it/s][A
+ 11%|█         | 108/1000 [00:54<05:29,  2.71it/s][A
+ 11%|█         | 110/1000 [00:54<04:28,  3.32it/s][A
+ 11%|█▏        | 113/1000 [00:54<03:17,  4.48it/s][A
+ 11%|█▏        | 114/1000 [00:55<03:43,  3.97it/s][A
+ 12%|█▏        | 115/1000 [00:55<04:06,  3.59it/s][A
+ 12%|█▏        | 117/1000 [00:56<03:38,  4.04it/s][A
+ 12%|█▏        | 118/1000 [00:56<04:03,  3.62it/s][A
+ 12%|█▏        | 119/1000 [00:56<04:24,  3.33it/s][A
+ 12%|█▏        | 120/1000 [00:57<04:43,  3.11it/s][A
+ 12%|█▏        | 124/1000 [00:58<03:38,  4.01it/s][A
+ 12%|█▎        | 125/1000 [00:58<03:58,  3.67it/s][A
+ 13%|█▎        | 126/1000 [00:58<04:17,  3.39it/s][A
+ 13%|█▎        | 127/1000 [00:59<04:34,  3.18it/s][A
+ 13%|█▎        | 128/1000 [00:59<04:48,  3.02it/s][A
+ 13%|█▎        | 129/1000 [01:00<04:59,  2.90it/s][A
+ 13%|█▎        | 130/1000 [01:00<05:08,  2.82it/s][A
+ 13%|█▎        | 131/1000 [01:01<06:48,  2.13it/s][A
+ 13%|█▎        | 132/1000 [01:01<06:27,  2.24it/s][A
+ 13%|█▎        | 133/1000 [01:01<06:11,  2.33it/s][A
+ 13%|█▎        | 134/1000 [01:02<07:42,  1.87it/s][A
+ 14%|█▎        | 135/1000 [01:03<07:04,  2.04it/s][A
+ 14%|█▎        | 136/1000 [01:03<06:37,  2.17it/s][A
+ 14%|█▎        | 137/1000 [01:03<06:18,  2.28it/s][A
+ 14%|█▍        | 140/1000 [01:04<03:48,  3.77it/s][A
+ 14%|█▍        | 143/1000 [01:05<03:43,  3.83it/s][A
+ 14%|█▍        | 145/1000 [01:05<04:14,  3.36it/s][A
+ 15%|█▍        | 146/1000 [01:06<05:24,  2.63it/s][A
+ 15%|█▍        | 147/1000 [01:07<07:41,  1.85it/s][A
+ 15%|█▌        | 150/1000 [01:08<04:58,  2.85it/s][A
+ 15%|█▌        | 151/1000 [01:08<05:03,  2.80it/s][A
+ 15%|█▌        | 152/1000 [01:09<06:14,  2.26it/s][A
+ 15%|█▌        | 153/1000 [01:09<06:03,  2.33it/s][A
+ 15%|█▌        | 154/1000 [01:10<05:55,  2.38it/s][A
+ 16%|█▌        | 159/1000 [01:10<03:31,  3.98it/s][A
+ 16%|█▌        | 160/1000 [01:12<05:27,  2.56it/s][A
+ 16%|█▌        | 162/1000 [01:12<04:39,  3.00it/s][A
+ 16%|█▋        | 164/1000 [01:13<04:52,  2.86it/s][A
+ 17%|█▋        | 166/1000 [01:13<04:12,  3.31it/s][A
+ 17%|█▋        | 167/1000 [01:13<04:24,  3.15it/s][A
+ 17%|█▋        | 169/1000 [01:14<03:48,  3.63it/s][A
+ 17%|█▋        | 170/1000 [01:14<04:06,  3.37it/s][A
+ 17%|█▋        | 171/1000 [01:15<06:40,  2.07it/s][A
+ 17%|█▋        | 172/1000 [01:16<07:37,  1.81it/s][A
+ 18%|█▊        | 175/1000 [01:17<04:43,  2.91it/s][A
+ 18%|█▊        | 176/1000 [01:17<04:50,  2.84it/s][A
+ 18%|█▊        | 179/1000 [01:17<03:26,  3.98it/s][A
+ 18%|█▊        | 181/1000 [01:18<03:11,  4.29it/s][A
+ 18%|█▊        | 183/1000 [01:18<03:00,  4.53it/s][A
+ 18%|█▊        | 185/1000 [01:19<02:52,  4.71it/s][A
+ 19%|█▊        | 186/1000 [01:19<04:12,  3.22it/s][A
+ 19%|█▉        | 188/1000 [01:20<03:39,  3.69it/s][A
+ 19%|█▉        | 189/1000 [01:20<03:57,  3.42it/s][A
+ 19%|█▉        | 190/1000 [01:20<04:13,  3.20it/s][A
+ 19%|█▉        | 191/1000 [01:22<09:25,  1.43it/s][A
+ 19%|█▉        | 193/1000 [01:23<07:42,  1.74it/s][A
+ 19%|█▉        | 194/1000 [01:24<07:09,  1.88it/s][A
+ 20%|█▉        | 195/1000 [01:24<06:40,  2.01it/s][A
+ 20%|█▉        | 197/1000 [01:24<04:59,  2.68it/s][A
+ 20%|█▉        | 199/1000 [01:25<04:05,  3.26it/s][A
+ 20%|██        | 201/1000 [01:25<03:34,  3.73it/s][A
+ 20%|██        | 202/1000 [01:25<03:52,  3.43it/s][A
+ 20%|██        | 204/1000 [01:26<03:23,  3.90it/s][A
+ 21%|██        | 207/1000 [01:27<03:25,  3.86it/s][A
+ 21%|██        | 210/1000 [01:27<02:45,  4.78it/s][A
+ 21%|██        | 211/1000 [01:27<03:05,  4.24it/s][A
+ 21%|██        | 212/1000 [01:28<03:26,  3.81it/s][A
+ 21%|██▏       | 214/1000 [01:28<03:07,  4.20it/s][A
+ 22%|██▏       | 217/1000 [01:29<03:11,  4.08it/s][A
+ 22%|██▏       | 219/1000 [01:29<02:59,  4.35it/s][A
+ 22%|██▏       | 220/1000 [01:30<03:19,  3.92it/s][A
+ 22%|██▏       | 221/1000 [01:30<03:38,  3.57it/s][A
+ 22%|██▏       | 224/1000 [01:30<02:43,  4.75it/s][A
+ 22%|██▎       | 225/1000 [01:32<05:47,  2.23it/s][A
+ 23%|██▎       | 226/1000 [01:32<05:36,  2.30it/s][A
+ 23%|██▎       | 228/1000 [01:33<04:27,  2.89it/s][A
+ 23%|██▎       | 229/1000 [01:34<05:33,  2.31it/s][A
+ 23%|██▎       | 230/1000 [01:34<05:24,  2.37it/s][A
+ 23%|██▎       | 232/1000 [01:34<04:13,  3.03it/s][A
+ 24%|██▎       | 235/1000 [01:35<04:31,  2.82it/s][A
+ 24%|██▎       | 236/1000 [01:36<05:29,  2.32it/s][A
+ 24%|██▍       | 240/1000 [01:37<03:19,  3.82it/s][A
+ 24%|██▍       | 242/1000 [01:37<03:42,  3.41it/s][A
+ 24%|██▍       | 244/1000 [01:38<03:20,  3.77it/s][A
+ 24%|██▍       | 245/1000 [01:39<04:22,  2.88it/s][A
+ 25%|██▍       | 248/1000 [01:39<03:12,  3.90it/s][A
+ 25%|██▍       | 249/1000 [01:40<04:14,  2.95it/s][A
+ 25%|██▌       | 250/1000 [01:40<04:20,  2.88it/s][A
+ 25%|██▌       | 252/1000 [01:40<03:38,  3.42it/s][A
+ 25%|██▌       | 253/1000 [01:41<04:52,  2.56it/s][A
+ 26%|██▌       | 255/1000 [01:42<03:56,  3.14it/s][A
+ 26%|██▌       | 256/1000 [01:43<06:03,  2.05it/s][A
+ 26%|██▌       | 258/1000 [01:43<04:40,  2.64it/s][A
+ 26%|██▌       | 260/1000 [01:44<04:41,  2.63it/s][A
+ 26%|██▌       | 262/1000 [01:44<03:54,  3.15it/s][A
+ 26%|██▋       | 263/1000 [01:45<04:03,  3.03it/s][A
+ 26%|██▋       | 265/1000 [01:45<04:18,  2.84it/s][A
+ 27%|██▋       | 267/1000 [01:46<03:38,  3.35it/s][A
+ 27%|██▋       | 268/1000 [01:46<03:50,  3.18it/s][A
+ 27%|██▋       | 270/1000 [01:47<03:17,  3.70it/s][A
+ 27%|██▋       | 271/1000 [01:47<03:33,  3.42it/s][A
+ 27%|██▋       | 274/1000 [01:47<02:36,  4.63it/s][A
+ 28%|██▊       | 275/1000 [01:48<02:58,  4.07it/s][A
+ 28%|██▊       | 277/1000 [01:48<02:43,  4.42it/s][A
+ 28%|██▊       | 278/1000 [01:49<03:05,  3.90it/s][A
+ 28%|██▊       | 279/1000 [01:49<03:24,  3.53it/s][A
+ 28%|██▊       | 280/1000 [01:49<03:40,  3.27it/s][A
+ 28%|██▊       | 281/1000 [01:50<06:15,  1.91it/s][A
+ 28%|██▊       | 282/1000 [01:51<05:48,  2.06it/s][A
+ 28%|██▊       | 283/1000 [01:51<05:27,  2.19it/s][A
+ 28%|██▊       | 284/1000 [01:52<06:28,  1.84it/s][A
+ 28%|██▊       | 285/1000 [01:52<05:55,  2.01it/s][A
+ 29%|██▊       | 286/1000 [01:53<05:30,  2.16it/s][A
+ 29%|██▊       | 287/1000 [01:53<06:33,  1.81it/s][A
+ 29%|██▉       | 288/1000 [01:54<05:57,  1.99it/s][A
+ 29%|██▉       | 289/1000 [01:54<05:32,  2.14it/s][A
+ 29%|██▉       | 290/1000 [01:55<05:14,  2.26it/s][A
+ 29%|██▉       | 291/1000 [01:55<05:05,  2.32it/s][A
+ 29%|██▉       | 293/1000 [01:55<03:46,  3.12it/s][A
+ 29%|██▉       | 294/1000 [01:57<06:11,  1.90it/s][A
+ 30%|██▉       | 295/1000 [01:57<05:45,  2.04it/s][A
+ 30%|██▉       | 297/1000 [01:58<05:13,  2.24it/s][A
+ 30%|███       | 300/1000 [01:59<04:51,  2.40it/s][A
+ 30%|███       | 302/1000 [01:59<04:02,  2.88it/s][A
+ 31%|███       | 307/1000 [02:00<02:23,  4.83it/s][A
+ 31%|███       | 308/1000 [02:00<02:39,  4.35it/s][A
+ 31%|███       | 311/1000 [02:00<02:13,  5.18it/s][A
+ 31%|███▏      | 313/1000 [02:01<02:12,  5.20it/s][A
+ 31%|███▏      | 314/1000 [02:02<03:11,  3.57it/s][A
+ 32%|███▏      | 316/1000 [02:02<03:32,  3.22it/s][A
+ 32%|███▏      | 318/1000 [02:03<03:46,  3.01it/s][A
+ 32%|███▏      | 320/1000 [02:04<03:16,  3.46it/s][A
+ 32%|███▏      | 321/1000 [02:04<03:27,  3.27it/s][A
+ 32%|███▏      | 322/1000 [02:04<03:37,  3.12it/s][A
+ 32%|███▎      | 325/1000 [02:05<02:37,  4.28it/s][A
+ 33%|███▎      | 326/1000 [02:05<03:41,  3.04it/s][A
+ 33%|███▎      | 329/1000 [02:07<04:32,  2.46it/s][A
+ 33%|███▎      | 332/1000 [02:07<03:19,  3.34it/s][A
+ 33%|███▎      | 334/1000 [02:08<02:59,  3.70it/s][A
+ 34%|███▎      | 336/1000 [02:08<02:44,  4.04it/s][A
+ 34%|███▍      | 338/1000 [02:10<04:57,  2.23it/s][A
+ 34%|███▍      | 340/1000 [02:10<04:07,  2.67it/s][A
+ 34%|███▍      | 341/1000 [02:11<04:07,  2.66it/s][A
+ 34%|███▍      | 342/1000 [02:12<04:57,  2.21it/s][A
+ 34%|███▍      | 343/1000 [02:12<04:46,  2.29it/s][A
+ 34%|███▍      | 344/1000 [02:13<06:37,  1.65it/s][A
+ 34%|███▍      | 345/1000 [02:13<06:00,  1.82it/s][A
+ 35%|███▍      | 346/1000 [02:14<05:30,  1.98it/s][A
+ 35%|███▍      | 347/1000 [02:14<05:12,  2.09it/s][A
+ 35%|███▍      | 349/1000 [02:15<03:49,  2.84it/s][A
+ 35%|███▌      | 350/1000 [02:15<03:53,  2.78it/s][A
+ 35%|███▌      | 351/1000 [02:16<05:01,  2.16it/s][A
+ 35%|███▌      | 352/1000 [02:16<04:46,  2.26it/s][A
+ 35%|███▌      | 353/1000 [02:17<04:36,  2.34it/s][A
+ 35%|███▌      | 354/1000 [02:17<05:38,  1.91it/s][A
+ 36%|███▌      | 356/1000 [02:18<04:02,  2.66it/s][A
+ 36%|███▌      | 359/1000 [02:18<02:43,  3.92it/s][A
+ 36%|███▌      | 360/1000 [02:18<02:58,  3.58it/s][A
+ 36%|███▌      | 362/1000 [02:19<02:41,  3.96it/s][A
+ 36%|███▋      | 364/1000 [02:19<02:27,  4.31it/s][A
+ 37%|███▋      | 367/1000 [02:21<03:40,  2.87it/s][A
+ 37%|███▋      | 368/1000 [02:22<05:44,  1.83it/s][A
+ 37%|███▋      | 370/1000 [02:23<05:50,  1.80it/s][A
+ 37%|███▋      | 371/1000 [02:24<05:32,  1.89it/s][A
+ 37%|███▋      | 374/1000 [02:24<03:40,  2.85it/s][A
+ 38%|███▊      | 376/1000 [02:25<03:09,  3.29it/s][A
+ 38%|███▊      | 377/1000 [02:25<04:00,  2.59it/s][A
+ 38%|███▊      | 379/1000 [02:26<03:19,  3.11it/s][A
+ 38%|███▊      | 380/1000 [02:26<03:27,  2.99it/s][A
+ 38%|███▊      | 381/1000 [02:27<03:34,  2.89it/s][A
+ 38%|███▊      | 383/1000 [02:27<02:57,  3.48it/s][A
+ 38%|███▊      | 384/1000 [02:27<03:10,  3.24it/s][A
+ 39%|███▊      | 386/1000 [02:28<03:27,  2.96it/s][A
+ 39%|███▉      | 388/1000 [02:29<02:57,  3.44it/s][A
+ 39%|███▉      | 389/1000 [02:29<03:09,  3.23it/s][A
+ 39%|███▉      | 390/1000 [02:30<04:11,  2.42it/s][A
+ 39%|███▉      | 392/1000 [02:30<03:19,  3.05it/s][A
+ 39%|███▉      | 394/1000 [02:30<02:49,  3.58it/s][A
+ 40%|███▉      | 395/1000 [02:31<03:01,  3.33it/s][A
+ 40%|███▉      | 398/1000 [02:32<03:24,  2.95it/s][A
+ 40%|████      | 400/1000 [02:32<02:56,  3.40it/s][A
+ 40%|████      | 401/1000 [02:34<04:31,  2.21it/s][A
+ 40%|████      | 402/1000 [02:34<05:10,  1.93it/s][A
+ 40%|████      | 403/1000 [02:35<04:51,  2.04it/s][A
+ 40%|████      | 405/1000 [02:36<04:27,  2.23it/s][A
+ 41%|████      | 406/1000 [02:36<04:18,  2.29it/s][A
+ 41%|████      | 407/1000 [02:36<04:11,  2.35it/s][A
+ 41%|████      | 409/1000 [02:37<03:15,  3.02it/s][A
+ 41%|████      | 410/1000 [02:37<03:22,  2.91it/s][A
+ 41%|████      | 412/1000 [02:38<03:32,  2.77it/s][A
+ 41%|████▏     | 414/1000 [02:38<02:58,  3.28it/s][A
+ 42%|████▏     | 415/1000 [02:40<05:27,  1.79it/s][A
+ 42%|████▏     | 419/1000 [02:41<03:30,  2.76it/s][A
+ 42%|████▏     | 420/1000 [02:41<04:09,  2.33it/s][A
+ 42%|████▏     | 423/1000 [02:42<02:57,  3.26it/s][A
+ 42%|████▏     | 424/1000 [02:42<03:04,  3.12it/s][A
+ 42%|████▎     | 425/1000 [02:43<04:38,  2.07it/s][A
+ 43%|████▎     | 429/1000 [02:44<03:10,  2.99it/s][A
+ 43%|████▎     | 430/1000 [02:45<03:15,  2.92it/s][A
+ 43%|████▎     | 432/1000 [02:45<02:48,  3.37it/s][A
+ 43%|████▎     | 434/1000 [02:46<03:03,  3.08it/s][A
+ 44%|████▎     | 435/1000 [02:46<03:09,  2.97it/s][A
+ 44%|████▎     | 437/1000 [02:46<02:42,  3.47it/s][A
+ 44%|████▍     | 443/1000 [02:47<01:26,  6.42it/s][A
+ 45%|████▍     | 446/1000 [02:47<01:21,  6.78it/s][A
+ 45%|████▍     | 447/1000 [02:48<01:37,  5.66it/s][A
+ 45%|████▌     | 450/1000 [02:49<02:17,  4.00it/s][A
+ 45%|████▌     | 452/1000 [02:50<03:00,  3.03it/s][A
+ 45%|████▌     | 453/1000 [02:50<03:05,  2.96it/s][A
+ 46%|████▌     | 455/1000 [02:51<03:43,  2.44it/s][A
+ 46%|████▌     | 457/1000 [02:52<03:06,  2.90it/s][A
+ 46%|████▌     | 459/1000 [02:52<02:41,  3.35it/s][A
+ 46%|████▌     | 460/1000 [02:53<02:51,  3.15it/s][A
+ 46%|████▋     | 463/1000 [02:53<02:06,  4.24it/s][A
+ 47%|████▋     | 466/1000 [02:54<02:35,  3.44it/s][A
+ 47%|████▋     | 467/1000 [02:55<03:13,  2.75it/s][A
+ 47%|████▋     | 468/1000 [02:56<03:51,  2.29it/s][A
+ 47%|████▋     | 470/1000 [02:56<03:07,  2.83it/s][A
+ 47%|████▋     | 472/1000 [02:56<02:38,  3.33it/s][A
+ 48%|████▊     | 475/1000 [02:57<02:00,  4.36it/s][A
+ 48%|████▊     | 476/1000 [02:57<02:13,  3.94it/s][A
+ 48%|████▊     | 477/1000 [02:58<03:05,  2.82it/s][A
+ 48%|████▊     | 478/1000 [02:59<04:33,  1.91it/s][A
+ 48%|████▊     | 479/1000 [03:00<05:49,  1.49it/s][A
+ 48%|████▊     | 480/1000 [03:01<05:11,  1.67it/s][A
+ 48%|████▊     | 481/1000 [03:01<04:42,  1.84it/s][A
+ 48%|████▊     | 483/1000 [03:01<03:23,  2.54it/s][A
+ 48%|████▊     | 485/1000 [03:02<02:43,  3.15it/s][A
+ 49%|████▊     | 486/1000 [03:02<02:52,  2.97it/s][A
+ 49%|████▊     | 487/1000 [03:03<02:58,  2.88it/s][A
+ 49%|████▉     | 488/1000 [03:03<03:02,  2.80it/s][A
+ 49%|████▉     | 489/1000 [03:04<04:50,  1.76it/s][A
+ 49%|████▉     | 490/1000 [03:05<04:24,  1.93it/s][A
+ 49%|████▉     | 492/1000 [03:05<03:54,  2.17it/s][A
+ 49%|████▉     | 493/1000 [03:06<05:18,  1.59it/s][A
+ 49%|████▉     | 494/1000 [03:08<07:21,  1.15it/s][A
+ 50%|████▉     | 495/1000 [03:09<07:09,  1.18it/s][A
+ 50%|████▉     | 496/1000 [03:10<06:59,  1.20it/s][A
+ 50%|████▉     | 497/1000 [03:10<05:56,  1.41it/s][A
+ 50%|████▉     | 498/1000 [03:10<05:10,  1.62it/s][A
+ 50%|█████     | 501/1000 [03:11<03:30,  2.37it/s][A
+ 50%|█████     | 505/1000 [03:12<02:06,  3.90it/s][A
+ 51%|█████     | 508/1000 [03:12<01:45,  4.66it/s][A
+ 51%|█████     | 510/1000 [03:12<01:42,  4.77it/s][A
+ 51%|█████▏    | 513/1000 [03:13<01:28,  5.51it/s][A
+ 51%|█████▏    | 514/1000 [03:13<01:42,  4.74it/s][A
+ 52%|█████▏    | 515/1000 [03:14<02:28,  3.26it/s][A
+ 52%|█████▏    | 516/1000 [03:14<02:36,  3.09it/s][A
+ 52%|█████▏    | 517/1000 [03:16<04:46,  1.69it/s][A
+ 52%|█████▏    | 518/1000 [03:16<04:22,  1.83it/s][A
+ 52%|█████▏    | 520/1000 [03:17<03:14,  2.47it/s][A
+ 52%|█████▏    | 523/1000 [03:17<02:13,  3.57it/s][A
+ 52%|█████▏    | 524/1000 [03:18<02:22,  3.33it/s][A
+ 52%|█████▎    | 525/1000 [03:18<02:31,  3.14it/s][A
+ 53%|█████▎    | 527/1000 [03:18<02:09,  3.67it/s][A
+ 53%|█████▎    | 529/1000 [03:19<02:59,  2.63it/s][A
+ 53%|█████▎    | 531/1000 [03:20<02:29,  3.13it/s][A
+ 54%|█████▎    | 535/1000 [03:20<01:38,  4.73it/s][A
+ 54%|█████▎    | 536/1000 [03:21<01:50,  4.21it/s][A
+ 54%|█████▍    | 538/1000 [03:21<01:43,  4.45it/s][A
+ 54%|█████▍    | 540/1000 [03:21<01:38,  4.65it/s][A
+ 54%|█████▍    | 541/1000 [03:23<02:56,  2.60it/s][A
+ 54%|█████▍    | 542/1000 [03:23<03:32,  2.16it/s][A
+ 54%|█████▍    | 544/1000 [03:24<02:46,  2.74it/s][A
+ 55%|█████▍    | 546/1000 [03:25<02:49,  2.68it/s][A
+ 55%|█████▍    | 547/1000 [03:25<02:50,  2.66it/s][A
+ 55%|█████▍    | 548/1000 [03:25<02:51,  2.64it/s][A
+ 55%|█████▍    | 549/1000 [03:26<03:33,  2.11it/s][A
+ 55%|█████▌    | 550/1000 [03:26<03:23,  2.21it/s][A
+ 55%|█████▌    | 551/1000 [03:27<03:18,  2.27it/s][A
+ 55%|█████▌    | 552/1000 [03:28<04:48,  1.56it/s][A
+ 55%|█████▌    | 554/1000 [03:29<03:57,  1.88it/s][A
+ 56%|█████▌    | 556/1000 [03:29<02:58,  2.49it/s][A
+ 56%|█████▌    | 560/1000 [03:30<02:09,  3.40it/s][A
+ 56%|█████▌    | 561/1000 [03:31<02:42,  2.70it/s][A
+ 56%|█████▋    | 564/1000 [03:31<01:59,  3.65it/s][A
+ 56%|█████▋    | 565/1000 [03:32<02:08,  3.38it/s][A
+ 57%|█████▋    | 566/1000 [03:32<02:15,  3.19it/s][A
+ 57%|█████▋    | 567/1000 [03:33<03:33,  2.03it/s][A
+ 57%|█████▋    | 569/1000 [03:34<02:44,  2.62it/s][A
+ 57%|█████▋    | 570/1000 [03:34<02:45,  2.61it/s][A
+ 57%|█████▋    | 571/1000 [03:34<02:45,  2.59it/s][A
+ 57%|█████▋    | 573/1000 [03:35<02:12,  3.23it/s][A
+ 57%|█████▊    | 575/1000 [03:36<02:23,  2.95it/s][A
+ 58%|█████▊    | 576/1000 [03:36<02:28,  2.86it/s][A
+ 58%|█████▊    | 577/1000 [03:36<02:31,  2.79it/s][A
+ 58%|█████▊    | 578/1000 [03:37<02:36,  2.69it/s][A
+ 58%|█████▊    | 579/1000 [03:37<02:38,  2.65it/s][A
+ 58%|█████▊    | 581/1000 [03:37<02:05,  3.34it/s][A
+ 58%|█████▊    | 582/1000 [03:38<02:52,  2.43it/s][A
+ 58%|█████▊    | 583/1000 [03:39<02:49,  2.46it/s][A
+ 58%|█████▊    | 585/1000 [03:39<02:46,  2.50it/s][A
+ 59%|█████▉    | 589/1000 [03:40<01:58,  3.46it/s][A
+ 59%|█████▉    | 590/1000 [03:41<02:05,  3.27it/s][A
+ 59%|█████▉    | 591/1000 [03:41<02:43,  2.51it/s][A
+ 59%|█████▉    | 592/1000 [03:42<03:15,  2.08it/s][A
+ 59%|█████▉    | 594/1000 [03:43<02:31,  2.68it/s][A
+ 60%|█████▉    | 595/1000 [03:43<02:32,  2.65it/s][A
+ 60%|█████▉    | 596/1000 [03:44<03:10,  2.12it/s][A
+ 60%|█████▉    | 598/1000 [03:45<02:56,  2.27it/s][A
+ 60%|██████    | 601/1000 [03:45<01:58,  3.36it/s][A
+ 60%|██████    | 602/1000 [03:45<02:05,  3.18it/s][A
+ 60%|██████    | 605/1000 [03:46<01:32,  4.27it/s][A
+ 61%|██████    | 606/1000 [03:47<02:10,  3.02it/s][A
+ 61%|██████    | 607/1000 [03:47<02:14,  2.91it/s][A
+ 61%|██████    | 608/1000 [03:48<02:52,  2.27it/s][A
+ 61%|██████    | 609/1000 [03:48<02:47,  2.33it/s][A
+ 61%|██████    | 612/1000 [03:50<03:56,  1.64it/s][A
+ 62%|██████▏   | 615/1000 [03:51<02:37,  2.44it/s][A
+ 62%|██████▏   | 617/1000 [03:51<02:14,  2.85it/s][A
+ 62%|██████▏   | 622/1000 [03:52<01:20,  4.68it/s][A
+ 62%|██████▏   | 623/1000 [03:52<01:28,  4.24it/s][A
+ 62%|██████▎   | 625/1000 [03:52<01:24,  4.44it/s][A
+ 63%|██████▎   | 627/1000 [03:53<01:20,  4.61it/s][A
+ 63%|██████▎   | 629/1000 [03:53<01:18,  4.75it/s][A
+ 63%|██████▎   | 630/1000 [03:54<01:28,  4.16it/s][A
+ 63%|██████▎   | 632/1000 [03:54<01:22,  4.44it/s][A
+ 63%|██████▎   | 633/1000 [03:54<01:33,  3.91it/s][A
+ 64%|██████▎   | 635/1000 [03:55<01:49,  3.32it/s][A
+ 64%|██████▎   | 636/1000 [03:56<01:55,  3.14it/s][A
+ 64%|██████▍   | 638/1000 [03:56<01:38,  3.66it/s][A
+ 64%|██████▍   | 639/1000 [03:56<01:48,  3.33it/s][A
+ 64%|██████▍   | 641/1000 [03:57<01:59,  3.01it/s][A
+ 64%|██████▍   | 642/1000 [03:58<02:32,  2.35it/s][A
+ 64%|██████▍   | 644/1000 [03:59<02:26,  2.44it/s][A
+ 65%|██████▍   | 649/1000 [03:59<01:17,  4.54it/s][A
+ 65%|██████▌   | 652/1000 [03:59<01:06,  5.26it/s][A
+ 65%|██████▌   | 654/1000 [04:00<01:21,  4.23it/s][A
+ 66%|██████▌   | 656/1000 [04:01<01:34,  3.62it/s][A
+ 66%|██████▌   | 657/1000 [04:01<01:40,  3.42it/s][A
+ 66%|██████▌   | 659/1000 [04:02<01:29,  3.82it/s][A
+ 66%|██████▌   | 661/1000 [04:02<01:21,  4.16it/s][A
+ 66%|██████▌   | 662/1000 [04:03<02:15,  2.49it/s][A
+ 66%|██████▋   | 665/1000 [04:04<01:35,  3.52it/s][A
+ 67%|██████▋   | 667/1000 [04:04<01:25,  3.89it/s][A
+ 67%|██████▋   | 669/1000 [04:04<01:18,  4.21it/s][A
+ 67%|██████▋   | 671/1000 [04:05<01:32,  3.57it/s][A
+ 67%|██████▋   | 673/1000 [04:06<01:22,  3.95it/s][A
+ 67%|██████▋   | 674/1000 [04:06<01:52,  2.89it/s][A
+ 68%|██████▊   | 675/1000 [04:07<01:54,  2.83it/s][A
+ 68%|██████▊   | 678/1000 [04:07<01:20,  4.02it/s][A
+ 68%|██████▊   | 680/1000 [04:07<01:13,  4.33it/s][A
+ 68%|██████▊   | 681/1000 [04:08<01:43,  3.07it/s][A
+ 68%|██████▊   | 682/1000 [04:09<01:47,  2.97it/s][A
+ 68%|██████▊   | 683/1000 [04:09<01:49,  2.88it/s][A
+ 68%|██████▊   | 685/1000 [04:09<01:29,  3.50it/s][A
+ 69%|██████▊   | 686/1000 [04:10<01:36,  3.26it/s][A
+ 69%|██████▊   | 687/1000 [04:11<02:11,  2.39it/s][A
+ 69%|██████▉   | 689/1000 [04:12<02:29,  2.08it/s][A
+ 69%|██████▉   | 691/1000 [04:12<02:17,  2.25it/s][A
+ 69%|██████▉   | 692/1000 [04:14<03:01,  1.69it/s][A
+ 69%|██████▉   | 693/1000 [04:14<02:46,  1.84it/s][A
+ 70%|██████▉   | 696/1000 [04:15<02:01,  2.49it/s][A
+ 70%|██████▉   | 698/1000 [04:15<01:42,  2.96it/s][A
+ 70%|██████▉   | 699/1000 [04:16<02:05,  2.39it/s][A
+ 70%|███████   | 702/1000 [04:17<01:43,  2.89it/s][A
+ 70%|███████   | 705/1000 [04:17<01:17,  3.83it/s][A
+ 71%|███████   | 707/1000 [04:18<01:26,  3.40it/s][A
+ 71%|███████   | 709/1000 [04:19<01:48,  2.69it/s][A
+ 71%|███████   | 710/1000 [04:19<01:48,  2.68it/s][A
+ 71%|███████   | 711/1000 [04:20<02:10,  2.21it/s][A
+ 71%|███████   | 712/1000 [04:21<02:06,  2.28it/s][A
+ 71%|███████▏  | 713/1000 [04:21<02:02,  2.35it/s][A
+ 71%|███████▏  | 714/1000 [04:22<02:26,  1.95it/s][A
+ 72%|███████▏  | 715/1000 [04:22<02:45,  1.72it/s][A
+ 72%|███████▏  | 716/1000 [04:23<02:29,  1.89it/s][A
+ 72%|███████▏  | 717/1000 [04:24<02:49,  1.67it/s][A
+ 72%|███████▏  | 720/1000 [04:24<01:35,  2.93it/s][A
+ 72%|███████▏  | 723/1000 [04:24<01:08,  4.03it/s][A
+ 72%|███████▏  | 724/1000 [04:25<01:16,  3.63it/s][A
+ 73%|███████▎  | 728/1000 [04:25<00:50,  5.36it/s][A
+ 73%|███████▎  | 729/1000 [04:26<01:14,  3.66it/s][A
+ 73%|███████▎  | 730/1000 [04:26<01:19,  3.41it/s][A
+ 73%|███████▎  | 731/1000 [04:27<01:44,  2.57it/s][A
+ 73%|███████▎  | 732/1000 [04:28<01:44,  2.57it/s][A
+ 73%|███████▎  | 733/1000 [04:28<02:08,  2.08it/s][A
+ 74%|███████▎  | 736/1000 [04:29<01:54,  2.32it/s][A
+ 74%|███████▎  | 737/1000 [04:30<01:52,  2.34it/s][A
+ 74%|███████▍  | 739/1000 [04:30<01:29,  2.91it/s][A
+ 74%|███████▍  | 741/1000 [04:31<01:15,  3.42it/s][A
+ 74%|███████▍  | 742/1000 [04:31<01:39,  2.60it/s][A
+ 74%|███████▍  | 744/1000 [04:32<01:21,  3.16it/s][A
+ 74%|███████▍  | 745/1000 [04:32<01:24,  3.03it/s][A
+ 75%|███████▍  | 746/1000 [04:33<01:27,  2.92it/s][A
+ 75%|███████▍  | 747/1000 [04:33<01:29,  2.83it/s][A
+ 75%|███████▍  | 749/1000 [04:33<01:12,  3.48it/s][A
+ 75%|███████▌  | 752/1000 [04:34<01:23,  2.97it/s][A
+ 75%|███████▌  | 753/1000 [04:35<01:25,  2.90it/s][A
+ 75%|███████▌  | 754/1000 [04:36<01:46,  2.31it/s][A
+ 76%|███████▌  | 757/1000 [04:36<01:10,  3.45it/s][A
+ 76%|███████▌  | 760/1000 [04:37<01:06,  3.62it/s][A
+ 76%|███████▌  | 761/1000 [04:37<01:10,  3.40it/s][A
+ 76%|███████▋  | 764/1000 [04:38<01:05,  3.60it/s][A
+ 77%|███████▋  | 767/1000 [04:38<00:51,  4.49it/s][A
+ 77%|███████▋  | 768/1000 [04:39<01:10,  3.30it/s][A
+ 77%|███████▋  | 769/1000 [04:40<01:14,  3.12it/s][A
+ 77%|███████▋  | 771/1000 [04:40<01:18,  2.93it/s][A
+ 77%|███████▋  | 772/1000 [04:41<01:19,  2.86it/s][A
+ 77%|███████▋  | 773/1000 [04:41<01:21,  2.80it/s][A
+ 77%|███████▋  | 774/1000 [04:41<01:22,  2.75it/s][A
+ 78%|███████▊  | 776/1000 [04:42<01:23,  2.69it/s][A
+ 78%|███████▊  | 778/1000 [04:43<01:07,  3.27it/s][A
+ 78%|███████▊  | 779/1000 [04:43<01:28,  2.49it/s][A
+ 78%|███████▊  | 782/1000 [04:44<00:59,  3.66it/s][A
+ 78%|███████▊  | 783/1000 [04:44<01:04,  3.37it/s][A
+ 79%|███████▊  | 786/1000 [04:45<00:47,  4.50it/s][A
+ 79%|███████▉  | 788/1000 [04:45<00:45,  4.69it/s][A
+ 79%|███████▉  | 790/1000 [04:46<00:55,  3.81it/s][A
+ 79%|███████▉  | 791/1000 [04:46<00:59,  3.53it/s][A
+ 79%|███████▉  | 792/1000 [04:46<01:02,  3.30it/s][A
+ 79%|███████▉  | 793/1000 [04:47<01:06,  3.13it/s][A
+ 80%|███████▉  | 795/1000 [04:47<00:55,  3.71it/s][A
+ 80%|███████▉  | 796/1000 [04:48<00:59,  3.41it/s][A
+ 80%|███████▉  | 799/1000 [04:48<00:42,  4.69it/s][A
+ 80%|████████  | 801/1000 [04:49<00:52,  3.77it/s][A
+ 80%|████████  | 802/1000 [04:49<01:11,  2.78it/s][A
+ 80%|████████  | 804/1000 [04:50<00:58,  3.32it/s][A
+ 81%|████████  | 806/1000 [04:50<00:51,  3.78it/s][A
+ 81%|████████  | 810/1000 [04:51<00:43,  4.39it/s][A
+ 81%|████████  | 811/1000 [04:52<01:18,  2.39it/s][A
+ 81%|████████  | 812/1000 [04:53<01:29,  2.10it/s][A
+ 81%|████████▏ | 814/1000 [04:54<01:11,  2.60it/s][A
+ 82%|████████▏ | 815/1000 [04:54<01:11,  2.60it/s][A
+ 82%|████████▏ | 816/1000 [04:54<01:10,  2.61it/s][A
+ 82%|████████▏ | 817/1000 [04:55<01:10,  2.61it/s][A
+ 82%|████████▏ | 820/1000 [04:55<00:45,  3.92it/s][A
+ 82%|████████▏ | 821/1000 [04:56<00:49,  3.59it/s][A
+ 82%|████████▏ | 823/1000 [04:56<00:43,  4.05it/s][A
+ 82%|████████▎ | 825/1000 [04:57<00:50,  3.44it/s][A
+ 83%|████████▎ | 826/1000 [04:57<00:53,  3.25it/s][A
+ 83%|████████▎ | 828/1000 [04:57<00:45,  3.76it/s][A
+ 83%|████████▎ | 829/1000 [04:58<00:49,  3.46it/s][A
+ 83%|████████▎ | 830/1000 [04:59<01:07,  2.51it/s][A
+ 83%|████████▎ | 831/1000 [04:59<01:22,  2.06it/s][A
+ 83%|████████▎ | 832/1000 [05:00<01:17,  2.18it/s][A
+ 83%|████████▎ | 833/1000 [05:01<01:47,  1.56it/s][A
+ 84%|████████▎ | 836/1000 [05:01<01:00,  2.73it/s][A
+ 84%|████████▍ | 838/1000 [05:02<00:49,  3.26it/s][A
+ 84%|████████▍ | 840/1000 [05:03<01:13,  2.18it/s][A
+ 84%|████████▍ | 842/1000 [05:04<00:59,  2.68it/s][A
+ 84%|████████▍ | 843/1000 [05:04<01:09,  2.24it/s][A
+ 84%|████████▍ | 845/1000 [05:05<01:05,  2.36it/s][A
+ 85%|████████▍ | 847/1000 [05:05<00:53,  2.88it/s][A
+ 85%|████████▍ | 849/1000 [05:06<00:44,  3.37it/s][A
+ 85%|████████▌ | 850/1000 [05:06<00:46,  3.20it/s][A
+ 85%|████████▌ | 852/1000 [05:07<00:49,  2.97it/s][A
+ 85%|████████▌ | 854/1000 [05:07<00:42,  3.47it/s][A
+ 86%|████████▌ | 856/1000 [05:08<00:46,  3.11it/s][A
+ 86%|████████▌ | 857/1000 [05:09<01:07,  2.11it/s][A
+ 86%|████████▌ | 858/1000 [05:10<01:04,  2.19it/s][A
+ 86%|████████▌ | 859/1000 [05:10<01:14,  1.89it/s][A
+ 86%|████████▌ | 860/1000 [05:11<01:08,  2.03it/s][A
+ 86%|████████▌ | 861/1000 [05:11<01:04,  2.16it/s][A
+ 86%|████████▌ | 862/1000 [05:12<01:01,  2.26it/s][A
+ 86%|████████▋ | 864/1000 [05:12<00:44,  3.04it/s][A
+ 87%|████████▋ | 866/1000 [05:12<00:31,  4.21it/s][A
+ 87%|████████▋ | 870/1000 [05:12<00:16,  7.72it/s][A
+ 87%|████████▋ | 873/1000 [05:12<00:12, 10.30it/s][A
+ 88%|████████▊ | 876/1000 [05:13<00:10, 12.33it/s][A
+ 88%|████████▊ | 879/1000 [05:13<00:08, 14.11it/s][A
+ 88%|████████▊ | 881/1000 [05:13<00:07, 15.13it/s][A
+ 88%|████████▊ | 883/1000 [05:13<00:07, 14.81it/s][A
+ 88%|████████▊ | 885/1000 [05:13<00:07, 14.50it/s][A
+ 89%|████████▉ | 890/1000 [05:13<00:05, 20.12it/s][A
+ 90%|████████▉ | 895/1000 [05:13<00:04, 24.68it/s][A
+ 90%|████████▉ | 898/1000 [05:14<00:05, 18.64it/s][A
+ 90%|█████████ | 901/1000 [05:14<00:05, 18.01it/s][A
+ 90%|█████████ | 904/1000 [05:14<00:05, 17.74it/s][A
+ 91%|█████████ | 909/1000 [05:14<00:04, 22.74it/s][A
+ 91%|█████████▏| 913/1000 [05:14<00:03, 23.25it/s][A
+ 92%|█████████▏| 921/1000 [05:14<00:02, 33.55it/s][A
+ 92%|█████████▎| 925/1000 [05:15<00:03, 22.67it/s][A
+ 93%|█████████▎| 933/1000 [05:15<00:02, 29.76it/s][A
+ 94%|█████████▎| 937/1000 [05:15<00:02, 27.20it/s][A
+ 94%|█████████▍| 944/1000 [05:15<00:01, 31.52it/s][A
+ 95%|█████████▍| 949/1000 [05:15<00:01, 33.35it/s][A
+ 95%|█████████▌| 953/1000 [05:16<00:01, 31.26it/s][A
+ 96%|█████████▌| 957/1000 [05:16<00:01, 28.38it/s][A
+ 96%|█████████▌| 961/1000 [05:16<00:01, 29.64it/s][A
+ 96%|█████████▋| 965/1000 [05:16<00:01, 29.26it/s][A
+ 97%|█████████▋| 972/1000 [05:16<00:00, 30.15it/s][A
+ 98%|█████████▊| 976/1000 [05:16<00:00, 29.94it/s][A
+ 98%|█████████▊| 980/1000 [05:16<00:00, 30.04it/s][A
+ 98%|█████████▊| 984/1000 [05:17<00:00, 31.98it/s][A
+ 99%|█████████▉| 988/1000 [05:17<00:00, 28.92it/s][A
+ 99%|█████████▉| 991/1000 [05:17<00:00, 24.17it/s][A
+100%|█████████▉| 995/1000 [05:17<00:00, 25.41it/s][A
+100%|█████████▉| 998/1000 [05:17<00:00, 23.64it/s][A100%|██████████| 1000/1000 [05:17<00:00,  3.15it/s]
+ 40%|████      | 2000/4983 [13:51<20:35,  2.41it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s][A
+  0%|          | 1/1000 [00:07<2:05:53,  7.56s/it][A
+  0%|          | 2/1000 [00:10<1:16:54,  4.62s/it][A
+  0%|          | 4/1000 [00:10<30:33,  1.84s/it]  [A
+  0%|          | 5/1000 [00:10<22:59,  1.39s/it][A
+  1%|          | 6/1000 [00:11<17:54,  1.08s/it][A
+  1%|          | 8/1000 [00:11<10:57,  1.51it/s][A
+  1%|          | 9/1000 [00:11<09:44,  1.70it/s][A
+  1%|          | 10/1000 [00:13<11:59,  1.38it/s][A
+  1%|          | 12/1000 [00:14<10:46,  1.53it/s][A
+  1%|▏         | 14/1000 [00:14<07:49,  2.10it/s][A
+  2%|▏         | 15/1000 [00:14<07:27,  2.20it/s][A
+  2%|▏         | 16/1000 [00:15<07:07,  2.30it/s][A
+  2%|▏         | 18/1000 [00:15<05:33,  2.94it/s][A
+  2%|▏         | 19/1000 [00:16<05:40,  2.88it/s][A
+  2%|▏         | 22/1000 [00:16<03:52,  4.20it/s][A
+  2%|▏         | 23/1000 [00:17<06:33,  2.48it/s][A
+  2%|▏         | 24/1000 [00:18<09:01,  1.80it/s][A
+  2%|▎         | 25/1000 [00:19<09:45,  1.67it/s][A
+  3%|▎         | 26/1000 [00:19<08:50,  1.84it/s][A
+  3%|▎         | 28/1000 [00:20<07:45,  2.09it/s][A
+  3%|▎         | 30/1000 [00:20<05:59,  2.70it/s][A
+  3%|▎         | 31/1000 [00:21<07:16,  2.22it/s][A
+  3%|▎         | 32/1000 [00:22<06:59,  2.31it/s][A
+  3%|▎         | 33/1000 [00:22<06:45,  2.38it/s][A
+  3%|▎         | 34/1000 [00:23<08:09,  1.97it/s][A
+  4%|▎         | 35/1000 [00:23<07:37,  2.11it/s][A
+  4%|▎         | 36/1000 [00:24<07:09,  2.25it/s][A
+  4%|▍         | 38/1000 [00:25<08:04,  1.98it/s][A
+  4%|▍         | 40/1000 [00:25<07:17,  2.20it/s][A
+  4%|▍         | 41/1000 [00:26<07:00,  2.28it/s][A
+  4%|▍         | 43/1000 [00:26<05:28,  2.91it/s][A
+  4%|▍         | 45/1000 [00:27<05:40,  2.81it/s][A
+  5%|▍         | 47/1000 [00:27<04:46,  3.33it/s][A
+  5%|▍         | 49/1000 [00:28<04:11,  3.78it/s][A
+  5%|▌         | 50/1000 [00:29<06:46,  2.34it/s][A
+  5%|▌         | 54/1000 [00:29<04:01,  3.91it/s][A
+  6%|▌         | 56/1000 [00:30<03:46,  4.16it/s][A
+  6%|▌         | 57/1000 [00:30<04:07,  3.81it/s][A
+  6%|▌         | 59/1000 [00:30<03:44,  4.18it/s][A
+  6%|▌         | 60/1000 [00:31<04:08,  3.79it/s][A
+  6%|▌         | 61/1000 [00:31<04:29,  3.48it/s][A
+  6%|▌         | 62/1000 [00:31<04:48,  3.25it/s][A
+  6%|▋         | 63/1000 [00:32<06:30,  2.40it/s][A
+  6%|▋         | 65/1000 [00:33<07:27,  2.09it/s][A
+  7%|▋         | 66/1000 [00:34<07:05,  2.19it/s][A
+  7%|▋         | 67/1000 [00:35<08:19,  1.87it/s][A
+  7%|▋         | 68/1000 [00:35<07:41,  2.02it/s][A
+  7%|▋         | 70/1000 [00:35<05:39,  2.74it/s][A
+  7%|▋         | 71/1000 [00:36<05:42,  2.71it/s][A
+  7%|▋         | 72/1000 [00:36<05:44,  2.69it/s][A
+  7%|▋         | 73/1000 [00:36<05:46,  2.68it/s][A
+  7%|▋         | 74/1000 [00:37<05:47,  2.67it/s][A
+  8%|▊         | 75/1000 [00:37<05:47,  2.66it/s][A
+  8%|▊         | 76/1000 [00:38<07:28,  2.06it/s][A
+  8%|▊         | 78/1000 [00:38<05:25,  2.83it/s][A
+  8%|▊         | 79/1000 [00:40<11:18,  1.36it/s][A
+  8%|▊         | 80/1000 [00:41<11:24,  1.34it/s][A
+  8%|▊         | 82/1000 [00:41<07:48,  1.96it/s][A
+  8%|▊         | 83/1000 [00:42<08:43,  1.75it/s][A
+  8%|▊         | 85/1000 [00:43<06:24,  2.38it/s][A
+  9%|▊         | 86/1000 [00:43<06:16,  2.43it/s][A
+  9%|▊         | 87/1000 [00:43<06:10,  2.47it/s][A
+  9%|▉         | 89/1000 [00:44<04:53,  3.10it/s][A
+  9%|▉         | 91/1000 [00:44<04:09,  3.64it/s][A
+  9%|▉         | 92/1000 [00:44<04:29,  3.37it/s][A
+  9%|▉         | 93/1000 [00:45<04:48,  3.15it/s][A
+ 10%|▉         | 95/1000 [00:47<08:37,  1.75it/s][A
+ 10%|▉         | 96/1000 [00:47<08:00,  1.88it/s][A
+ 10%|▉         | 99/1000 [00:48<05:02,  2.98it/s][A
+ 10%|█         | 101/1000 [00:48<04:21,  3.44it/s][A
+ 10%|█         | 102/1000 [00:48<04:40,  3.20it/s][A
+ 10%|█         | 105/1000 [00:49<03:26,  4.33it/s][A
+ 11%|█         | 108/1000 [00:49<02:50,  5.23it/s][A
+ 11%|█         | 111/1000 [00:50<02:29,  5.95it/s][A
+ 11%|█▏        | 113/1000 [00:50<02:34,  5.76it/s][A
+ 11%|█▏        | 114/1000 [00:51<04:44,  3.11it/s][A
+ 12%|█▏        | 115/1000 [00:51<04:54,  3.01it/s][A
+ 12%|█▏        | 116/1000 [00:52<05:02,  2.92it/s][A
+ 12%|█▏        | 118/1000 [00:52<04:12,  3.49it/s][A
+ 12%|█▏        | 121/1000 [00:53<03:09,  4.63it/s][A
+ 12%|█▏        | 124/1000 [00:53<02:38,  5.52it/s][A
+ 13%|█▎        | 126/1000 [00:54<03:26,  4.22it/s][A
+ 13%|█▎        | 127/1000 [00:55<06:26,  2.26it/s][A
+ 13%|█▎        | 128/1000 [00:56<06:16,  2.32it/s][A
+ 13%|█▎        | 129/1000 [00:56<06:06,  2.38it/s][A
+ 13%|█▎        | 131/1000 [00:56<04:50,  2.99it/s][A
+ 13%|█▎        | 132/1000 [00:57<04:58,  2.91it/s][A
+ 13%|█▎        | 133/1000 [00:58<06:22,  2.27it/s][A
+ 13%|█▎        | 134/1000 [00:58<06:13,  2.32it/s][A
+ 14%|█▎        | 135/1000 [00:58<06:01,  2.39it/s][A
+ 14%|█▍        | 140/1000 [00:59<03:30,  4.09it/s][A
+ 14%|█▍        | 142/1000 [00:59<03:16,  4.36it/s][A
+ 14%|█▍        | 143/1000 [01:00<03:37,  3.94it/s][A
+ 15%|█▍        | 146/1000 [01:00<02:52,  4.96it/s][A
+ 15%|█▍        | 147/1000 [01:01<05:01,  2.83it/s][A
+ 15%|█▌        | 150/1000 [01:02<03:41,  3.84it/s][A
+ 15%|█▌        | 152/1000 [01:02<03:23,  4.17it/s][A
+ 15%|█▌        | 153/1000 [01:02<03:42,  3.80it/s][A
+ 15%|█▌        | 154/1000 [01:03<04:04,  3.46it/s][A
+ 16%|█▌        | 155/1000 [01:04<06:38,  2.12it/s][A
+ 16%|█▌        | 157/1000 [01:04<05:06,  2.75it/s][A
+ 16%|█▌        | 160/1000 [01:05<04:23,  3.19it/s][A
+ 16%|█▌        | 161/1000 [01:06<05:28,  2.56it/s][A
+ 16%|█▌        | 162/1000 [01:07<06:29,  2.15it/s][A
+ 16%|█▋        | 163/1000 [01:07<06:13,  2.24it/s][A
+ 16%|█▋        | 164/1000 [01:07<06:03,  2.30it/s][A
+ 16%|█▋        | 165/1000 [01:08<05:51,  2.38it/s][A
+ 17%|█▋        | 167/1000 [01:08<04:29,  3.09it/s][A
+ 17%|█▋        | 169/1000 [01:09<03:46,  3.67it/s][A
+ 17%|█▋        | 171/1000 [01:09<03:22,  4.10it/s][A
+ 17%|█▋        | 172/1000 [01:09<03:43,  3.70it/s][A
+ 17%|█▋        | 174/1000 [01:10<04:15,  3.23it/s][A
+ 18%|█▊        | 175/1000 [01:11<05:31,  2.49it/s][A
+ 18%|█▊        | 177/1000 [01:11<04:25,  3.10it/s][A
+ 18%|█▊        | 178/1000 [01:12<05:44,  2.39it/s][A
+ 18%|█▊        | 180/1000 [01:12<04:32,  3.01it/s][A
+ 18%|█▊        | 181/1000 [01:13<04:40,  2.92it/s][A
+ 18%|█▊        | 183/1000 [01:13<03:52,  3.51it/s][A
+ 18%|█▊        | 184/1000 [01:14<04:08,  3.28it/s][A
+ 19%|█▊        | 186/1000 [01:14<04:30,  3.01it/s][A
+ 19%|█▊        | 187/1000 [01:15<04:38,  2.92it/s][A
+ 19%|█▉        | 188/1000 [01:15<04:44,  2.85it/s][A
+ 19%|█▉        | 190/1000 [01:16<04:52,  2.76it/s][A
+ 19%|█▉        | 193/1000 [01:16<03:24,  3.95it/s][A
+ 20%|█▉        | 195/1000 [01:17<03:07,  4.28it/s][A
+ 20%|█▉        | 197/1000 [01:17<03:44,  3.57it/s][A
+ 20%|█▉        | 198/1000 [01:18<03:58,  3.36it/s][A
+ 20%|█▉        | 199/1000 [01:18<04:11,  3.19it/s][A
+ 20%|██        | 200/1000 [01:18<04:22,  3.05it/s][A
+ 20%|██        | 202/1000 [01:19<03:38,  3.65it/s][A
+ 20%|██        | 203/1000 [01:20<05:01,  2.64it/s][A
+ 20%|██        | 204/1000 [01:20<06:12,  2.14it/s][A
+ 20%|██        | 205/1000 [01:21<08:31,  1.55it/s][A
+ 21%|██        | 207/1000 [01:22<05:59,  2.21it/s][A
+ 21%|██        | 208/1000 [01:22<05:45,  2.29it/s][A
+ 21%|██        | 209/1000 [01:23<05:33,  2.37it/s][A
+ 21%|██        | 211/1000 [01:23<05:19,  2.47it/s][A
+ 21%|██        | 212/1000 [01:24<05:14,  2.51it/s][A
+ 21%|██▏       | 214/1000 [01:24<04:08,  3.16it/s][A
+ 22%|██▏       | 215/1000 [01:25<04:19,  3.03it/s][A
+ 22%|██▏       | 217/1000 [01:25<03:36,  3.62it/s][A
+ 22%|██▏       | 220/1000 [01:25<02:42,  4.80it/s][A
+ 22%|██▏       | 223/1000 [01:26<02:16,  5.68it/s][A
+ 23%|██▎       | 226/1000 [01:26<02:02,  6.33it/s][A
+ 23%|██▎       | 227/1000 [01:26<02:28,  5.19it/s][A
+ 23%|██▎       | 228/1000 [01:28<05:22,  2.39it/s][A
+ 23%|██▎       | 230/1000 [01:28<04:23,  2.92it/s][A
+ 23%|██▎       | 231/1000 [01:29<04:28,  2.87it/s][A
+ 23%|██▎       | 232/1000 [01:29<04:32,  2.81it/s][A
+ 23%|██▎       | 234/1000 [01:30<04:38,  2.75it/s][A
+ 24%|██▎       | 237/1000 [01:32<06:10,  2.06it/s][A
+ 24%|██▍       | 238/1000 [01:32<06:46,  1.87it/s][A
+ 24%|██▍       | 239/1000 [01:33<07:20,  1.73it/s][A
+ 24%|██▍       | 240/1000 [01:34<06:46,  1.87it/s][A
+ 24%|██▍       | 241/1000 [01:34<06:18,  2.01it/s][A
+ 24%|██▍       | 242/1000 [01:34<05:54,  2.14it/s][A
+ 24%|██▍       | 243/1000 [01:35<05:36,  2.25it/s][A
+ 24%|██▍       | 244/1000 [01:36<06:48,  1.85it/s][A
+ 24%|██▍       | 245/1000 [01:36<06:13,  2.02it/s][A
+ 25%|██▍       | 246/1000 [01:36<05:49,  2.16it/s][A
+ 25%|██▍       | 247/1000 [01:37<05:30,  2.28it/s][A
+ 25%|██▍       | 249/1000 [01:37<04:06,  3.05it/s][A
+ 25%|██▌       | 251/1000 [01:38<04:21,  2.86it/s][A
+ 25%|██▌       | 254/1000 [01:38<03:04,  4.03it/s][A
+ 26%|██▌       | 255/1000 [01:39<03:22,  3.68it/s][A
+ 26%|██▌       | 256/1000 [01:39<04:36,  2.69it/s][A
+ 26%|██▌       | 257/1000 [01:40<05:42,  2.17it/s][A
+ 26%|██▌       | 258/1000 [01:41<05:31,  2.24it/s][A
+ 26%|██▌       | 259/1000 [01:41<06:32,  1.89it/s][A
+ 26%|██▌       | 260/1000 [01:42<06:02,  2.04it/s][A
+ 26%|██▌       | 261/1000 [01:42<06:59,  1.76it/s][A
+ 26%|██▋       | 264/1000 [01:43<04:02,  3.03it/s][A
+ 27%|██▋       | 266/1000 [01:44<05:03,  2.42it/s][A
+ 27%|██▋       | 267/1000 [01:44<04:59,  2.45it/s][A
+ 27%|██▋       | 268/1000 [01:46<08:04,  1.51it/s][A
+ 27%|██▋       | 271/1000 [01:46<04:54,  2.47it/s][A
+ 27%|██▋       | 272/1000 [01:47<04:51,  2.49it/s][A
+ 27%|██▋       | 273/1000 [01:47<04:49,  2.51it/s][A
+ 27%|██▋       | 274/1000 [01:48<05:52,  2.06it/s][A
+ 28%|██▊       | 275/1000 [01:48<05:34,  2.17it/s][A
+ 28%|██▊       | 277/1000 [01:49<04:13,  2.85it/s][A
+ 28%|██▊       | 279/1000 [01:49<03:30,  3.42it/s][A
+ 28%|██▊       | 280/1000 [01:49<03:44,  3.20it/s][A
+ 28%|██▊       | 282/1000 [01:51<04:59,  2.40it/s][A
+ 28%|██▊       | 284/1000 [01:51<04:02,  2.95it/s][A
+ 29%|██▊       | 287/1000 [01:52<03:36,  3.29it/s][A
+ 29%|██▉       | 288/1000 [01:52<03:46,  3.14it/s][A
+ 29%|██▉       | 290/1000 [01:53<03:17,  3.60it/s][A
+ 29%|██▉       | 292/1000 [01:53<03:40,  3.21it/s][A
+ 30%|██▉       | 295/1000 [01:54<02:47,  4.20it/s][A
+ 30%|██▉       | 296/1000 [01:55<03:48,  3.08it/s][A
+ 30%|██▉       | 297/1000 [01:55<03:58,  2.94it/s][A
+ 30%|██▉       | 299/1000 [01:55<03:22,  3.47it/s][A
+ 30%|███       | 301/1000 [01:56<02:59,  3.90it/s][A
+ 30%|███       | 302/1000 [01:56<03:16,  3.56it/s][A
+ 30%|███       | 304/1000 [01:57<03:41,  3.14it/s][A
+ 31%|███       | 307/1000 [01:58<03:21,  3.43it/s][A
+ 31%|███       | 309/1000 [01:58<03:01,  3.81it/s][A
+ 31%|███       | 310/1000 [01:58<03:15,  3.53it/s][A
+ 31%|███       | 312/1000 [01:59<02:54,  3.95it/s][A
+ 31%|███▏      | 314/1000 [01:59<02:40,  4.28it/s][A
+ 32%|███▏      | 316/1000 [02:00<02:30,  4.55it/s][A
+ 32%|███▏      | 318/1000 [02:00<02:26,  4.67it/s][A
+ 32%|███▏      | 321/1000 [02:00<02:01,  5.58it/s][A
+ 32%|███▏      | 322/1000 [02:01<02:23,  4.74it/s][A
+ 32%|███▎      | 325/1000 [02:01<01:59,  5.66it/s][A
+ 33%|███▎      | 326/1000 [02:02<03:02,  3.70it/s][A
+ 33%|███▎      | 327/1000 [02:02<03:15,  3.44it/s][A
+ 33%|███▎      | 329/1000 [02:03<04:20,  2.58it/s][A
+ 33%|███▎      | 330/1000 [02:04<04:18,  2.59it/s][A
+ 33%|███▎      | 331/1000 [02:04<04:17,  2.60it/s][A
+ 33%|███▎      | 332/1000 [02:05<05:20,  2.08it/s][A
+ 33%|███▎      | 334/1000 [02:05<04:01,  2.76it/s][A
+ 34%|███▎      | 336/1000 [02:06<04:51,  2.28it/s][A
+ 34%|███▎      | 337/1000 [02:07<04:43,  2.34it/s][A
+ 34%|███▍      | 339/1000 [02:07<03:44,  2.95it/s][A
+ 34%|███▍      | 342/1000 [02:08<02:41,  4.08it/s][A
+ 34%|███▍      | 343/1000 [02:08<02:56,  3.73it/s][A
+ 34%|███▍      | 344/1000 [02:08<03:10,  3.44it/s][A
+ 34%|███▍      | 345/1000 [02:09<03:23,  3.22it/s][A
+ 35%|███▍      | 348/1000 [02:09<02:26,  4.45it/s][A
+ 35%|███▌      | 350/1000 [02:09<02:18,  4.69it/s][A
+ 35%|███▌      | 351/1000 [02:10<03:23,  3.19it/s][A
+ 35%|███▌      | 352/1000 [02:11<04:22,  2.47it/s][A
+ 36%|███▌      | 355/1000 [02:12<03:35,  3.00it/s][A
+ 36%|███▌      | 357/1000 [02:12<03:05,  3.46it/s][A
+ 36%|███▌      | 359/1000 [02:14<04:37,  2.31it/s][A
+ 36%|███▌      | 360/1000 [02:14<05:16,  2.02it/s][A
+ 36%|███▌      | 361/1000 [02:15<05:51,  1.82it/s][A
+ 36%|███▌      | 362/1000 [02:16<06:21,  1.67it/s][A
+ 36%|███▋      | 363/1000 [02:16<05:47,  1.83it/s][A
+ 36%|███▋      | 365/1000 [02:17<04:14,  2.50it/s][A
+ 37%|███▋      | 366/1000 [02:17<04:11,  2.52it/s][A
+ 37%|███▋      | 369/1000 [02:17<02:46,  3.79it/s][A
+ 37%|███▋      | 370/1000 [02:18<03:00,  3.49it/s][A
+ 37%|███▋      | 372/1000 [02:18<02:38,  3.96it/s][A
+ 37%|███▋      | 373/1000 [02:19<02:57,  3.54it/s][A
+ 38%|███▊      | 376/1000 [02:19<02:11,  4.75it/s][A
+ 38%|███▊      | 378/1000 [02:21<03:55,  2.64it/s][A
+ 38%|███▊      | 379/1000 [02:22<05:20,  1.94it/s][A
+ 38%|███▊      | 380/1000 [02:22<05:03,  2.04it/s][A
+ 38%|███▊      | 381/1000 [02:22<04:48,  2.15it/s][A
+ 38%|███▊      | 382/1000 [02:23<04:35,  2.25it/s][A
+ 38%|███▊      | 384/1000 [02:23<03:30,  2.93it/s][A
+ 38%|███▊      | 385/1000 [02:25<06:19,  1.62it/s][A
+ 39%|███▉      | 389/1000 [02:25<03:17,  3.09it/s][A
+ 39%|███▉      | 392/1000 [02:26<03:00,  3.36it/s][A
+ 40%|███▉      | 395/1000 [02:26<02:23,  4.20it/s][A
+ 40%|███▉      | 398/1000 [02:27<02:01,  4.97it/s][A
+ 40%|████      | 400/1000 [02:27<02:26,  4.09it/s][A
+ 40%|████      | 401/1000 [02:28<02:38,  3.78it/s][A
+ 40%|████      | 403/1000 [02:29<02:59,  3.32it/s][A
+ 40%|████      | 404/1000 [02:29<03:47,  2.62it/s][A
+ 40%|████      | 405/1000 [02:30<03:47,  2.62it/s][A
+ 41%|████      | 407/1000 [02:31<03:46,  2.62it/s][A
+ 41%|████      | 408/1000 [02:31<03:46,  2.62it/s][A
+ 41%|████      | 409/1000 [02:31<03:45,  2.62it/s][A
+ 41%|████      | 410/1000 [02:32<04:40,  2.10it/s][A
+ 41%|████      | 412/1000 [02:33<04:17,  2.29it/s][A
+ 41%|████▏     | 413/1000 [02:33<04:12,  2.32it/s][A
+ 41%|████▏     | 414/1000 [02:34<04:05,  2.39it/s][A
+ 42%|████▏     | 416/1000 [02:34<03:09,  3.08it/s][A
+ 42%|████▏     | 417/1000 [02:34<03:17,  2.96it/s][A
+ 42%|████▏     | 418/1000 [02:35<04:17,  2.26it/s][A
+ 42%|████▏     | 419/1000 [02:36<04:08,  2.34it/s][A
+ 42%|████▏     | 421/1000 [02:36<03:09,  3.05it/s][A
+ 42%|████▏     | 422/1000 [02:36<03:16,  2.94it/s][A
+ 43%|████▎     | 428/1000 [02:37<01:53,  5.04it/s][A
+ 43%|████▎     | 430/1000 [02:37<01:51,  5.09it/s][A
+ 43%|████▎     | 431/1000 [02:39<03:12,  2.96it/s][A
+ 43%|████▎     | 432/1000 [02:39<03:16,  2.89it/s][A
+ 43%|████▎     | 433/1000 [02:39<03:20,  2.83it/s][A
+ 43%|████▎     | 434/1000 [02:40<03:23,  2.79it/s][A
+ 44%|████▎     | 435/1000 [02:40<04:17,  2.19it/s][A
+ 44%|████▎     | 437/1000 [02:41<03:59,  2.35it/s][A
+ 44%|████▍     | 440/1000 [02:42<02:40,  3.48it/s][A
+ 44%|████▍     | 442/1000 [02:42<02:23,  3.88it/s][A
+ 44%|████▍     | 445/1000 [02:43<02:23,  3.87it/s][A
+ 45%|████▍     | 448/1000 [02:43<01:56,  4.74it/s][A
+ 45%|████▍     | 449/1000 [02:44<02:40,  3.44it/s][A
+ 45%|████▌     | 450/1000 [02:44<02:48,  3.26it/s][A
+ 45%|████▌     | 451/1000 [02:45<02:56,  3.11it/s][A
+ 45%|████▌     | 454/1000 [02:45<02:06,  4.32it/s][A
+ 46%|████▌     | 455/1000 [02:45<02:20,  3.87it/s][A
+ 46%|████▌     | 459/1000 [02:46<01:34,  5.71it/s][A
+ 46%|████▌     | 460/1000 [02:46<01:51,  4.85it/s][A
+ 46%|████▌     | 462/1000 [02:47<02:18,  3.88it/s][A
+ 46%|████▋     | 464/1000 [02:47<02:08,  4.17it/s][A
+ 46%|████▋     | 465/1000 [02:48<02:21,  3.79it/s][A
+ 47%|████▋     | 466/1000 [02:48<02:33,  3.49it/s][A
+ 47%|████▋     | 467/1000 [02:49<04:13,  2.10it/s][A
+ 47%|████▋     | 468/1000 [02:50<04:00,  2.21it/s][A
+ 47%|████▋     | 470/1000 [02:50<03:43,  2.37it/s][A
+ 47%|████▋     | 471/1000 [02:51<03:37,  2.43it/s][A
+ 47%|████▋     | 472/1000 [02:51<03:33,  2.48it/s][A
+ 48%|████▊     | 475/1000 [02:52<02:52,  3.03it/s][A
+ 48%|████▊     | 476/1000 [02:52<02:57,  2.95it/s][A
+ 48%|████▊     | 477/1000 [02:53<03:01,  2.88it/s][A
+ 48%|████▊     | 478/1000 [02:53<03:05,  2.82it/s][A
+ 48%|████▊     | 479/1000 [02:53<03:08,  2.77it/s][A
+ 48%|████▊     | 480/1000 [02:54<03:10,  2.74it/s][A
+ 48%|████▊     | 481/1000 [02:54<03:11,  2.71it/s][A
+ 48%|████▊     | 485/1000 [02:55<01:43,  4.97it/s][A
+ 49%|████▊     | 486/1000 [02:55<02:34,  3.34it/s][A
+ 49%|████▉     | 488/1000 [02:56<02:14,  3.82it/s][A
+ 49%|████▉     | 491/1000 [02:57<03:06,  2.74it/s][A
+ 49%|████▉     | 493/1000 [02:58<02:39,  3.17it/s][A
+ 49%|████▉     | 494/1000 [02:58<02:44,  3.07it/s][A
+ 50%|████▉     | 495/1000 [02:59<04:03,  2.07it/s][A
+ 50%|████▉     | 496/1000 [03:00<04:33,  1.84it/s][A
+ 50%|████▉     | 499/1000 [03:00<02:51,  2.93it/s][A
+ 50%|█████     | 500/1000 [03:01<02:54,  2.87it/s][A
+ 50%|█████     | 503/1000 [03:02<03:01,  2.74it/s][A
+ 50%|█████     | 504/1000 [03:03<03:34,  2.31it/s][A
+ 50%|█████     | 505/1000 [03:03<03:29,  2.36it/s][A
+ 51%|█████     | 506/1000 [03:03<03:24,  2.42it/s][A
+ 51%|█████     | 507/1000 [03:04<03:19,  2.47it/s][A
+ 51%|█████     | 508/1000 [03:05<05:40,  1.45it/s][A
+ 51%|█████     | 510/1000 [03:06<04:36,  1.77it/s][A
+ 51%|█████▏    | 513/1000 [03:07<03:52,  2.09it/s][A
+ 51%|█████▏    | 514/1000 [03:07<03:44,  2.17it/s][A
+ 52%|█████▏    | 515/1000 [03:08<03:35,  2.25it/s][A
+ 52%|█████▏    | 516/1000 [03:09<04:11,  1.93it/s][A
+ 52%|█████▏    | 517/1000 [03:09<04:40,  1.72it/s][A
+ 52%|█████▏    | 519/1000 [03:10<03:22,  2.38it/s][A
+ 52%|█████▏    | 520/1000 [03:10<03:18,  2.42it/s][A
+ 52%|█████▏    | 521/1000 [03:12<06:19,  1.26it/s][A
+ 52%|█████▏    | 524/1000 [03:13<03:35,  2.21it/s][A
+ 52%|█████▎    | 525/1000 [03:13<04:04,  1.94it/s][A
+ 53%|█████▎    | 526/1000 [03:14<03:51,  2.05it/s][A
+ 53%|█████▎    | 527/1000 [03:14<03:39,  2.15it/s][A
+ 53%|█████▎    | 530/1000 [03:14<02:18,  3.39it/s][A
+ 53%|█████▎    | 533/1000 [03:16<03:02,  2.56it/s][A
+ 54%|█████▎    | 536/1000 [03:16<02:16,  3.41it/s][A
+ 54%|█████▍    | 539/1000 [03:17<01:48,  4.24it/s][A
+ 54%|█████▍    | 541/1000 [03:17<01:43,  4.44it/s][A
+ 54%|█████▍    | 543/1000 [03:18<02:02,  3.74it/s][A
+ 55%|█████▍    | 545/1000 [03:18<01:52,  4.05it/s][A
+ 55%|█████▍    | 546/1000 [03:19<02:02,  3.71it/s][A
+ 55%|█████▍    | 549/1000 [03:19<01:35,  4.74it/s][A
+ 55%|█████▌    | 551/1000 [03:20<01:32,  4.86it/s][A
+ 55%|█████▌    | 554/1000 [03:20<01:18,  5.68it/s][A
+ 56%|█████▌    | 556/1000 [03:21<02:05,  3.53it/s][A
+ 56%|█████▌    | 558/1000 [03:21<01:53,  3.88it/s][A
+ 56%|█████▌    | 559/1000 [03:22<02:29,  2.94it/s][A
+ 56%|█████▌    | 561/1000 [03:23<02:08,  3.42it/s][A
+ 56%|█████▋    | 564/1000 [03:23<01:38,  4.43it/s][A
+ 56%|█████▋    | 565/1000 [03:24<02:15,  3.20it/s][A
+ 57%|█████▋    | 567/1000 [03:24<02:24,  3.00it/s][A
+ 57%|█████▋    | 568/1000 [03:25<02:29,  2.89it/s][A
+ 57%|█████▋    | 569/1000 [03:25<02:32,  2.83it/s][A
+ 57%|█████▋    | 571/1000 [03:26<02:35,  2.75it/s][A
+ 57%|█████▋    | 572/1000 [03:26<02:37,  2.72it/s][A
+ 57%|█████▋    | 574/1000 [03:28<03:09,  2.25it/s][A
+ 58%|█████▊    | 576/1000 [03:28<02:30,  2.81it/s][A
+ 58%|█████▊    | 577/1000 [03:28<02:32,  2.77it/s][A
+ 58%|█████▊    | 580/1000 [03:29<01:46,  3.95it/s][A
+ 58%|█████▊    | 581/1000 [03:29<01:55,  3.62it/s][A
+ 58%|█████▊    | 585/1000 [03:29<01:16,  5.42it/s][A
+ 59%|█████▊    | 587/1000 [03:30<01:17,  5.31it/s][A
+ 59%|█████▉    | 588/1000 [03:30<01:30,  4.58it/s][A
+ 59%|█████▉    | 589/1000 [03:31<01:41,  4.03it/s][A
+ 59%|█████▉    | 590/1000 [03:31<02:25,  2.82it/s][A
+ 59%|█████▉    | 591/1000 [03:32<02:27,  2.78it/s][A
+ 59%|█████▉    | 593/1000 [03:32<01:58,  3.42it/s][A
+ 60%|█████▉    | 596/1000 [03:33<01:27,  4.63it/s][A
+ 60%|█████▉    | 597/1000 [03:33<02:05,  3.20it/s][A
+ 60%|█████▉    | 598/1000 [03:34<02:10,  3.07it/s][A
+ 60%|█████▉    | 599/1000 [03:34<02:51,  2.34it/s][A
+ 60%|██████    | 601/1000 [03:35<02:13,  2.99it/s][A
+ 60%|██████    | 603/1000 [03:35<01:51,  3.55it/s][A
+ 60%|██████    | 604/1000 [03:36<01:59,  3.32it/s][A
+ 61%|██████    | 606/1000 [03:36<01:42,  3.85it/s][A
+ 61%|██████    | 608/1000 [03:36<01:32,  4.25it/s][A
+ 61%|██████    | 609/1000 [03:37<01:42,  3.80it/s][A
+ 61%|██████    | 610/1000 [03:37<01:52,  3.47it/s][A
+ 61%|██████    | 611/1000 [03:37<02:00,  3.24it/s][A
+ 61%|██████▏   | 613/1000 [03:38<01:40,  3.85it/s][A
+ 61%|██████▏   | 614/1000 [03:38<01:50,  3.49it/s][A
+ 62%|██████▏   | 619/1000 [03:39<01:35,  3.99it/s][A
+ 62%|██████▏   | 620/1000 [03:40<01:42,  3.72it/s][A
+ 62%|██████▏   | 621/1000 [03:40<01:48,  3.48it/s][A
+ 62%|██████▏   | 622/1000 [03:40<01:55,  3.28it/s][A
+ 62%|██████▏   | 624/1000 [03:41<01:38,  3.82it/s][A
+ 63%|██████▎   | 626/1000 [03:42<01:52,  3.33it/s][A
+ 63%|██████▎   | 627/1000 [03:42<01:57,  3.18it/s][A
+ 63%|██████▎   | 628/1000 [03:42<02:01,  3.05it/s][A
+ 63%|██████▎   | 630/1000 [03:43<01:41,  3.66it/s][A
+ 63%|██████▎   | 631/1000 [03:44<03:19,  1.85it/s][A
+ 63%|██████▎   | 632/1000 [03:46<04:43,  1.30it/s][A
+ 63%|██████▎   | 634/1000 [03:46<03:44,  1.63it/s][A
+ 64%|██████▎   | 636/1000 [03:47<02:46,  2.18it/s][A
+ 64%|██████▎   | 637/1000 [03:48<03:08,  1.92it/s][A
+ 64%|██████▍   | 639/1000 [03:48<02:23,  2.51it/s][A
+ 64%|██████▍   | 640/1000 [03:49<02:51,  2.09it/s][A
+ 64%|██████▍   | 643/1000 [03:50<02:55,  2.04it/s][A
+ 64%|██████▍   | 645/1000 [03:51<02:21,  2.51it/s][A
+ 65%|██████▍   | 646/1000 [03:51<02:19,  2.53it/s][A
+ 65%|██████▍   | 647/1000 [03:51<02:18,  2.55it/s][A
+ 65%|██████▍   | 649/1000 [03:52<01:51,  3.15it/s][A
+ 65%|██████▌   | 651/1000 [03:53<01:58,  2.95it/s][A
+ 66%|██████▌   | 655/1000 [03:53<01:15,  4.59it/s][A
+ 66%|██████▌   | 659/1000 [03:53<00:57,  5.93it/s][A
+ 66%|██████▌   | 660/1000 [03:54<01:39,  3.42it/s][A
+ 66%|██████▌   | 661/1000 [03:55<02:03,  2.74it/s][A
+ 66%|██████▌   | 662/1000 [03:56<02:04,  2.72it/s][A
+ 66%|██████▋   | 665/1000 [03:56<01:27,  3.82it/s][A
+ 67%|██████▋   | 668/1000 [03:56<01:09,  4.78it/s][A
+ 67%|██████▋   | 670/1000 [03:57<01:07,  4.91it/s][A
+ 67%|██████▋   | 672/1000 [03:57<01:05,  5.02it/s][A
+ 67%|██████▋   | 673/1000 [03:58<01:14,  4.38it/s][A
+ 67%|██████▋   | 674/1000 [03:58<01:47,  3.02it/s][A
+ 68%|██████▊   | 675/1000 [03:59<01:50,  2.93it/s][A
+ 68%|██████▊   | 678/1000 [04:00<02:14,  2.40it/s][A
+ 68%|██████▊   | 679/1000 [04:01<02:56,  1.82it/s][A
+ 68%|██████▊   | 682/1000 [04:02<02:31,  2.10it/s][A
+ 68%|██████▊   | 684/1000 [04:03<02:21,  2.23it/s][A
+ 69%|██████▊   | 686/1000 [04:04<01:56,  2.70it/s][A
+ 69%|██████▊   | 687/1000 [04:04<01:56,  2.69it/s][A
+ 69%|██████▉   | 688/1000 [04:04<01:56,  2.68it/s][A
+ 69%|██████▉   | 689/1000 [04:06<03:41,  1.40it/s][A
+ 69%|██████▉   | 690/1000 [04:07<03:16,  1.58it/s][A
+ 69%|██████▉   | 691/1000 [04:07<03:28,  1.49it/s][A
+ 69%|██████▉   | 693/1000 [04:08<02:24,  2.13it/s][A
+ 69%|██████▉   | 694/1000 [04:08<02:17,  2.22it/s][A
+ 70%|██████▉   | 696/1000 [04:09<01:45,  2.88it/s][A
+ 70%|██████▉   | 697/1000 [04:09<01:47,  2.82it/s][A
+ 70%|██████▉   | 699/1000 [04:09<01:27,  3.43it/s][A
+ 70%|███████   | 702/1000 [04:10<01:04,  4.61it/s][A
+ 70%|███████   | 705/1000 [04:10<01:08,  4.32it/s][A
+ 71%|███████   | 707/1000 [04:11<01:04,  4.54it/s][A
+ 71%|███████   | 709/1000 [04:11<01:01,  4.73it/s][A
+ 71%|███████   | 711/1000 [04:12<00:59,  4.87it/s][A
+ 71%|███████▏  | 714/1000 [04:13<01:18,  3.66it/s][A
+ 72%|███████▏  | 715/1000 [04:13<01:22,  3.46it/s][A
+ 72%|███████▏  | 718/1000 [04:14<01:03,  4.44it/s][A
+ 72%|███████▏  | 719/1000 [04:14<01:26,  3.24it/s][A
+ 72%|███████▏  | 720/1000 [04:15<01:29,  3.11it/s][A
+ 72%|███████▏  | 721/1000 [04:15<01:54,  2.43it/s][A
+ 72%|███████▏  | 722/1000 [04:16<01:52,  2.47it/s][A
+ 72%|███████▏  | 723/1000 [04:17<02:16,  2.03it/s][A
+ 72%|███████▎  | 725/1000 [04:17<01:42,  2.69it/s][A
+ 73%|███████▎  | 726/1000 [04:18<02:29,  1.83it/s][A
+ 73%|███████▎  | 729/1000 [04:18<01:31,  2.95it/s][A
+ 73%|███████▎  | 731/1000 [04:19<01:18,  3.43it/s][A
+ 73%|███████▎  | 733/1000 [04:20<01:25,  3.14it/s][A
+ 74%|███████▎  | 735/1000 [04:20<01:13,  3.59it/s][A
+ 74%|███████▍  | 738/1000 [04:21<01:10,  3.73it/s][A
+ 74%|███████▍  | 739/1000 [04:21<01:14,  3.50it/s][A
+ 74%|███████▍  | 740/1000 [04:21<01:19,  3.26it/s][A
+ 74%|███████▍  | 741/1000 [04:22<01:23,  3.11it/s][A
+ 74%|███████▍  | 744/1000 [04:22<00:58,  4.36it/s][A
+ 74%|███████▍  | 745/1000 [04:23<01:40,  2.53it/s][A
+ 75%|███████▍  | 746/1000 [04:24<01:39,  2.55it/s][A
+ 75%|███████▍  | 748/1000 [04:24<01:19,  3.16it/s][A
+ 75%|███████▍  | 749/1000 [04:25<01:22,  3.04it/s][A
+ 75%|███████▌  | 751/1000 [04:25<01:08,  3.62it/s][A
+ 75%|███████▌  | 752/1000 [04:26<01:54,  2.16it/s][A
+ 76%|███████▌  | 755/1000 [04:26<01:14,  3.31it/s][A
+ 76%|███████▌  | 757/1000 [04:27<01:04,  3.74it/s][A
+ 76%|███████▌  | 760/1000 [04:27<00:50,  4.75it/s][A
+ 76%|███████▌  | 761/1000 [04:28<01:10,  3.37it/s][A
+ 76%|███████▋  | 764/1000 [04:29<01:05,  3.60it/s][A
+ 76%|███████▋  | 765/1000 [04:29<01:09,  3.40it/s][A
+ 77%|███████▋  | 767/1000 [04:30<01:14,  3.13it/s][A
+ 77%|███████▋  | 768/1000 [04:31<01:32,  2.50it/s][A
+ 77%|███████▋  | 770/1000 [04:31<01:30,  2.53it/s][A
+ 77%|███████▋  | 773/1000 [04:32<01:15,  2.99it/s][A
+ 78%|███████▊  | 775/1000 [04:32<01:05,  3.43it/s][A
+ 78%|███████▊  | 776/1000 [04:33<01:08,  3.27it/s][A
+ 78%|███████▊  | 777/1000 [04:33<01:11,  3.13it/s][A
+ 78%|███████▊  | 778/1000 [04:34<01:32,  2.41it/s][A
+ 78%|███████▊  | 779/1000 [04:34<01:29,  2.46it/s][A
+ 78%|███████▊  | 780/1000 [04:35<01:27,  2.51it/s][A
+ 78%|███████▊  | 784/1000 [04:36<00:59,  3.61it/s][A
+ 78%|███████▊  | 785/1000 [04:36<01:03,  3.40it/s][A
+ 79%|███████▊  | 786/1000 [04:36<01:06,  3.22it/s][A
+ 79%|███████▊  | 787/1000 [04:38<02:02,  1.74it/s][A
+ 79%|███████▉  | 788/1000 [04:39<02:30,  1.41it/s][A
+ 79%|███████▉  | 789/1000 [04:40<02:32,  1.38it/s][A
+ 79%|███████▉  | 791/1000 [04:40<01:45,  1.98it/s][A
+ 79%|███████▉  | 792/1000 [04:40<01:38,  2.10it/s][A
+ 79%|███████▉  | 793/1000 [04:41<01:33,  2.21it/s][A
+ 79%|███████▉  | 794/1000 [04:42<01:49,  1.87it/s][A
+ 80%|███████▉  | 795/1000 [04:42<01:40,  2.03it/s][A
+ 80%|███████▉  | 798/1000 [04:42<00:59,  3.38it/s][A
+ 80%|███████▉  | 799/1000 [04:43<01:03,  3.19it/s][A
+ 80%|████████  | 800/1000 [04:43<01:05,  3.04it/s][A
+ 80%|████████  | 802/1000 [04:44<00:54,  3.64it/s][A
+ 80%|████████  | 805/1000 [04:44<00:40,  4.82it/s][A
+ 81%|████████  | 807/1000 [04:46<01:35,  2.03it/s][A
+ 81%|████████  | 809/1000 [04:47<01:16,  2.48it/s][A
+ 81%|████████  | 812/1000 [04:47<00:55,  3.39it/s][A
+ 81%|████████▏ | 813/1000 [04:47<00:57,  3.25it/s][A
+ 81%|████████▏ | 814/1000 [04:48<01:25,  2.17it/s][A
+ 82%|████████▏ | 816/1000 [04:49<01:07,  2.71it/s][A
+ 82%|████████▏ | 817/1000 [04:49<01:07,  2.69it/s][A
+ 82%|████████▏ | 818/1000 [04:50<01:08,  2.64it/s][A
+ 82%|████████▏ | 819/1000 [04:50<01:25,  2.12it/s][A
+ 82%|████████▏ | 820/1000 [04:51<01:38,  1.83it/s][A
+ 82%|████████▏ | 822/1000 [04:52<01:10,  2.51it/s][A
+ 82%|████████▏ | 824/1000 [04:52<01:09,  2.55it/s][A
+ 82%|████████▎ | 825/1000 [04:53<01:08,  2.56it/s][A
+ 83%|████████▎ | 826/1000 [04:53<01:07,  2.57it/s][A
+ 83%|████████▎ | 829/1000 [04:53<00:44,  3.86it/s][A
+ 83%|████████▎ | 831/1000 [04:54<00:40,  4.21it/s][A
+ 83%|████████▎ | 832/1000 [04:54<00:44,  3.78it/s][A
+ 83%|████████▎ | 834/1000 [04:55<00:40,  4.12it/s][A
+ 84%|████████▎ | 835/1000 [04:55<00:44,  3.70it/s][A
+ 84%|████████▎ | 836/1000 [04:55<00:48,  3.39it/s][A
+ 84%|████████▎ | 837/1000 [04:56<00:51,  3.17it/s][A
+ 84%|████████▍ | 838/1000 [04:56<00:53,  3.01it/s][A
+ 84%|████████▍ | 839/1000 [04:57<00:55,  2.89it/s][A
+ 84%|████████▍ | 840/1000 [04:57<00:56,  2.81it/s][A
+ 84%|████████▍ | 841/1000 [04:57<00:57,  2.75it/s][A
+ 84%|████████▍ | 843/1000 [04:58<00:44,  3.49it/s][A
+ 84%|████████▍ | 844/1000 [04:58<01:02,  2.49it/s][A
+ 85%|████████▍ | 846/1000 [04:59<00:48,  3.16it/s][A
+ 85%|████████▌ | 850/1000 [05:00<00:37,  3.98it/s][A
+ 85%|████████▌ | 851/1000 [05:00<00:40,  3.68it/s][A
+ 85%|████████▌ | 852/1000 [05:02<01:15,  1.97it/s][A
+ 86%|████████▌ | 855/1000 [05:03<01:05,  2.21it/s][A
+ 86%|████████▌ | 857/1000 [05:03<01:01,  2.32it/s][A
+ 86%|████████▌ | 858/1000 [05:05<01:19,  1.78it/s][A
+ 86%|████████▌ | 861/1000 [05:05<00:59,  2.32it/s][A
+ 86%|████████▋ | 863/1000 [05:06<00:47,  2.89it/s][A
+ 87%|████████▋ | 866/1000 [05:06<00:30,  4.37it/s][A
+ 87%|████████▋ | 869/1000 [05:06<00:22,  5.92it/s][A
+ 87%|████████▋ | 871/1000 [05:06<00:19,  6.68it/s][A
+ 87%|████████▋ | 874/1000 [05:06<00:13,  9.01it/s][A
+ 88%|████████▊ | 878/1000 [05:06<00:09, 13.02it/s][A
+ 88%|████████▊ | 885/1000 [05:07<00:06, 19.09it/s][A
+ 89%|████████▉ | 890/1000 [05:07<00:04, 22.52it/s][A
+ 89%|████████▉ | 894/1000 [05:07<00:04, 22.35it/s][A
+ 90%|████████▉ | 897/1000 [05:07<00:04, 22.25it/s][A
+ 90%|█████████ | 900/1000 [05:07<00:04, 22.23it/s][A
+ 90%|█████████ | 903/1000 [05:07<00:04, 20.51it/s][A
+ 91%|█████████ | 907/1000 [05:07<00:04, 23.17it/s][A
+ 91%|█████████ | 911/1000 [05:08<00:03, 23.54it/s][A
+ 91%|█████████▏| 914/1000 [05:08<00:03, 23.76it/s][A
+ 92%|█████████▏| 917/1000 [05:08<00:03, 22.14it/s][A
+ 92%|█████████▏| 923/1000 [05:08<00:02, 27.09it/s][A
+ 93%|█████████▎| 929/1000 [05:08<00:02, 30.74it/s][A
+ 94%|█████████▎| 936/1000 [05:08<00:01, 32.84it/s][A
+ 94%|█████████▍| 940/1000 [05:09<00:01, 34.07it/s][A
+ 94%|█████████▍| 944/1000 [05:09<00:01, 33.19it/s][A
+ 95%|█████████▍| 949/1000 [05:09<00:01, 35.00it/s][A
+ 95%|█████████▌| 953/1000 [05:09<00:01, 32.12it/s][A
+ 96%|█████████▌| 959/1000 [05:09<00:01, 37.00it/s][A
+ 96%|█████████▋| 963/1000 [05:09<00:01, 36.40it/s][A
+ 97%|█████████▋| 967/1000 [05:09<00:00, 36.25it/s][A
+ 97%|█████████▋| 971/1000 [05:09<00:00, 36.15it/s][A
+ 98%|█████████▊| 975/1000 [05:10<00:00, 31.72it/s][A
+ 98%|█████████▊| 979/1000 [05:10<00:00, 33.21it/s][A
+ 98%|█████████▊| 983/1000 [05:10<00:00, 27.42it/s][A
+ 99%|█████████▊| 987/1000 [05:10<00:00, 28.65it/s][A
+ 99%|█████████▉| 991/1000 [05:10<00:00, 28.35it/s][A
+100%|█████████▉| 995/1000 [05:10<00:00, 21.30it/s][A
+100%|█████████▉| 998/1000 [05:11<00:00, 18.07it/s][A100%|██████████| 1000/1000 [05:11<00:00,  3.21it/s]
+ 60%|██████    | 3000/4983 [20:26<13:24,  2.47it/s]
+  0%|          | 0/1000 [00:00<?, ?it/s][A
+  0%|          | 1/1000 [00:07<2:05:50,  7.56s/it][A
+  0%|          | 2/1000 [00:09<1:06:16,  3.98s/it][A
+  0%|          | 3/1000 [00:10<44:21,  2.67s/it]  [A
+  0%|          | 4/1000 [00:11<34:05,  2.05s/it][A
+  0%|          | 5/1000 [00:11<24:00,  1.45s/it][A
+  1%|          | 6/1000 [00:12<20:01,  1.21s/it][A
+  1%|          | 7/1000 [00:12<15:28,  1.07it/s][A
+  1%|          | 8/1000 [00:13<16:32,  1.00s/it][A
+  1%|          | 9/1000 [00:14<13:18,  1.24it/s][A
+  1%|          | 10/1000 [00:15<14:56,  1.10it/s][A
+  1%|          | 11/1000 [00:16<18:00,  1.09s/it][A
+  1%|▏         | 13/1000 [00:17<11:02,  1.49it/s][A
+  1%|▏         | 14/1000 [00:17<09:50,  1.67it/s][A
+  2%|▏         | 15/1000 [00:18<08:53,  1.85it/s][A
+  2%|▏         | 17/1000 [00:18<06:28,  2.53it/s][A
+  2%|▏         | 18/1000 [00:18<06:24,  2.55it/s][A
+  2%|▏         | 20/1000 [00:19<05:04,  3.22it/s][A
+  2%|▏         | 21/1000 [00:20<08:04,  2.02it/s][A
+  2%|▏         | 22/1000 [00:21<09:07,  1.79it/s][A
+  2%|▏         | 23/1000 [00:22<11:34,  1.41it/s][A
+  3%|▎         | 28/1000 [00:22<04:52,  3.32it/s][A
+  3%|▎         | 30/1000 [00:23<04:25,  3.65it/s][A
+  3%|▎         | 32/1000 [00:23<04:02,  3.99it/s][A
+  3%|▎         | 33/1000 [00:23<04:22,  3.68it/s][A
+  4%|▎         | 35/1000 [00:24<04:55,  3.27it/s][A
+  4%|▎         | 37/1000 [00:24<04:19,  3.70it/s][A
+  4%|▍         | 39/1000 [00:25<03:55,  4.08it/s][A
+  4%|▍         | 40/1000 [00:25<04:18,  3.72it/s][A
+  4%|▍         | 41/1000 [00:26<04:39,  3.43it/s][A
+  4%|▍         | 42/1000 [00:26<04:58,  3.21it/s][A
+  4%|▍         | 43/1000 [00:27<06:42,  2.38it/s][A
+  4%|▍         | 44/1000 [00:27<06:32,  2.44it/s][A
+  5%|▍         | 48/1000 [00:29<07:09,  2.22it/s][A
+  5%|▍         | 49/1000 [00:30<08:00,  1.98it/s][A
+  5%|▌         | 53/1000 [00:30<04:44,  3.33it/s][A
+  5%|▌         | 54/1000 [00:31<04:55,  3.20it/s][A
+  6%|▌         | 55/1000 [00:31<05:06,  3.08it/s][A
+  6%|▌         | 56/1000 [00:32<06:30,  2.42it/s][A
+  6%|▌         | 57/1000 [00:32<06:27,  2.44it/s][A
+  6%|▌         | 59/1000 [00:33<07:25,  2.11it/s][A
+  6%|▌         | 61/1000 [00:34<05:49,  2.68it/s][A
+  6%|▌         | 62/1000 [00:34<07:04,  2.21it/s][A
+  6%|▋         | 64/1000 [00:35<05:33,  2.81it/s][A
+  7%|▋         | 66/1000 [00:35<04:39,  3.34it/s][A
+  7%|▋         | 67/1000 [00:36<04:54,  3.17it/s][A
+  7%|▋         | 71/1000 [00:36<03:04,  5.03it/s][A
+  7%|▋         | 73/1000 [00:36<03:02,  5.09it/s][A
+  7%|▋         | 74/1000 [00:37<03:32,  4.35it/s][A
+  8%|▊         | 75/1000 [00:37<03:58,  3.88it/s][A
+  8%|▊         | 76/1000 [00:38<05:36,  2.75it/s][A
+  8%|▊         | 78/1000 [00:39<06:47,  2.26it/s][A
+  8%|▊         | 81/1000 [00:39<04:36,  3.32it/s][A
+  8%|▊         | 82/1000 [00:40<04:48,  3.18it/s][A
+  8%|▊         | 83/1000 [00:40<05:00,  3.05it/s][A
+  8%|▊         | 84/1000 [00:40<05:10,  2.95it/s][A
+  9%|▊         | 86/1000 [00:41<04:16,  3.56it/s][A
+  9%|▉         | 89/1000 [00:41<03:12,  4.74it/s][A
+  9%|▉         | 90/1000 [00:42<03:42,  4.10it/s][A
+  9%|▉         | 92/1000 [00:42<03:24,  4.44it/s][A
+  9%|▉         | 93/1000 [00:43<04:57,  3.05it/s][A
+ 10%|▉         | 95/1000 [00:43<04:12,  3.59it/s][A
+ 10%|▉         | 96/1000 [00:44<04:29,  3.35it/s][A
+ 10%|▉         | 97/1000 [00:45<07:18,  2.06it/s][A
+ 10%|▉         | 99/1000 [00:45<05:33,  2.70it/s][A
+ 10%|█         | 104/1000 [00:45<02:57,  5.04it/s][A
+ 10%|█         | 105/1000 [00:46<03:20,  4.47it/s][A
+ 11%|█         | 106/1000 [00:47<06:36,  2.25it/s][A
+ 11%|█         | 107/1000 [00:48<06:24,  2.32it/s][A
+ 11%|█         | 109/1000 [00:48<05:07,  2.90it/s][A
+ 11%|█         | 110/1000 [00:49<07:30,  1.98it/s][A
+ 11%|█         | 112/1000 [00:50<05:45,  2.57it/s][A
+ 12%|█▏        | 115/1000 [00:50<04:51,  3.04it/s][A
+ 12%|█▏        | 116/1000 [00:51<04:58,  2.96it/s][A
+ 12%|█▏        | 117/1000 [00:51<06:15,  2.35it/s][A
+ 12%|█▏        | 119/1000 [00:52<04:59,  2.94it/s][A
+ 12%|█▏        | 121/1000 [00:52<04:13,  3.46it/s][A
+ 12%|█▏        | 122/1000 [00:53<04:28,  3.27it/s][A
+ 12%|█▎        | 125/1000 [00:54<04:56,  2.95it/s][A
+ 13%|█▎        | 126/1000 [00:55<06:01,  2.42it/s][A
+ 13%|█▎        | 127/1000 [00:55<07:02,  2.07it/s][A
+ 13%|█▎        | 131/1000 [00:56<04:01,  3.60it/s][A
+ 13%|█▎        | 132/1000 [00:56<04:15,  3.40it/s][A
+ 13%|█▎        | 133/1000 [00:56<04:28,  3.23it/s][A
+ 13%|█▎        | 134/1000 [00:57<05:50,  2.47it/s][A
+ 14%|█▎        | 136/1000 [00:58<04:39,  3.09it/s][A
+ 14%|█▍        | 138/1000 [00:58<04:55,  2.92it/s][A
+ 14%|█▍        | 140/1000 [00:59<04:10,  3.43it/s][A
+ 14%|█▍        | 141/1000 [00:59<04:24,  3.24it/s][A
+ 14%|█▍        | 145/1000 [00:59<02:47,  5.09it/s][A
+ 15%|█▍        | 146/1000 [01:00<03:11,  4.45it/s][A
+ 15%|█▍        | 147/1000 [01:00<03:38,  3.90it/s][A
+ 15%|█▌        | 150/1000 [01:01<02:48,  5.03it/s][A
+ 15%|█▌        | 151/1000 [01:01<03:14,  4.36it/s][A
+ 15%|█▌        | 152/1000 [01:02<05:45,  2.46it/s][A
+ 15%|█▌        | 154/1000 [01:02<04:37,  3.05it/s][A
+ 16%|█▌        | 156/1000 [01:03<03:56,  3.56it/s][A
+ 16%|█▌        | 158/1000 [01:03<03:30,  3.99it/s][A
+ 16%|█▌        | 159/1000 [01:04<03:50,  3.65it/s][A
+ 16%|█▋        | 163/1000 [01:04<02:31,  5.54it/s][A
+ 16%|█▋        | 164/1000 [01:04<02:55,  4.75it/s][A
+ 16%|█▋        | 165/1000 [01:06<07:12,  1.93it/s][A
+ 17%|█▋        | 167/1000 [01:07<05:36,  2.47it/s][A
+ 17%|█▋        | 168/1000 [01:07<05:31,  2.51it/s][A
+ 17%|█▋        | 169/1000 [01:07<05:26,  2.54it/s][A
+ 17%|█▋        | 171/1000 [01:08<04:20,  3.18it/s][A
+ 17%|█▋        | 172/1000 [01:09<06:45,  2.04it/s][A
+ 17%|█▋        | 173/1000 [01:09<06:23,  2.16it/s][A
+ 18%|█▊        | 175/1000 [01:10<04:54,  2.80it/s][A
+ 18%|█▊        | 176/1000 [01:10<04:57,  2.77it/s][A
+ 18%|█▊        | 177/1000 [01:10<05:00,  2.74it/s][A
+ 18%|█▊        | 178/1000 [01:11<06:21,  2.15it/s][A
+ 18%|█▊        | 179/1000 [01:12<08:49,  1.55it/s][A
+ 18%|█▊        | 181/1000 [01:13<06:06,  2.24it/s][A
+ 18%|█▊        | 184/1000 [01:13<04:48,  2.83it/s][A
+ 19%|█▊        | 186/1000 [01:14<04:05,  3.32it/s][A
+ 19%|█▊        | 187/1000 [01:14<04:16,  3.17it/s][A
+ 19%|█▉        | 189/1000 [01:15<04:36,  2.94it/s][A
+ 19%|█▉        | 192/1000 [01:15<03:21,  4.01it/s][A
+ 19%|█▉        | 193/1000 [01:16<04:29,  2.99it/s][A
+ 20%|█▉        | 196/1000 [01:16<03:18,  4.05it/s][A
+ 20%|█▉        | 199/1000 [01:17<03:18,  4.03it/s][A
+ 20%|██        | 201/1000 [01:19<05:03,  2.63it/s][A
+ 20%|██        | 202/1000 [01:19<05:05,  2.61it/s][A
+ 20%|██        | 203/1000 [01:20<05:04,  2.62it/s][A
+ 20%|██        | 204/1000 [01:20<06:06,  2.17it/s][A
+ 21%|██        | 206/1000 [01:21<04:45,  2.79it/s][A
+ 21%|██        | 207/1000 [01:21<05:50,  2.26it/s][A
+ 21%|██        | 208/1000 [01:22<05:38,  2.34it/s][A
+ 21%|██        | 211/1000 [01:23<04:28,  2.94it/s][A
+ 21%|██▏       | 213/1000 [01:24<05:28,  2.40it/s][A
+ 21%|██▏       | 214/1000 [01:24<05:22,  2.44it/s][A
+ 22%|██▏       | 215/1000 [01:24<05:16,  2.48it/s][A
+ 22%|██▏       | 216/1000 [01:26<07:30,  1.74it/s][A
+ 22%|██▏       | 218/1000 [01:26<06:29,  2.01it/s][A
+ 22%|██▏       | 219/1000 [01:27<06:09,  2.12it/s][A
+ 22%|██▏       | 220/1000 [01:27<05:51,  2.22it/s][A
+ 22%|██▏       | 222/1000 [01:28<04:28,  2.90it/s][A
+ 22%|██▏       | 224/1000 [01:28<03:43,  3.47it/s][A
+ 22%|██▎       | 225/1000 [01:29<07:06,  1.82it/s][A
+ 23%|██▎       | 227/1000 [01:30<05:22,  2.40it/s][A
+ 23%|██▎       | 228/1000 [01:30<05:16,  2.44it/s][A
+ 23%|██▎       | 231/1000 [01:31<03:32,  3.62it/s][A
+ 23%|██▎       | 233/1000 [01:31<03:11,  4.01it/s][A
+ 23%|██▎       | 234/1000 [01:31<03:29,  3.66it/s][A
+ 24%|██▎       | 236/1000 [01:32<03:07,  4.08it/s][A
+ 24%|██▍       | 238/1000 [01:32<03:40,  3.45it/s][A
+ 24%|██▍       | 239/1000 [01:33<03:53,  3.26it/s][A
+ 24%|██▍       | 241/1000 [01:33<03:24,  3.71it/s][A
+ 24%|██▍       | 242/1000 [01:34<04:39,  2.72it/s][A
+ 24%|██▍       | 245/1000 [01:34<03:13,  3.90it/s][A
+ 25%|██▍       | 246/1000 [01:35<04:22,  2.88it/s][A
+ 25%|██▍       | 248/1000 [01:36<04:29,  2.79it/s][A
+ 25%|██▍       | 249/1000 [01:36<04:32,  2.76it/s][A
+ 25%|██▌       | 250/1000 [01:37<06:39,  1.88it/s][A
+ 25%|██▌       | 252/1000 [01:38<05:00,  2.49it/s][A
+ 26%|██▌       | 255/1000 [01:39<04:12,  2.96it/s][A
+ 26%|██▌       | 256/1000 [01:39<04:17,  2.89it/s][A
+ 26%|██▌       | 258/1000 [01:39<03:37,  3.40it/s][A
+ 26%|██▌       | 260/1000 [01:40<03:12,  3.84it/s][A
+ 26%|██▌       | 261/1000 [01:40<03:29,  3.53it/s][A
+ 26%|██▌       | 262/1000 [01:41<05:43,  2.15it/s][A
+ 26%|██▋       | 263/1000 [01:42<05:28,  2.24it/s][A
+ 26%|██▋       | 265/1000 [01:42<04:13,  2.90it/s][A
+ 27%|██▋       | 266/1000 [01:42<04:18,  2.84it/s][A
+ 27%|██▋       | 268/1000 [01:43<03:35,  3.40it/s][A
+ 27%|██▋       | 271/1000 [01:43<02:39,  4.58it/s][A
+ 27%|██▋       | 272/1000 [01:44<02:59,  4.05it/s][A
+ 27%|██▋       | 273/1000 [01:44<03:19,  3.65it/s][A
+ 27%|██▋       | 274/1000 [01:45<04:38,  2.61it/s][A
+ 28%|██▊       | 277/1000 [01:45<03:06,  3.88it/s][A
+ 28%|██▊       | 279/1000 [01:46<02:50,  4.24it/s][A
+ 28%|██▊       | 280/1000 [01:46<03:08,  3.82it/s][A
+ 28%|██▊       | 281/1000 [01:46<03:26,  3.49it/s][A
+ 28%|██▊       | 282/1000 [01:47<03:40,  3.25it/s][A
+ 28%|██▊       | 284/1000 [01:47<03:06,  3.83it/s][A
+ 28%|██▊       | 285/1000 [01:47<03:28,  3.43it/s][A
+ 29%|██▊       | 287/1000 [01:48<02:59,  3.97it/s][A
+ 29%|██▉       | 288/1000 [01:49<04:16,  2.77it/s][A
+ 29%|██▉       | 290/1000 [01:50<05:12,  2.27it/s][A
+ 29%|██▉       | 293/1000 [01:50<03:31,  3.34it/s][A
+ 30%|██▉       | 295/1000 [01:51<03:47,  3.10it/s][A
+ 30%|██▉       | 296/1000 [01:52<05:28,  2.15it/s][A
+ 30%|██▉       | 297/1000 [01:52<05:18,  2.21it/s][A
+ 30%|██▉       | 298/1000 [01:53<05:06,  2.29it/s][A
+ 30%|██▉       | 299/1000 [01:53<04:56,  2.36it/s][A
+ 30%|███       | 300/1000 [01:54<04:48,  2.43it/s][A
+ 30%|███       | 302/1000 [01:54<03:42,  3.14it/s][A
+ 30%|███       | 303/1000 [01:55<06:56,  1.67it/s][A
+ 30%|███       | 305/1000 [01:56<05:02,  2.30it/s][A
+ 31%|███       | 306/1000 [01:57<05:53,  1.97it/s][A
+ 31%|███       | 307/1000 [01:57<06:39,  1.74it/s][A
+ 31%|███       | 309/1000 [01:58<04:49,  2.39it/s][A
+ 31%|███       | 311/1000 [01:58<03:51,  2.98it/s][A
+ 31%|███▏      | 313/1000 [01:58<03:16,  3.50it/s][A
+ 31%|███▏      | 314/1000 [01:59<04:21,  2.63it/s][A
+ 32%|███▏      | 318/1000 [02:00<02:36,  4.35it/s][A
+ 32%|███▏      | 319/1000 [02:00<02:52,  3.94it/s][A
+ 32%|███▏      | 321/1000 [02:00<02:38,  4.28it/s][A
+ 32%|███▏      | 324/1000 [02:01<02:09,  5.24it/s][A
+ 32%|███▎      | 325/1000 [02:02<03:10,  3.55it/s][A
+ 33%|███▎      | 327/1000 [02:03<04:12,  2.66it/s][A
+ 33%|███▎      | 330/1000 [02:04<04:12,  2.65it/s][A
+ 33%|███▎      | 333/1000 [02:05<04:43,  2.36it/s][A
+ 34%|███▎      | 335/1000 [02:06<04:02,  2.74it/s][A
+ 34%|███▍      | 338/1000 [02:07<03:36,  3.05it/s][A
+ 34%|███▍      | 340/1000 [02:07<03:13,  3.42it/s][A
+ 34%|███▍      | 341/1000 [02:08<04:38,  2.37it/s][A
+ 34%|███▍      | 342/1000 [02:08<04:33,  2.41it/s][A
+ 34%|███▍      | 343/1000 [02:09<04:28,  2.45it/s][A
+ 35%|███▍      | 346/1000 [02:09<03:01,  3.60it/s][A
+ 35%|███▌      | 352/1000 [02:10<01:40,  6.45it/s][A
+ 35%|███▌      | 353/1000 [02:10<02:26,  4.41it/s][A
+ 36%|███▌      | 355/1000 [02:12<03:55,  2.74it/s][A
+ 36%|███▌      | 357/1000 [02:13<03:56,  2.71it/s][A
+ 36%|███▌      | 358/1000 [02:13<03:57,  2.70it/s][A
+ 36%|███▌      | 361/1000 [02:13<02:53,  3.69it/s][A
+ 36%|███▌      | 362/1000 [02:14<03:04,  3.46it/s][A
+ 37%|███▋      | 366/1000 [02:14<02:03,  5.11it/s][A
+ 37%|███▋      | 369/1000 [02:15<02:15,  4.67it/s][A
+ 37%|███▋      | 370/1000 [02:15<02:29,  4.22it/s][A
+ 37%|███▋      | 372/1000 [02:16<02:19,  4.49it/s][A
+ 37%|███▋      | 374/1000 [02:16<02:14,  4.64it/s][A
+ 38%|███▊      | 375/1000 [02:17<03:11,  3.26it/s][A
+ 38%|███▊      | 376/1000 [02:17<03:19,  3.13it/s][A
+ 38%|███▊      | 378/1000 [02:18<02:49,  3.67it/s][A
+ 38%|███▊      | 379/1000 [02:18<03:02,  3.41it/s][A
+ 38%|███▊      | 380/1000 [02:18<03:13,  3.21it/s][A
+ 38%|███▊      | 381/1000 [02:19<03:22,  3.06it/s][A
+ 38%|███▊      | 382/1000 [02:19<03:29,  2.95it/s][A
+ 38%|███▊      | 383/1000 [02:19<03:35,  2.87it/s][A
+ 38%|███▊      | 385/1000 [02:20<02:51,  3.59it/s][A
+ 39%|███▊      | 386/1000 [02:20<03:04,  3.32it/s][A
+ 39%|███▊      | 387/1000 [02:22<06:13,  1.64it/s][A
+ 39%|███▉      | 389/1000 [02:23<06:01,  1.69it/s][A
+ 39%|███▉      | 391/1000 [02:23<04:28,  2.27it/s][A
+ 39%|███▉      | 393/1000 [02:24<03:34,  2.83it/s][A
+ 40%|███▉      | 398/1000 [02:24<01:59,  5.02it/s][A
+ 40%|███▉      | 399/1000 [02:24<02:13,  4.49it/s][A
+ 40%|████      | 400/1000 [02:25<02:28,  4.04it/s][A
+ 40%|████      | 401/1000 [02:27<05:35,  1.79it/s][A
+ 40%|████      | 402/1000 [02:27<06:00,  1.66it/s][A
+ 40%|████      | 404/1000 [02:28<04:25,  2.24it/s][A
+ 40%|████      | 405/1000 [02:28<04:17,  2.31it/s][A
+ 41%|████      | 406/1000 [02:28<04:09,  2.38it/s][A
+ 41%|████      | 407/1000 [02:30<05:55,  1.67it/s][A
+ 41%|████      | 410/1000 [02:30<03:31,  2.79it/s][A
+ 41%|████      | 412/1000 [02:30<02:57,  3.30it/s][A
+ 41%|████▏     | 413/1000 [02:31<03:48,  2.57it/s][A
+ 42%|████▏     | 416/1000 [02:32<02:38,  3.69it/s][A
+ 42%|████▏     | 417/1000 [02:32<02:49,  3.45it/s][A
+ 42%|████▏     | 418/1000 [02:32<02:59,  3.25it/s][A
+ 42%|████▏     | 419/1000 [02:34<05:35,  1.73it/s][A
+ 42%|████▏     | 420/1000 [02:35<06:04,  1.59it/s][A
+ 42%|████▏     | 422/1000 [02:35<04:19,  2.23it/s][A
+ 42%|████▏     | 424/1000 [02:35<03:23,  2.83it/s][A
+ 43%|████▎     | 426/1000 [02:36<04:06,  2.33it/s][A
+ 43%|████▎     | 428/1000 [02:38<04:32,  2.10it/s][A
+ 43%|████▎     | 429/1000 [02:38<04:22,  2.18it/s][A
+ 43%|████▎     | 430/1000 [02:38<04:12,  2.26it/s][A
+ 43%|████▎     | 431/1000 [02:39<04:04,  2.33it/s][A
+ 43%|████▎     | 434/1000 [02:39<02:37,  3.60it/s][A
+ 44%|████▎     | 435/1000 [02:40<02:50,  3.31it/s][A
+ 44%|████▎     | 436/1000 [02:40<03:00,  3.13it/s][A
+ 44%|████▍     | 439/1000 [02:40<02:07,  4.40it/s][A
+ 44%|████▍     | 440/1000 [02:41<02:23,  3.91it/s][A
+ 44%|████▍     | 441/1000 [02:41<02:37,  3.55it/s][A
+ 44%|████▍     | 442/1000 [02:41<02:49,  3.28it/s][A
+ 44%|████▍     | 443/1000 [02:42<03:00,  3.09it/s][A
+ 45%|████▍     | 446/1000 [02:42<02:02,  4.51it/s][A
+ 45%|████▍     | 447/1000 [02:43<02:19,  3.95it/s][A
+ 45%|████▍     | 448/1000 [02:43<03:21,  2.74it/s][A
+ 45%|████▌     | 452/1000 [02:44<02:27,  3.70it/s][A
+ 45%|████▌     | 453/1000 [02:45<02:37,  3.47it/s][A
+ 46%|████▌     | 455/1000 [02:45<02:19,  3.90it/s][A
+ 46%|████▌     | 456/1000 [02:46<03:10,  2.86it/s][A
+ 46%|████▌     | 458/1000 [02:46<02:39,  3.39it/s][A
+ 46%|████▌     | 459/1000 [02:47<03:29,  2.59it/s][A
+ 46%|████▌     | 460/1000 [02:47<03:28,  2.60it/s][A
+ 46%|████▌     | 461/1000 [02:48<03:26,  2.60it/s][A
+ 46%|████▌     | 462/1000 [02:48<03:25,  2.61it/s][A
+ 46%|████▋     | 463/1000 [02:48<03:25,  2.62it/s][A
+ 46%|████▋     | 465/1000 [02:49<03:26,  2.60it/s][A
+ 47%|████▋     | 466/1000 [02:50<03:25,  2.60it/s][A
+ 47%|████▋     | 467/1000 [02:50<03:24,  2.61it/s][A
+ 47%|████▋     | 468/1000 [02:50<03:23,  2.61it/s][A
+ 47%|████▋     | 470/1000 [02:51<03:22,  2.62it/s][A
+ 47%|████▋     | 473/1000 [02:51<02:16,  3.86it/s][A
+ 48%|████▊     | 475/1000 [02:52<02:04,  4.21it/s][A
+ 48%|████▊     | 476/1000 [02:53<02:54,  3.00it/s][A
+ 48%|████▊     | 478/1000 [02:53<02:28,  3.52it/s][A
+ 48%|████▊     | 481/1000 [02:54<02:21,  3.66it/s][A
+ 48%|████▊     | 482/1000 [02:54<02:30,  3.44it/s][A
+ 48%|████▊     | 483/1000 [02:55<03:17,  2.62it/s][A
+ 48%|████▊     | 485/1000 [02:56<03:15,  2.63it/s][A
+ 49%|████▊     | 487/1000 [02:56<02:42,  3.16it/s][A
+ 49%|████▉     | 488/1000 [02:57<03:25,  2.49it/s][A
+ 49%|████▉     | 489/1000 [02:57<04:05,  2.09it/s][A
+ 49%|████▉     | 490/1000 [02:58<03:52,  2.19it/s][A
+ 49%|████▉     | 491/1000 [02:58<03:45,  2.26it/s][A
+ 49%|████▉     | 492/1000 [02:59<03:36,  2.35it/s][A
+ 49%|████▉     | 493/1000 [02:59<04:23,  1.93it/s][A
+ 50%|████▉     | 495/1000 [03:00<03:51,  2.18it/s][A
+ 50%|████▉     | 496/1000 [03:01<03:41,  2.27it/s][A
+ 50%|████▉     | 499/1000 [03:01<02:21,  3.54it/s][A
+ 50%|█████     | 500/1000 [03:02<03:07,  2.66it/s][A
+ 50%|█████     | 502/1000 [03:02<02:34,  3.23it/s][A
+ 50%|█████     | 503/1000 [03:02<02:41,  3.08it/s][A
+ 50%|█████     | 504/1000 [03:03<03:32,  2.34it/s][A
+ 50%|█████     | 505/1000 [03:04<04:12,  1.96it/s][A
+ 51%|█████     | 506/1000 [03:04<03:55,  2.09it/s][A
+ 51%|█████     | 508/1000 [03:05<03:35,  2.29it/s][A
+ 51%|█████     | 510/1000 [03:06<02:49,  2.90it/s][A
+ 51%|█████     | 511/1000 [03:06<02:52,  2.83it/s][A
+ 51%|█████▏    | 513/1000 [03:06<02:22,  3.42it/s][A
+ 51%|█████▏    | 514/1000 [03:07<03:10,  2.55it/s][A
+ 52%|█████▏    | 516/1000 [03:07<02:33,  3.15it/s][A
+ 52%|█████▏    | 517/1000 [03:08<03:21,  2.40it/s][A
+ 52%|█████▏    | 518/1000 [03:09<03:17,  2.44it/s][A
+ 52%|█████▏    | 520/1000 [03:10<03:48,  2.10it/s][A
+ 52%|█████▏    | 522/1000 [03:10<02:58,  2.68it/s][A
+ 52%|█████▏    | 523/1000 [03:11<02:59,  2.66it/s][A
+ 53%|█████▎    | 526/1000 [03:11<02:31,  3.13it/s][A
+ 53%|█████▎    | 528/1000 [03:12<02:12,  3.57it/s][A
+ 53%|█████▎    | 531/1000 [03:13<02:31,  3.09it/s][A
+ 53%|█████▎    | 532/1000 [03:13<02:36,  3.00it/s][A
+ 53%|█████▎    | 533/1000 [03:14<02:40,  2.92it/s][A
+ 53%|█████▎    | 534/1000 [03:14<02:43,  2.84it/s][A
+ 54%|█████▎    | 535/1000 [03:14<02:47,  2.78it/s][A
+ 54%|█████▎    | 536/1000 [03:15<02:49,  2.74it/s][A
+ 54%|█████▍    | 538/1000 [03:15<02:15,  3.40it/s][A
+ 54%|█████▍    | 539/1000 [03:16<03:05,  2.49it/s][A
+ 54%|█████▍    | 540/1000 [03:16<03:03,  2.51it/s][A
+ 54%|█████▍    | 541/1000 [03:17<03:01,  2.53it/s][A
+ 54%|█████▍    | 543/1000 [03:18<03:00,  2.53it/s][A
+ 54%|█████▍    | 544/1000 [03:18<02:59,  2.55it/s][A
+ 55%|█████▍    | 546/1000 [03:19<02:56,  2.57it/s][A
+ 55%|█████▍    | 547/1000 [03:19<02:56,  2.57it/s][A
+ 55%|█████▍    | 548/1000 [03:20<03:37,  2.08it/s][A
+ 55%|█████▌    | 550/1000 [03:20<02:43,  2.75it/s][A
+ 55%|█████▌    | 553/1000 [03:21<01:53,  3.94it/s][A
+ 56%|█████▌    | 555/1000 [03:22<03:03,  2.42it/s][A
+ 56%|█████▌    | 558/1000 [03:23<02:13,  3.30it/s][A
+ 56%|█████▌    | 559/1000 [03:23<02:19,  3.17it/s][A
+ 56%|█████▌    | 560/1000 [03:24<02:56,  2.50it/s][A
+ 56%|█████▌    | 562/1000 [03:24<02:23,  3.04it/s][A
+ 56%|█████▋    | 564/1000 [03:24<02:03,  3.53it/s][A
+ 56%|█████▋    | 565/1000 [03:25<02:11,  3.31it/s][A
+ 57%|█████▋    | 567/1000 [03:25<01:54,  3.79it/s][A
+ 57%|█████▋    | 570/1000 [03:26<01:28,  4.87it/s][A
+ 57%|█████▋    | 571/1000 [03:26<01:41,  4.25it/s][A
+ 57%|█████▋    | 574/1000 [03:27<01:43,  4.10it/s][A
+ 57%|█████▊    | 575/1000 [03:28<02:21,  2.99it/s][A
+ 58%|█████▊    | 577/1000 [03:28<02:01,  3.47it/s][A
+ 58%|█████▊    | 578/1000 [03:29<03:40,  1.92it/s][A
+ 58%|█████▊    | 579/1000 [03:30<03:27,  2.03it/s][A
+ 58%|█████▊    | 580/1000 [03:30<03:16,  2.14it/s][A
+ 58%|█████▊    | 582/1000 [03:31<02:29,  2.79it/s][A
+ 58%|█████▊    | 584/1000 [03:31<02:04,  3.35it/s][A
+ 58%|█████▊    | 585/1000 [03:31<02:11,  3.17it/s][A
+ 59%|█████▊    | 586/1000 [03:32<02:17,  3.02it/s][A
+ 59%|█████▉    | 588/1000 [03:32<01:55,  3.56it/s][A
+ 59%|█████▉    | 590/1000 [03:33<01:41,  4.02it/s][A
+ 59%|█████▉    | 591/1000 [03:33<01:52,  3.62it/s][A
+ 59%|█████▉    | 593/1000 [03:33<01:39,  4.09it/s][A
+ 60%|█████▉    | 596/1000 [03:34<01:17,  5.18it/s][A
+ 60%|█████▉    | 599/1000 [03:34<01:26,  4.63it/s][A
+ 60%|██████    | 602/1000 [03:35<01:13,  5.43it/s][A
+ 60%|██████    | 603/1000 [03:35<01:24,  4.71it/s][A
+ 61%|██████    | 606/1000 [03:36<01:10,  5.58it/s][A
+ 61%|██████    | 607/1000 [03:36<01:22,  4.77it/s][A
+ 61%|██████    | 608/1000 [03:37<02:02,  3.21it/s][A
+ 61%|██████    | 609/1000 [03:37<02:07,  3.08it/s][A
+ 61%|██████    | 610/1000 [03:38<02:44,  2.37it/s][A
+ 61%|██████    | 612/1000 [03:39<03:35,  1.80it/s][A
+ 62%|██████▏   | 615/1000 [03:40<02:40,  2.40it/s][A
+ 62%|██████▏   | 616/1000 [03:41<02:37,  2.44it/s][A
+ 62%|██████▏   | 617/1000 [03:41<02:34,  2.47it/s][A
+ 62%|██████▏   | 618/1000 [03:42<03:39,  1.74it/s][A
+ 62%|██████▏   | 621/1000 [03:42<02:14,  2.81it/s][A
+ 62%|██████▏   | 622/1000 [03:43<02:16,  2.78it/s][A
+ 62%|██████▎   | 625/1000 [03:44<01:57,  3.20it/s][A
+ 63%|██████▎   | 628/1000 [03:44<01:29,  4.17it/s][A
+ 63%|██████▎   | 630/1000 [03:44<01:23,  4.42it/s][A
+ 63%|██████▎   | 631/1000 [03:45<01:32,  3.98it/s][A
+ 63%|██████▎   | 632/1000 [03:45<01:41,  3.64it/s][A
+ 63%|██████▎   | 634/1000 [03:46<01:29,  4.08it/s][A
+ 64%|██████▎   | 637/1000 [03:46<01:30,  3.99it/s][A
+ 64%|██████▍   | 638/1000 [03:47<02:02,  2.96it/s][A
+ 64%|██████▍   | 639/1000 [03:47<02:04,  2.89it/s][A
+ 64%|██████▍   | 641/1000 [03:48<01:44,  3.45it/s][A
+ 64%|██████▍   | 643/1000 [03:48<01:31,  3.91it/s][A
+ 64%|██████▍   | 644/1000 [03:49<01:39,  3.58it/s][A
+ 64%|██████▍   | 645/1000 [03:49<02:15,  2.61it/s][A
+ 65%|██████▍   | 648/1000 [03:50<01:31,  3.86it/s][A
+ 65%|██████▌   | 651/1000 [03:50<01:11,  4.89it/s][A
+ 65%|██████▌   | 652/1000 [03:51<01:43,  3.37it/s][A
+ 65%|██████▌   | 653/1000 [03:51<01:48,  3.21it/s][A
+ 65%|██████▌   | 654/1000 [03:52<01:52,  3.08it/s][A
+ 66%|██████▌   | 656/1000 [03:52<01:58,  2.91it/s][A
+ 66%|██████▌   | 657/1000 [03:53<02:00,  2.85it/s][A
+ 66%|██████▌   | 659/1000 [03:53<01:38,  3.45it/s][A
+ 66%|██████▌   | 660/1000 [03:53<01:44,  3.25it/s][A
+ 66%|██████▌   | 662/1000 [03:54<01:28,  3.81it/s][A
+ 66%|██████▋   | 663/1000 [03:54<01:36,  3.49it/s][A
+ 66%|██████▋   | 665/1000 [03:55<01:23,  4.02it/s][A
+ 67%|██████▋   | 666/1000 [03:55<01:32,  3.63it/s][A
+ 67%|██████▋   | 667/1000 [03:56<02:10,  2.56it/s][A
+ 67%|██████▋   | 668/1000 [03:57<02:39,  2.08it/s][A
+ 67%|██████▋   | 669/1000 [03:57<02:30,  2.21it/s][A
+ 67%|██████▋   | 670/1000 [03:57<02:22,  2.31it/s][A
+ 67%|██████▋   | 671/1000 [03:58<02:52,  1.91it/s][A
+ 67%|██████▋   | 672/1000 [03:58<02:37,  2.08it/s][A
+ 67%|██████▋   | 674/1000 [03:59<01:54,  2.86it/s][A
+ 68%|██████▊   | 677/1000 [04:00<01:37,  3.32it/s][A
+ 68%|██████▊   | 679/1000 [04:01<02:43,  1.97it/s][A
+ 68%|██████▊   | 680/1000 [04:02<02:35,  2.06it/s][A
+ 68%|██████▊   | 682/1000 [04:02<02:02,  2.60it/s][A
+ 68%|██████▊   | 685/1000 [04:03<01:26,  3.64it/s][A
+ 69%|██████▊   | 687/1000 [04:03<01:18,  4.01it/s][A
+ 69%|██████▉   | 688/1000 [04:03<01:24,  3.68it/s][A
+ 69%|██████▉   | 691/1000 [04:04<01:04,  4.77it/s][A
+ 69%|██████▉   | 694/1000 [04:04<01:08,  4.45it/s][A
+ 70%|██████▉   | 695/1000 [04:05<01:33,  3.25it/s][A
+ 70%|██████▉   | 696/1000 [04:06<01:57,  2.58it/s][A
+ 70%|██████▉   | 697/1000 [04:06<01:56,  2.60it/s][A
+ 70%|██████▉   | 698/1000 [04:07<02:21,  2.14it/s][A
+ 70%|███████   | 700/1000 [04:08<01:47,  2.79it/s][A
+ 70%|███████   | 702/1000 [04:08<01:28,  3.36it/s][A
+ 71%|███████   | 706/1000 [04:08<00:57,  5.14it/s][A
+ 71%|███████   | 707/1000 [04:09<01:21,  3.58it/s][A
+ 71%|███████   | 709/1000 [04:10<01:47,  2.71it/s][A
+ 71%|███████   | 710/1000 [04:11<01:47,  2.70it/s][A
+ 71%|███████   | 711/1000 [04:11<02:09,  2.23it/s][A
+ 71%|███████▏  | 714/1000 [04:12<01:25,  3.36it/s][A
+ 72%|███████▏  | 716/1000 [04:12<01:31,  3.10it/s][A
+ 72%|███████▏  | 717/1000 [04:13<01:33,  3.01it/s][A
+ 72%|███████▏  | 718/1000 [04:13<01:36,  2.93it/s][A
+ 72%|███████▏  | 720/1000 [04:15<02:19,  2.01it/s][A
+ 72%|███████▏  | 721/1000 [04:15<02:11,  2.12it/s][A
+ 72%|███████▏  | 723/1000 [04:16<02:01,  2.29it/s][A
+ 72%|███████▏  | 724/1000 [04:17<02:41,  1.71it/s][A
+ 73%|███████▎  | 728/1000 [04:17<01:26,  3.15it/s][A
+ 73%|███████▎  | 729/1000 [04:18<01:45,  2.57it/s][A
+ 73%|███████▎  | 730/1000 [04:18<01:44,  2.58it/s][A
+ 73%|███████▎  | 731/1000 [04:19<02:06,  2.12it/s][A
+ 73%|███████▎  | 733/1000 [04:20<01:37,  2.74it/s][A
+ 73%|███████▎  | 734/1000 [04:20<01:37,  2.72it/s][A
+ 74%|███████▎  | 735/1000 [04:20<01:38,  2.70it/s][A
+ 74%|███████▎  | 736/1000 [04:21<01:38,  2.68it/s][A
+ 74%|███████▍  | 739/1000 [04:21<01:04,  4.06it/s][A
+ 74%|███████▍  | 741/1000 [04:22<01:15,  3.45it/s][A
+ 74%|███████▍  | 742/1000 [04:22<01:19,  3.26it/s][A
+ 74%|███████▍  | 743/1000 [04:23<01:22,  3.10it/s][A
+ 74%|███████▍  | 745/1000 [04:24<01:47,  2.38it/s][A
+ 75%|███████▍  | 746/1000 [04:24<01:44,  2.43it/s][A
+ 75%|███████▍  | 748/1000 [04:25<01:22,  3.05it/s][A
+ 75%|███████▌  | 751/1000 [04:26<01:27,  2.85it/s][A
+ 75%|███████▌  | 752/1000 [04:26<01:28,  2.81it/s][A
+ 75%|███████▌  | 753/1000 [04:26<01:29,  2.77it/s][A
+ 75%|███████▌  | 754/1000 [04:27<01:50,  2.22it/s][A
+ 76%|███████▌  | 757/1000 [04:28<01:26,  2.82it/s][A
+ 76%|███████▌  | 762/1000 [04:29<00:58,  4.04it/s][A
+ 77%|███████▋  | 766/1000 [04:29<00:44,  5.28it/s][A
+ 77%|███████▋  | 767/1000 [04:30<00:49,  4.72it/s][A
+ 77%|███████▋  | 769/1000 [04:31<01:09,  3.32it/s][A
+ 77%|███████▋  | 770/1000 [04:31<01:25,  2.69it/s][A
+ 77%|███████▋  | 773/1000 [04:32<01:02,  3.65it/s][A
+ 78%|███████▊  | 775/1000 [04:32<00:56,  3.99it/s][A
+ 78%|███████▊  | 777/1000 [04:33<00:51,  4.30it/s][A
+ 78%|███████▊  | 778/1000 [04:33<01:11,  3.10it/s][A
+ 78%|███████▊  | 780/1000 [04:34<01:28,  2.49it/s][A
+ 78%|███████▊  | 781/1000 [04:35<01:26,  2.52it/s][A
+ 78%|███████▊  | 782/1000 [04:35<01:25,  2.55it/s][A
+ 78%|███████▊  | 783/1000 [04:36<01:24,  2.57it/s][A
+ 78%|███████▊  | 785/1000 [04:36<01:06,  3.23it/s][A
+ 79%|███████▊  | 786/1000 [04:36<01:09,  3.08it/s][A
+ 79%|███████▉  | 789/1000 [04:37<00:48,  4.39it/s][A
+ 79%|███████▉  | 790/1000 [04:37<00:53,  3.91it/s][A
+ 79%|███████▉  | 791/1000 [04:38<01:16,  2.74it/s][A
+ 79%|███████▉  | 792/1000 [04:38<01:16,  2.72it/s][A
+ 80%|███████▉  | 795/1000 [04:40<01:29,  2.30it/s][A
+ 80%|███████▉  | 798/1000 [04:41<01:12,  2.79it/s][A
+ 80%|███████▉  | 799/1000 [04:41<01:25,  2.36it/s][A
+ 80%|████████  | 801/1000 [04:42<01:09,  2.87it/s][A
+ 80%|████████  | 803/1000 [04:43<01:34,  2.08it/s][A
+ 80%|████████  | 804/1000 [04:44<01:30,  2.17it/s][A
+ 81%|████████  | 806/1000 [04:44<01:11,  2.72it/s][A
+ 81%|████████  | 808/1000 [04:44<00:59,  3.23it/s][A
+ 81%|████████  | 809/1000 [04:45<01:15,  2.53it/s][A
+ 81%|████████  | 812/1000 [04:45<00:51,  3.64it/s][A
+ 82%|████████▏ | 817/1000 [04:46<00:31,  5.83it/s][A
+ 82%|████████▏ | 818/1000 [04:46<00:35,  5.06it/s][A
+ 82%|████████▏ | 821/1000 [04:47<00:38,  4.63it/s][A
+ 82%|████████▏ | 823/1000 [04:47<00:37,  4.73it/s][A
+ 82%|████████▏ | 824/1000 [04:48<01:01,  2.85it/s][A
+ 82%|████████▎ | 825/1000 [04:49<01:02,  2.82it/s][A
+ 83%|████████▎ | 826/1000 [04:50<01:15,  2.29it/s][A
+ 83%|████████▎ | 828/1000 [04:50<00:59,  2.90it/s][A
+ 83%|████████▎ | 829/1000 [04:51<01:13,  2.33it/s][A
+ 83%|████████▎ | 830/1000 [04:51<01:25,  1.98it/s][A
+ 83%|████████▎ | 831/1000 [04:52<01:20,  2.09it/s][A
+ 83%|████████▎ | 832/1000 [04:53<01:49,  1.54it/s][A
+ 84%|████████▎ | 835/1000 [04:53<01:01,  2.67it/s][A
+ 84%|████████▎ | 836/1000 [04:54<01:01,  2.67it/s][A
+ 84%|████████▎ | 837/1000 [04:55<01:28,  1.84it/s][A
+ 84%|████████▍ | 839/1000 [04:55<01:05,  2.46it/s][A
+ 84%|████████▍ | 840/1000 [04:56<01:04,  2.49it/s][A
+ 84%|████████▍ | 841/1000 [04:56<01:18,  2.03it/s][A
+ 84%|████████▍ | 842/1000 [04:57<01:28,  1.79it/s][A
+ 84%|████████▍ | 845/1000 [04:58<00:51,  2.98it/s][A
+ 85%|████████▍ | 848/1000 [04:58<00:37,  4.06it/s][A
+ 85%|████████▌ | 850/1000 [04:58<00:34,  4.35it/s][A
+ 85%|████████▌ | 852/1000 [04:59<00:32,  4.59it/s][A
+ 85%|████████▌ | 854/1000 [04:59<00:30,  4.77it/s][A
+ 86%|████████▌ | 855/1000 [05:00<00:44,  3.29it/s][A
+ 86%|████████▌ | 857/1000 [05:00<00:38,  3.76it/s][A
+ 86%|████████▌ | 858/1000 [05:01<00:40,  3.48it/s][A
+ 86%|████████▌ | 859/1000 [05:01<00:55,  2.55it/s][A
+ 86%|████████▌ | 860/1000 [05:02<00:54,  2.57it/s][A
+ 86%|████████▌ | 861/1000 [05:03<01:07,  2.07it/s][A
+ 86%|████████▌ | 862/1000 [05:04<01:30,  1.53it/s][A
+ 86%|████████▋ | 865/1000 [05:04<00:50,  2.67it/s][A
+ 87%|████████▋ | 868/1000 [05:04<00:35,  3.73it/s][A
+ 87%|████████▋ | 869/1000 [05:05<00:37,  3.49it/s][A
+ 87%|████████▋ | 871/1000 [05:05<00:28,  4.50it/s][A
+ 88%|████████▊ | 876/1000 [05:05<00:15,  7.93it/s][A
+ 88%|████████▊ | 878/1000 [05:05<00:13,  9.21it/s][A
+ 88%|████████▊ | 880/1000 [05:06<00:12,  9.45it/s][A
+ 88%|████████▊ | 883/1000 [05:06<00:10, 11.65it/s][A
+ 89%|████████▊ | 886/1000 [05:06<00:08, 13.61it/s][A
+ 89%|████████▉ | 891/1000 [05:06<00:05, 18.62it/s][A
+ 90%|████████▉ | 895/1000 [05:06<00:04, 21.12it/s][A
+ 90%|████████▉ | 899/1000 [05:06<00:04, 21.46it/s][A
+ 90%|█████████ | 902/1000 [05:07<00:06, 16.25it/s][A
+ 91%|█████████ | 908/1000 [05:07<00:04, 22.38it/s][A
+ 91%|█████████▏| 913/1000 [05:07<00:03, 26.35it/s][A
+ 92%|█████████▏| 917/1000 [05:07<00:02, 27.90it/s][A
+ 92%|█████████▏| 921/1000 [05:07<00:03, 25.10it/s][A
+ 92%|█████████▏| 924/1000 [05:07<00:03, 25.27it/s][A
+ 93%|█████████▎| 928/1000 [05:07<00:03, 23.77it/s][A
+ 93%|█████████▎| 933/1000 [05:08<00:02, 24.57it/s][A
+ 94%|█████████▍| 940/1000 [05:08<00:01, 33.03it/s][A
+ 94%|█████████▍| 944/1000 [05:08<00:01, 32.39it/s][A
+ 95%|█████████▍| 948/1000 [05:08<00:01, 30.17it/s][A
+ 95%|█████████▌| 953/1000 [05:08<00:01, 32.86it/s][A
+ 96%|█████████▌| 959/1000 [05:08<00:01, 37.53it/s][A
+ 96%|█████████▋| 964/1000 [05:08<00:00, 39.10it/s][A
+ 97%|█████████▋| 971/1000 [05:09<00:00, 42.57it/s][A
+ 98%|█████████▊| 976/1000 [05:09<00:00, 43.29it/s][A
+ 98%|█████████▊| 981/1000 [05:09<00:00, 35.16it/s][A
+ 98%|█████████▊| 985/1000 [05:09<00:00, 30.88it/s][A
+ 99%|█████████▉| 989/1000 [05:09<00:00, 24.17it/s][A
+ 99%|█████████▉| 992/1000 [05:09<00:00, 24.37it/s][A
+100%|█████████▉| 996/1000 [05:10<00:00, 24.59it/s][A
+100%|█████████▉| 999/1000 [05:10<00:00, 13.48it/s][A100%|██████████| 1000/1000 [05:10<00:00,  3.22it/s]
+ 80%|████████  | 4000/4983 [26:49<06:29,  2.52it/s]
+  0%|          | 0/983 [00:00<?, ?it/s][A
+  0%|          | 1/983 [00:06<1:41:53,  6.23s/it][A
+  0%|          | 2/983 [00:09<1:09:55,  4.28s/it][A
+  0%|          | 3/983 [00:09<43:25,  2.66s/it]  [A
+  0%|          | 4/983 [00:11<35:43,  2.19s/it][A
+  1%|          | 5/983 [00:12<29:27,  1.81s/it][A
+  1%|          | 6/983 [00:12<21:29,  1.32s/it][A
+  1%|          | 7/983 [00:13<16:25,  1.01s/it][A
+  1%|          | 9/983 [00:13<09:56,  1.63it/s][A
+  1%|          | 10/983 [00:13<08:55,  1.82it/s][A
+  1%|          | 11/983 [00:14<09:45,  1.66it/s][A
+  1%|          | 12/983 [00:16<15:26,  1.05it/s][A
+  1%|▏         | 13/983 [00:16<12:52,  1.26it/s][A
+  1%|▏         | 14/983 [00:18<14:25,  1.12it/s][A
+  2%|▏         | 16/983 [00:19<13:24,  1.20it/s][A
+  2%|▏         | 19/983 [00:20<07:48,  2.06it/s][A
+  2%|▏         | 20/983 [00:20<07:28,  2.15it/s][A
+  2%|▏         | 21/983 [00:20<07:10,  2.24it/s][A
+  2%|▏         | 22/983 [00:21<08:19,  1.92it/s][A
+  2%|▏         | 24/983 [00:22<07:29,  2.13it/s][A
+  3%|▎         | 25/983 [00:22<07:10,  2.22it/s][A
+  3%|▎         | 27/983 [00:23<05:33,  2.86it/s][A
+  3%|▎         | 29/983 [00:23<04:39,  3.42it/s][A
+  3%|▎         | 30/983 [00:23<04:55,  3.22it/s][A
+  3%|▎         | 31/983 [00:25<10:37,  1.49it/s][A
+  3%|▎         | 34/983 [00:26<06:23,  2.47it/s][A
+  4%|▎         | 35/983 [00:27<09:49,  1.61it/s][A
+  4%|▍         | 37/983 [00:28<07:25,  2.12it/s][A
+  4%|▍         | 38/983 [00:28<07:09,  2.20it/s][A
+  4%|▍         | 40/983 [00:28<05:38,  2.79it/s][A
+  4%|▍         | 43/983 [00:29<04:02,  3.88it/s][A
+  4%|▍         | 44/983 [00:29<04:22,  3.58it/s][A
+  5%|▍         | 45/983 [00:29<04:41,  3.34it/s][A
+  5%|▍         | 46/983 [00:30<04:57,  3.14it/s][A
+  5%|▍         | 49/983 [00:30<03:30,  4.43it/s][A
+  5%|▌         | 50/983 [00:31<03:57,  3.92it/s][A
+  5%|▌         | 51/983 [00:32<08:13,  1.89it/s][A
+  5%|▌         | 53/983 [00:33<06:14,  2.49it/s][A
+  6%|▌         | 55/983 [00:33<05:04,  3.04it/s][A
+  6%|▌         | 56/983 [00:33<05:14,  2.95it/s][A
+  6%|▌         | 58/983 [00:34<04:24,  3.50it/s][A
+  6%|▌         | 59/983 [00:34<04:42,  3.27it/s][A
+  7%|▋         | 64/983 [00:34<02:35,  5.91it/s][A
+  7%|▋         | 66/983 [00:35<03:23,  4.50it/s][A
+  7%|▋         | 67/983 [00:36<03:48,  4.01it/s][A
+  7%|▋         | 69/983 [00:37<05:17,  2.88it/s][A
+  7%|▋         | 72/983 [00:38<04:42,  3.23it/s][A
+  8%|▊         | 74/983 [00:38<04:11,  3.61it/s][A
+  8%|▊         | 75/983 [00:39<05:22,  2.81it/s][A
+  8%|▊         | 77/983 [00:39<04:34,  3.30it/s][A
+  8%|▊         | 78/983 [00:39<04:47,  3.15it/s][A
+  8%|▊         | 80/983 [00:40<04:06,  3.66it/s][A
+  8%|▊         | 81/983 [00:40<04:29,  3.35it/s][A
+  8%|▊         | 82/983 [00:41<04:44,  3.16it/s][A
+  9%|▊         | 84/983 [00:41<05:05,  2.94it/s][A
+  9%|▊         | 85/983 [00:42<05:13,  2.87it/s][A
+  9%|▉         | 87/983 [00:43<06:28,  2.31it/s][A
+  9%|▉         | 88/983 [00:43<06:17,  2.37it/s][A
+  9%|▉         | 89/983 [00:44<06:09,  2.42it/s][A
+  9%|▉         | 90/983 [00:44<06:01,  2.47it/s][A
+  9%|▉         | 93/983 [00:44<03:52,  3.83it/s][A
+ 10%|▉         | 96/983 [00:46<04:38,  3.19it/s][A
+ 10%|▉         | 97/983 [00:46<04:48,  3.08it/s][A
+ 10%|█         | 99/983 [00:46<04:08,  3.55it/s][A
+ 10%|█         | 100/983 [00:47<04:24,  3.33it/s][A
+ 10%|█         | 101/983 [00:47<04:39,  3.16it/s][A
+ 10%|█         | 102/983 [00:48<06:09,  2.38it/s][A
+ 11%|█         | 105/983 [00:48<04:00,  3.66it/s][A
+ 11%|█         | 106/983 [00:49<04:17,  3.40it/s][A
+ 11%|█         | 107/983 [00:49<04:33,  3.20it/s][A
+ 11%|█         | 109/983 [00:49<03:52,  3.76it/s][A
+ 11%|█▏        | 111/983 [00:51<05:27,  2.66it/s][A
+ 12%|█▏        | 114/983 [00:51<03:53,  3.72it/s][A
+ 12%|█▏        | 115/983 [00:52<05:05,  2.84it/s][A
+ 12%|█▏        | 116/983 [00:52<05:09,  2.80it/s][A
+ 12%|█▏        | 119/983 [00:53<05:17,  2.73it/s][A
+ 13%|█▎        | 123/983 [00:54<03:26,  4.16it/s][A
+ 13%|█▎        | 124/983 [00:54<03:43,  3.84it/s][A
+ 13%|█▎        | 126/983 [00:54<03:25,  4.17it/s][A
+ 13%|█▎        | 127/983 [00:55<04:43,  3.02it/s][A
+ 13%|█▎        | 128/983 [00:56<05:54,  2.41it/s][A
+ 13%|█▎        | 130/983 [00:56<04:44,  3.00it/s][A
+ 13%|█▎        | 131/983 [00:57<04:51,  2.92it/s][A
+ 14%|█▎        | 134/983 [00:57<03:25,  4.14it/s][A
+ 14%|█▎        | 135/983 [00:58<04:44,  2.99it/s][A
+ 14%|█▍        | 137/983 [00:58<04:01,  3.51it/s][A
+ 14%|█▍        | 138/983 [00:58<04:15,  3.30it/s][A
+ 14%|█▍        | 139/983 [01:00<09:13,  1.53it/s][A
+ 14%|█▍        | 141/983 [01:01<06:41,  2.10it/s][A
+ 15%|█▍        | 143/983 [01:01<05:14,  2.67it/s][A
+ 15%|█▍        | 144/983 [01:02<06:19,  2.21it/s][A
+ 15%|█▍        | 147/983 [01:02<04:11,  3.32it/s][A
+ 15%|█▌        | 149/983 [01:03<03:42,  3.74it/s][A
+ 15%|█▌        | 150/983 [01:03<03:59,  3.48it/s][A
+ 15%|█▌        | 152/983 [01:04<04:27,  3.11it/s][A
+ 16%|█▌        | 153/983 [01:04<04:36,  3.01it/s][A
+ 16%|█▌        | 154/983 [01:05<05:52,  2.35it/s][A
+ 16%|█▌        | 156/983 [01:06<06:37,  2.08it/s][A
+ 16%|█▌        | 157/983 [01:06<06:19,  2.18it/s][A
+ 16%|█▌        | 159/983 [01:07<04:54,  2.80it/s][A
+ 16%|█▋        | 160/983 [01:07<04:57,  2.76it/s][A
+ 16%|█▋        | 161/983 [01:08<05:01,  2.73it/s][A
+ 16%|█▋        | 162/983 [01:09<07:44,  1.77it/s][A
+ 17%|█▋        | 165/983 [01:09<04:37,  2.95it/s][A
+ 17%|█▋        | 168/983 [01:10<03:23,  4.01it/s][A
+ 17%|█▋        | 169/983 [01:10<04:32,  2.99it/s][A
+ 17%|█▋        | 170/983 [01:11<04:39,  2.91it/s][A
+ 17%|█▋        | 172/983 [01:11<03:54,  3.46it/s][A
+ 18%|█▊        | 173/983 [01:11<04:08,  3.25it/s][A
+ 18%|█▊        | 175/983 [01:12<03:33,  3.78it/s][A
+ 18%|█▊        | 177/983 [01:13<04:05,  3.29it/s][A
+ 18%|█▊        | 178/983 [01:13<04:16,  3.14it/s][A
+ 18%|█▊        | 179/983 [01:13<04:31,  2.96it/s][A
+ 18%|█▊        | 181/983 [01:14<03:44,  3.56it/s][A
+ 19%|█▊        | 182/983 [01:14<04:01,  3.31it/s][A
+ 19%|█▊        | 183/983 [01:15<05:27,  2.44it/s][A
+ 19%|█▉        | 185/983 [01:16<06:18,  2.11it/s][A
+ 19%|█▉        | 187/983 [01:18<07:41,  1.73it/s][A
+ 19%|█▉        | 188/983 [01:18<07:08,  1.86it/s][A
+ 19%|█▉        | 189/983 [01:19<07:53,  1.68it/s][A
+ 19%|█▉        | 190/983 [01:20<08:26,  1.57it/s][A
+ 20%|█▉        | 192/983 [01:20<05:59,  2.20it/s][A
+ 20%|█▉        | 193/983 [01:21<06:55,  1.90it/s][A
+ 20%|█▉        | 194/983 [01:21<06:28,  2.03it/s][A
+ 20%|█▉        | 195/983 [01:21<06:06,  2.15it/s][A
+ 20%|██        | 198/983 [01:22<03:45,  3.48it/s][A
+ 20%|██        | 201/983 [01:22<02:51,  4.56it/s][A
+ 21%|██        | 202/983 [01:23<03:12,  4.05it/s][A
+ 21%|██        | 203/983 [01:23<03:36,  3.60it/s][A
+ 21%|██        | 205/983 [01:23<03:12,  4.05it/s][A
+ 21%|██        | 206/983 [01:24<03:33,  3.64it/s][A
+ 21%|██        | 208/983 [01:25<04:03,  3.18it/s][A
+ 22%|██▏       | 212/983 [01:25<03:13,  3.98it/s][A
+ 22%|██▏       | 214/983 [01:26<03:00,  4.25it/s][A
+ 22%|██▏       | 215/983 [01:26<03:18,  3.87it/s][A
+ 22%|██▏       | 217/983 [01:26<03:01,  4.22it/s][A
+ 22%|██▏       | 218/983 [01:27<03:21,  3.80it/s][A
+ 22%|██▏       | 220/983 [01:28<04:44,  2.69it/s][A
+ 23%|██▎       | 223/983 [01:28<03:24,  3.72it/s][A
+ 23%|██▎       | 227/983 [01:29<03:28,  3.63it/s][A
+ 23%|██▎       | 229/983 [01:31<04:55,  2.55it/s][A
+ 23%|██▎       | 230/983 [01:31<04:54,  2.56it/s][A
+ 24%|██▎       | 232/983 [01:32<04:51,  2.58it/s][A
+ 24%|██▍       | 234/983 [01:33<04:08,  3.01it/s][A
+ 24%|██▍       | 236/983 [01:33<03:36,  3.45it/s][A
+ 24%|██▍       | 238/983 [01:33<03:13,  3.84it/s][A
+ 24%|██▍       | 240/983 [01:34<02:57,  4.18it/s][A
+ 25%|██▍       | 242/983 [01:34<02:46,  4.46it/s][A
+ 25%|██▍       | 244/983 [01:36<04:43,  2.61it/s][A
+ 25%|██▌       | 246/983 [01:36<03:59,  3.07it/s][A
+ 25%|██▌       | 247/983 [01:36<04:06,  2.98it/s][A
+ 25%|██▌       | 248/983 [01:38<06:08,  1.99it/s][A
+ 25%|██▌       | 249/983 [01:38<06:50,  1.79it/s][A
+ 25%|██▌       | 250/983 [01:39<07:26,  1.64it/s][A
+ 26%|██▌       | 251/983 [01:39<06:43,  1.81it/s][A
+ 26%|██▌       | 252/983 [01:40<06:10,  1.97it/s][A
+ 26%|██▌       | 253/983 [01:40<05:45,  2.11it/s][A
+ 26%|██▌       | 256/983 [01:41<03:27,  3.50it/s][A
+ 26%|██▌       | 257/983 [01:41<03:41,  3.27it/s][A
+ 26%|██▌       | 258/983 [01:41<03:54,  3.10it/s][A
+ 26%|██▋       | 260/983 [01:42<03:16,  3.69it/s][A
+ 27%|██▋       | 261/983 [01:43<06:39,  1.81it/s][A
+ 27%|██▋       | 263/983 [01:44<04:58,  2.42it/s][A
+ 27%|██▋       | 265/983 [01:44<04:00,  2.98it/s][A
+ 27%|██▋       | 266/983 [01:44<04:07,  2.90it/s][A
+ 27%|██▋       | 267/983 [01:45<04:13,  2.83it/s][A
+ 27%|██▋       | 268/983 [01:45<04:18,  2.77it/s][A
+ 27%|██▋       | 269/983 [01:46<04:22,  2.72it/s][A
+ 28%|██▊       | 271/983 [01:47<05:27,  2.17it/s][A
+ 28%|██▊       | 273/983 [01:47<04:15,  2.78it/s][A
+ 28%|██▊       | 274/983 [01:48<04:18,  2.74it/s][A
+ 28%|██▊       | 276/983 [01:48<04:22,  2.69it/s][A
+ 28%|██▊       | 277/983 [01:49<04:24,  2.67it/s][A
+ 28%|██▊       | 278/983 [01:49<04:25,  2.65it/s][A
+ 28%|██▊       | 279/983 [01:50<05:34,  2.10it/s][A
+ 28%|██▊       | 280/983 [01:51<07:40,  1.53it/s][A
+ 29%|██▊       | 281/983 [01:51<06:48,  1.72it/s][A
+ 29%|██▊       | 282/983 [01:52<06:14,  1.87it/s][A
+ 29%|██▉       | 283/983 [01:52<05:44,  2.03it/s][A
+ 29%|██▉       | 285/983 [01:53<04:10,  2.79it/s][A
+ 29%|██▉       | 287/983 [01:53<03:24,  3.40it/s][A
+ 29%|██▉       | 289/983 [01:53<02:58,  3.88it/s][A
+ 30%|██▉       | 290/983 [01:54<03:16,  3.52it/s][A
+ 30%|██▉       | 292/983 [01:54<02:53,  3.99it/s][A
+ 30%|██▉       | 294/983 [01:54<02:38,  4.33it/s][A
+ 30%|███       | 295/983 [01:55<03:52,  2.96it/s][A
+ 30%|███       | 296/983 [01:56<04:57,  2.31it/s][A
+ 30%|███       | 298/983 [01:56<03:56,  2.90it/s][A
+ 31%|███       | 301/983 [01:57<03:27,  3.28it/s][A
+ 31%|███       | 304/983 [01:58<03:14,  3.50it/s][A
+ 31%|███       | 305/983 [01:58<03:24,  3.32it/s][A
+ 31%|███       | 306/983 [01:59<03:34,  3.15it/s][A
+ 31%|███▏      | 309/983 [01:59<02:37,  4.27it/s][A
+ 32%|███▏      | 313/983 [02:01<03:52,  2.88it/s][A
+ 32%|███▏      | 314/983 [02:01<03:56,  2.83it/s][A
+ 32%|███▏      | 315/983 [02:02<03:59,  2.79it/s][A
+ 32%|███▏      | 316/983 [02:02<04:02,  2.75it/s][A
+ 32%|███▏      | 317/983 [02:03<04:05,  2.72it/s][A
+ 32%|███▏      | 319/983 [02:03<03:19,  3.32it/s][A
+ 33%|███▎      | 321/983 [02:03<02:53,  3.81it/s][A
+ 33%|███▎      | 323/983 [02:04<03:20,  3.30it/s][A
+ 33%|███▎      | 324/983 [02:05<03:29,  3.14it/s][A
+ 33%|███▎      | 325/983 [02:05<03:38,  3.01it/s][A
+ 33%|███▎      | 329/983 [02:05<02:12,  4.95it/s][A
+ 34%|███▎      | 331/983 [02:06<02:46,  3.91it/s][A
+ 34%|███▍      | 332/983 [02:07<03:41,  2.93it/s][A
+ 34%|███▍      | 335/983 [02:07<02:43,  3.97it/s][A
+ 34%|███▍      | 336/983 [02:08<02:56,  3.66it/s][A
+ 34%|███▍      | 339/983 [02:09<03:24,  3.14it/s][A
+ 35%|███▍      | 340/983 [02:09<03:31,  3.04it/s][A
+ 35%|███▍      | 342/983 [02:10<03:41,  2.89it/s][A
+ 35%|███▍      | 344/983 [02:10<03:09,  3.36it/s][A
+ 35%|███▌      | 345/983 [02:11<03:21,  3.16it/s][A
+ 35%|███▌      | 347/983 [02:11<02:53,  3.66it/s][A
+ 36%|███▌      | 349/983 [02:12<03:55,  2.69it/s][A
+ 36%|███▌      | 351/983 [02:13<04:35,  2.30it/s][A
+ 36%|███▌      | 352/983 [02:14<04:28,  2.35it/s][A
+ 36%|███▌      | 354/983 [02:15<04:18,  2.43it/s][A
+ 36%|███▌      | 356/983 [02:15<03:34,  2.92it/s][A
+ 36%|███▋      | 357/983 [02:15<03:39,  2.86it/s][A
+ 37%|███▋      | 361/983 [02:16<02:46,  3.74it/s][A
+ 37%|███▋      | 363/983 [02:16<02:32,  4.05it/s][A
+ 37%|███▋      | 366/983 [02:17<02:05,  4.94it/s][A
+ 37%|███▋      | 367/983 [02:17<02:21,  4.37it/s][A
+ 38%|███▊      | 372/983 [02:18<02:19,  4.38it/s][A
+ 38%|███▊      | 374/983 [02:19<02:39,  3.81it/s][A
+ 38%|███▊      | 375/983 [02:20<03:23,  2.99it/s][A
+ 38%|███▊      | 377/983 [02:20<02:57,  3.41it/s][A
+ 39%|███▊      | 379/983 [02:21<02:39,  3.80it/s][A
+ 39%|███▊      | 380/983 [02:21<02:50,  3.53it/s][A
+ 39%|███▉      | 381/983 [02:21<03:01,  3.31it/s][A
+ 39%|███▉      | 383/983 [02:22<02:37,  3.82it/s][A
+ 39%|███▉      | 384/983 [02:23<04:23,  2.27it/s][A
+ 39%|███▉      | 386/983 [02:24<04:09,  2.39it/s][A
+ 39%|███▉      | 388/983 [02:24<04:02,  2.45it/s][A
+ 40%|███▉      | 389/983 [02:25<03:59,  2.48it/s][A
+ 40%|███▉      | 390/983 [02:25<03:56,  2.51it/s][A
+ 40%|███▉      | 391/983 [02:26<03:53,  2.54it/s][A
+ 40%|███▉      | 392/983 [02:26<03:51,  2.56it/s][A
+ 40%|███▉      | 393/983 [02:27<05:49,  1.69it/s][A
+ 40%|████      | 394/983 [02:28<05:14,  1.87it/s][A
+ 40%|████      | 396/983 [02:28<04:34,  2.14it/s][A
+ 41%|████      | 400/983 [02:29<03:04,  3.16it/s][A
+ 41%|████      | 402/983 [02:30<03:46,  2.57it/s][A
+ 41%|████      | 403/983 [02:31<03:45,  2.57it/s][A
+ 41%|████      | 404/983 [02:31<03:44,  2.58it/s][A
+ 41%|████      | 405/983 [02:31<03:43,  2.58it/s][A
+ 41%|████▏     | 406/983 [02:32<03:42,  2.59it/s][A
+ 42%|████▏     | 408/983 [02:32<02:56,  3.25it/s][A
+ 42%|████▏     | 410/983 [02:33<02:31,  3.77it/s][A
+ 42%|████▏     | 411/983 [02:33<02:45,  3.46it/s][A
+ 42%|████▏     | 412/983 [02:33<02:57,  3.22it/s][A
+ 42%|████▏     | 416/983 [02:34<01:47,  5.30it/s][A
+ 43%|████▎     | 418/983 [02:34<01:48,  5.20it/s][A
+ 43%|████▎     | 419/983 [02:35<02:42,  3.46it/s][A
+ 43%|████▎     | 421/983 [02:35<02:24,  3.90it/s][A
+ 43%|████▎     | 424/983 [02:36<01:53,  4.93it/s][A
+ 43%|████▎     | 425/983 [02:36<02:43,  3.40it/s][A
+ 43%|████▎     | 427/983 [02:37<02:58,  3.11it/s][A
+ 44%|████▎     | 428/983 [02:37<03:04,  3.01it/s][A
+ 44%|████▎     | 429/983 [02:38<03:09,  2.92it/s][A
+ 44%|████▍     | 431/983 [02:38<02:37,  3.51it/s][A
+ 44%|████▍     | 432/983 [02:39<02:50,  3.23it/s][A
+ 44%|████▍     | 434/983 [02:39<03:03,  2.98it/s][A
+ 44%|████▍     | 435/983 [02:40<03:08,  2.90it/s][A
+ 44%|████▍     | 436/983 [02:40<03:12,  2.84it/s][A
+ 44%|████▍     | 437/983 [02:41<03:16,  2.78it/s][A
+ 45%|████▍     | 438/983 [02:41<03:18,  2.74it/s][A
+ 45%|████▍     | 439/983 [02:42<04:16,  2.12it/s][A
+ 45%|████▍     | 440/983 [02:42<04:02,  2.24it/s][A
+ 45%|████▍     | 442/983 [02:43<03:45,  2.39it/s][A
+ 45%|████▌     | 443/983 [02:43<03:43,  2.42it/s][A
+ 45%|████▌     | 444/983 [02:44<03:38,  2.47it/s][A
+ 45%|████▌     | 445/983 [02:44<04:29,  1.99it/s][A
+ 45%|████▌     | 446/983 [02:45<04:11,  2.14it/s][A
+ 46%|████▌     | 449/983 [02:45<03:08,  2.84it/s][A
+ 46%|████▌     | 450/983 [02:46<03:11,  2.79it/s][A
+ 46%|████▌     | 452/983 [02:46<02:37,  3.37it/s][A
+ 46%|████▌     | 454/983 [02:47<02:52,  3.07it/s][A
+ 46%|████▋     | 456/983 [02:48<03:01,  2.91it/s][A
+ 46%|████▋     | 457/983 [02:48<03:06,  2.82it/s][A
+ 47%|████▋     | 458/983 [02:49<03:09,  2.77it/s][A
+ 47%|████▋     | 459/983 [02:49<03:11,  2.73it/s][A
+ 47%|████▋     | 460/983 [02:49<03:13,  2.70it/s][A
+ 47%|████▋     | 462/983 [02:50<02:33,  3.39it/s][A
+ 47%|████▋     | 464/983 [02:50<02:12,  3.91it/s][A
+ 47%|████▋     | 466/983 [02:50<02:00,  4.29it/s][A
+ 48%|████▊     | 471/983 [02:51<01:14,  6.85it/s][A
+ 48%|████▊     | 473/983 [02:51<01:19,  6.40it/s][A
+ 48%|████▊     | 474/983 [02:52<01:35,  5.30it/s][A
+ 48%|████▊     | 476/983 [02:52<02:03,  4.10it/s][A
+ 49%|████▊     | 478/983 [02:53<01:56,  4.34it/s][A
+ 49%|████▉     | 480/983 [02:54<02:45,  3.04it/s][A
+ 49%|████▉     | 481/983 [02:54<02:49,  2.96it/s][A
+ 49%|████▉     | 482/983 [02:55<02:53,  2.89it/s][A
+ 49%|████▉     | 483/983 [02:55<02:56,  2.83it/s][A
+ 49%|████▉     | 484/983 [02:55<02:59,  2.79it/s][A
+ 49%|████▉     | 485/983 [02:56<03:01,  2.75it/s][A
+ 50%|████▉     | 487/983 [02:56<02:23,  3.45it/s][A
+ 50%|████▉     | 488/983 [02:57<02:33,  3.23it/s][A
+ 50%|████▉     | 489/983 [02:58<04:16,  1.92it/s][A
+ 50%|████▉     | 491/983 [02:58<03:08,  2.62it/s][A
+ 50%|█████     | 492/983 [02:58<03:07,  2.62it/s][A
+ 50%|█████     | 494/983 [02:59<02:29,  3.28it/s][A
+ 50%|█████     | 495/983 [02:59<02:36,  3.11it/s][A
+ 50%|█████     | 496/983 [03:00<02:42,  2.99it/s][A
+ 51%|█████     | 498/983 [03:00<02:13,  3.63it/s][A
+ 51%|█████     | 502/983 [03:01<01:49,  4.38it/s][A
+ 51%|█████     | 503/983 [03:01<02:01,  3.97it/s][A
+ 51%|█████▏    | 506/983 [03:01<01:35,  5.00it/s][A
+ 52%|█████▏    | 507/983 [03:02<01:48,  4.37it/s][A
+ 52%|█████▏    | 508/983 [03:02<02:03,  3.85it/s][A
+ 52%|█████▏    | 509/983 [03:03<03:29,  2.26it/s][A
+ 52%|█████▏    | 510/983 [03:04<04:05,  1.93it/s][A
+ 52%|█████▏    | 511/983 [03:05<04:31,  1.74it/s][A
+ 52%|█████▏    | 512/983 [03:05<04:06,  1.91it/s][A
+ 52%|█████▏    | 514/983 [03:06<02:58,  2.63it/s][A
+ 52%|█████▏    | 516/983 [03:06<02:23,  3.25it/s][A
+ 53%|█████▎    | 519/983 [03:06<01:44,  4.43it/s][A
+ 53%|█████▎    | 520/983 [03:07<01:58,  3.91it/s][A
+ 53%|█████▎    | 521/983 [03:07<02:09,  3.57it/s][A
+ 53%|█████▎    | 524/983 [03:08<01:35,  4.80it/s][A
+ 53%|█████▎    | 525/983 [03:08<02:19,  3.27it/s][A
+ 54%|█████▎    | 526/983 [03:09<03:01,  2.52it/s][A
+ 54%|█████▎    | 527/983 [03:10<03:37,  2.09it/s][A
+ 54%|█████▎    | 528/983 [03:10<03:26,  2.21it/s][A
+ 54%|█████▍    | 531/983 [03:11<02:09,  3.50it/s][A
+ 54%|█████▍    | 533/983 [03:11<01:54,  3.94it/s][A
+ 54%|█████▍    | 534/983 [03:11<02:04,  3.62it/s][A
+ 55%|█████▍    | 537/983 [03:12<01:34,  4.73it/s][A
+ 55%|█████▍    | 538/983 [03:12<01:46,  4.17it/s][A
+ 55%|█████▍    | 539/983 [03:13<03:05,  2.40it/s][A
+ 55%|█████▍    | 540/983 [03:14<03:00,  2.45it/s][A
+ 55%|█████▌    | 544/983 [03:14<01:41,  4.31it/s][A
+ 56%|█████▌    | 547/983 [03:15<01:43,  4.20it/s][A
+ 56%|█████▌    | 548/983 [03:15<01:52,  3.87it/s][A
+ 56%|█████▌    | 550/983 [03:16<02:32,  2.84it/s][A
+ 56%|█████▌    | 551/983 [03:17<03:31,  2.05it/s][A
+ 56%|█████▌    | 552/983 [03:18<03:53,  1.84it/s][A
+ 56%|█████▋    | 554/983 [03:18<02:57,  2.42it/s][A
+ 57%|█████▋    | 556/983 [03:19<02:50,  2.50it/s][A
+ 57%|█████▋    | 558/983 [03:20<02:20,  3.02it/s][A
+ 57%|█████▋    | 559/983 [03:20<02:23,  2.95it/s][A
+ 57%|█████▋    | 561/983 [03:20<02:00,  3.50it/s][A
+ 57%|█████▋    | 563/983 [03:21<02:14,  3.13it/s][A
+ 57%|█████▋    | 564/983 [03:21<02:18,  3.03it/s][A
+ 57%|█████▋    | 565/983 [03:22<02:22,  2.94it/s][A
+ 58%|█████▊    | 566/983 [03:23<03:39,  1.90it/s][A
+ 58%|█████▊    | 568/983 [03:24<03:13,  2.14it/s][A
+ 58%|█████▊    | 572/983 [03:24<01:50,  3.73it/s][A
+ 58%|█████▊    | 573/983 [03:24<01:57,  3.50it/s][A
+ 58%|█████▊    | 574/983 [03:25<02:03,  3.31it/s][A
+ 58%|█████▊    | 575/983 [03:26<02:43,  2.49it/s][A
+ 59%|█████▊    | 576/983 [03:26<02:41,  2.53it/s][A
+ 59%|█████▉    | 578/983 [03:27<02:37,  2.57it/s][A
+ 59%|█████▉    | 579/983 [03:28<03:43,  1.81it/s][A
+ 59%|█████▉    | 581/983 [03:28<02:45,  2.42it/s][A
+ 59%|█████▉    | 582/983 [03:29<03:48,  1.75it/s][A
+ 59%|█████▉    | 584/983 [03:30<02:49,  2.35it/s][A
+ 60%|█████▉    | 587/983 [03:30<01:56,  3.40it/s][A
+ 60%|█████▉    | 589/983 [03:31<01:43,  3.81it/s][A
+ 60%|██████    | 590/983 [03:31<01:51,  3.54it/s][A
+ 60%|██████    | 591/983 [03:32<02:28,  2.64it/s][A
+ 60%|██████    | 592/983 [03:32<02:28,  2.64it/s][A
+ 60%|██████    | 594/983 [03:32<01:58,  3.28it/s][A
+ 61%|██████    | 595/983 [03:33<02:04,  3.11it/s][A
+ 61%|██████    | 597/983 [03:33<01:44,  3.69it/s][A
+ 61%|██████    | 599/983 [03:34<01:32,  4.13it/s][A
+ 61%|██████    | 600/983 [03:34<01:43,  3.71it/s][A
+ 61%|██████    | 601/983 [03:34<01:52,  3.41it/s][A
+ 61%|██████▏   | 603/983 [03:35<01:35,  3.96it/s][A
+ 62%|██████▏   | 606/983 [03:35<01:14,  5.05it/s][A
+ 62%|██████▏   | 608/983 [03:35<01:13,  5.13it/s][A
+ 62%|██████▏   | 610/983 [03:37<01:53,  3.28it/s][A
+ 62%|██████▏   | 611/983 [03:37<01:58,  3.15it/s][A
+ 62%|██████▏   | 613/983 [03:37<01:41,  3.65it/s][A
+ 62%|██████▏   | 614/983 [03:38<02:42,  2.28it/s][A
+ 63%|██████▎   | 615/983 [03:39<02:36,  2.35it/s][A
+ 63%|██████▎   | 617/983 [03:39<02:02,  2.98it/s][A
+ 63%|██████▎   | 619/983 [03:40<01:44,  3.48it/s][A
+ 63%|██████▎   | 620/983 [03:40<01:50,  3.28it/s][A
+ 63%|██████▎   | 622/983 [03:40<01:34,  3.81it/s][A
+ 63%|██████▎   | 623/983 [03:42<02:38,  2.27it/s][A
+ 64%|██████▎   | 625/983 [03:42<02:04,  2.88it/s][A
+ 64%|██████▍   | 628/983 [03:43<02:07,  2.78it/s][A
+ 64%|██████▍   | 629/983 [03:43<02:08,  2.76it/s][A
+ 64%|██████▍   | 632/983 [03:44<01:31,  3.82it/s][A
+ 64%|██████▍   | 633/983 [03:44<01:39,  3.52it/s][A
+ 65%|██████▍   | 636/983 [03:45<01:15,  4.60it/s][A
+ 65%|██████▌   | 639/983 [03:45<01:02,  5.47it/s][A
+ 65%|██████▌   | 641/983 [03:45<01:02,  5.45it/s][A
+ 66%|██████▌   | 645/983 [03:46<00:48,  6.92it/s][A
+ 66%|██████▌   | 646/983 [03:46<00:58,  5.74it/s][A
+ 66%|██████▌   | 648/983 [03:47<01:16,  4.39it/s][A
+ 66%|██████▌   | 649/983 [03:47<01:23,  3.98it/s][A
+ 66%|██████▋   | 652/983 [03:48<01:05,  5.05it/s][A
+ 66%|██████▋   | 653/983 [03:48<01:14,  4.43it/s][A
+ 67%|██████▋   | 654/983 [03:49<02:33,  2.14it/s][A
+ 67%|██████▋   | 657/983 [03:50<01:42,  3.19it/s][A
+ 67%|██████▋   | 660/983 [03:50<01:32,  3.49it/s][A
+ 67%|██████▋   | 661/983 [03:52<02:13,  2.41it/s][A
+ 67%|██████▋   | 663/983 [03:53<03:04,  1.73it/s][A
+ 68%|██████▊   | 664/983 [03:54<02:52,  1.85it/s][A
+ 68%|██████▊   | 665/983 [03:54<02:40,  1.98it/s][A
+ 68%|██████▊   | 667/983 [03:55<02:02,  2.58it/s][A
+ 68%|██████▊   | 668/983 [03:55<02:01,  2.60it/s][A
+ 68%|██████▊   | 672/983 [03:55<01:10,  4.42it/s][A
+ 69%|██████▊   | 675/983 [03:57<01:39,  3.08it/s][A
+ 69%|██████▉   | 676/983 [03:58<01:58,  2.58it/s][A
+ 69%|██████▉   | 677/983 [03:58<01:58,  2.57it/s][A
+ 69%|██████▉   | 678/983 [03:59<02:43,  1.87it/s][A
+ 69%|██████▉   | 680/983 [04:00<02:45,  1.83it/s][A
+ 69%|██████▉   | 683/983 [04:01<01:48,  2.77it/s][A
+ 70%|██████▉   | 685/983 [04:01<01:32,  3.22it/s][A
+ 70%|██████▉   | 688/983 [04:01<01:10,  4.19it/s][A
+ 70%|███████   | 690/983 [04:02<01:20,  3.64it/s][A
+ 70%|███████   | 691/983 [04:03<01:43,  2.83it/s][A
+ 70%|███████   | 693/983 [04:03<01:27,  3.32it/s][A
+ 71%|███████   | 696/983 [04:04<01:05,  4.35it/s][A
+ 71%|███████   | 698/983 [04:04<01:02,  4.59it/s][A
+ 71%|███████   | 699/983 [04:04<01:09,  4.11it/s][A
+ 71%|███████▏  | 701/983 [04:05<01:03,  4.45it/s][A
+ 72%|███████▏  | 703/983 [04:05<00:59,  4.71it/s][A
+ 72%|███████▏  | 704/983 [04:05<01:07,  4.15it/s][A
+ 72%|███████▏  | 706/983 [04:06<01:01,  4.51it/s][A
+ 72%|███████▏  | 707/983 [04:06<01:09,  3.99it/s][A
+ 72%|███████▏  | 708/983 [04:07<01:16,  3.61it/s][A
+ 72%|███████▏  | 709/983 [04:08<02:11,  2.08it/s][A
+ 72%|███████▏  | 710/983 [04:08<02:03,  2.21it/s][A
+ 72%|███████▏  | 711/983 [04:08<01:57,  2.32it/s][A
+ 72%|███████▏  | 712/983 [04:09<01:52,  2.41it/s][A
+ 73%|███████▎  | 713/983 [04:09<01:48,  2.48it/s][A
+ 73%|███████▎  | 715/983 [04:10<01:22,  3.27it/s][A
+ 73%|███████▎  | 717/983 [04:10<01:08,  3.86it/s][A
+ 73%|███████▎  | 718/983 [04:10<01:15,  3.53it/s][A
+ 73%|███████▎  | 720/983 [04:11<01:23,  3.16it/s][A
+ 73%|███████▎  | 721/983 [04:12<02:08,  2.03it/s][A
+ 74%|███████▎  | 723/983 [04:13<01:37,  2.66it/s][A
+ 74%|███████▍  | 725/983 [04:13<01:19,  3.23it/s][A
+ 74%|███████▍  | 726/983 [04:14<01:41,  2.52it/s][A
+ 74%|███████▍  | 729/983 [04:14<01:08,  3.70it/s][A
+ 74%|███████▍  | 730/983 [04:15<01:29,  2.81it/s][A
+ 74%|███████▍  | 731/983 [04:15<01:30,  2.79it/s][A
+ 74%|███████▍  | 732/983 [04:16<01:30,  2.76it/s][A
+ 75%|███████▍  | 733/983 [04:16<01:31,  2.74it/s][A
+ 75%|███████▍  | 734/983 [04:16<01:31,  2.73it/s][A
+ 75%|███████▍  | 737/983 [04:17<00:59,  4.12it/s][A
+ 75%|███████▌  | 738/983 [04:17<01:05,  3.72it/s][A
+ 75%|███████▌  | 741/983 [04:17<00:48,  4.97it/s][A
+ 75%|███████▌  | 742/983 [04:18<01:27,  2.74it/s][A
+ 76%|███████▌  | 743/983 [04:19<01:27,  2.73it/s][A
+ 76%|███████▌  | 745/983 [04:20<01:44,  2.29it/s][A
+ 76%|███████▌  | 748/983 [04:20<01:10,  3.34it/s][A
+ 76%|███████▋  | 750/983 [04:21<01:01,  3.77it/s][A
+ 77%|███████▋  | 752/983 [04:22<01:34,  2.44it/s][A
+ 77%|███████▋  | 753/983 [04:23<01:47,  2.14it/s][A
+ 77%|███████▋  | 755/983 [04:23<01:25,  2.67it/s][A
+ 77%|███████▋  | 757/983 [04:24<01:24,  2.68it/s][A
+ 77%|███████▋  | 761/983 [04:24<00:53,  4.18it/s][A
+ 78%|███████▊  | 763/983 [04:25<00:49,  4.43it/s][A
+ 78%|███████▊  | 764/983 [04:26<01:19,  2.74it/s][A
+ 78%|███████▊  | 765/983 [04:27<02:03,  1.76it/s][A
+ 78%|███████▊  | 768/983 [04:28<01:20,  2.66it/s][A
+ 78%|███████▊  | 771/983 [04:28<00:59,  3.59it/s][A
+ 79%|███████▊  | 773/983 [04:29<00:53,  3.94it/s][A
+ 79%|███████▊  | 774/983 [04:29<00:57,  3.67it/s][A
+ 79%|███████▉  | 776/983 [04:30<01:02,  3.30it/s][A
+ 79%|███████▉  | 777/983 [04:30<01:05,  3.17it/s][A
+ 79%|███████▉  | 778/983 [04:31<01:23,  2.44it/s][A
+ 79%|███████▉  | 779/983 [04:31<01:21,  2.50it/s][A
+ 79%|███████▉  | 780/983 [04:32<01:19,  2.54it/s][A
+ 80%|███████▉  | 783/983 [04:32<00:51,  3.91it/s][A
+ 80%|███████▉  | 785/983 [04:32<00:46,  4.30it/s][A
+ 80%|████████  | 788/983 [04:33<00:46,  4.20it/s][A
+ 80%|████████  | 791/983 [04:33<00:37,  5.11it/s][A
+ 81%|████████  | 792/983 [04:34<00:42,  4.52it/s][A
+ 81%|████████  | 793/983 [04:34<00:47,  4.04it/s][A
+ 81%|████████  | 794/983 [04:36<01:34,  2.00it/s][A
+ 81%|████████  | 795/983 [04:36<01:28,  2.12it/s][A
+ 81%|████████  | 797/983 [04:36<01:06,  2.78it/s][A
+ 81%|████████  | 798/983 [04:37<01:07,  2.76it/s][A
+ 81%|████████▏ | 800/983 [04:37<00:53,  3.39it/s][A
+ 82%|████████▏ | 802/983 [04:38<00:46,  3.91it/s][A
+ 82%|████████▏ | 804/983 [04:38<00:41,  4.31it/s][A
+ 82%|████████▏ | 805/983 [04:38<00:45,  3.87it/s][A
+ 82%|████████▏ | 806/983 [04:39<00:49,  3.54it/s][A
+ 82%|████████▏ | 807/983 [04:40<01:24,  2.08it/s][A
+ 82%|████████▏ | 809/983 [04:40<01:03,  2.76it/s][A
+ 82%|████████▏ | 810/983 [04:40<01:03,  2.74it/s][A
+ 83%|████████▎ | 812/983 [04:41<00:50,  3.39it/s][A
+ 83%|████████▎ | 813/983 [04:41<00:52,  3.21it/s][A
+ 83%|████████▎ | 814/983 [04:42<01:24,  1.99it/s][A
+ 83%|████████▎ | 815/983 [04:43<01:34,  1.78it/s][A
+ 83%|████████▎ | 816/983 [04:44<01:43,  1.62it/s][A
+ 83%|████████▎ | 818/983 [04:45<01:27,  1.90it/s][A
+ 83%|████████▎ | 819/983 [04:45<01:34,  1.73it/s][A
+ 84%|████████▎ | 821/983 [04:46<01:08,  2.37it/s][A
+ 84%|████████▎ | 822/983 [04:46<01:06,  2.44it/s][A
+ 84%|████████▍ | 824/983 [04:48<01:26,  1.84it/s][A
+ 84%|████████▍ | 825/983 [04:48<01:19,  1.98it/s][A
+ 84%|████████▍ | 827/983 [04:50<01:34,  1.65it/s][A
+ 84%|████████▍ | 829/983 [04:50<01:10,  2.18it/s][A
+ 84%|████████▍ | 830/983 [04:50<01:07,  2.26it/s][A
+ 85%|████████▍ | 835/983 [04:51<00:33,  4.43it/s][A
+ 85%|████████▌ | 837/983 [04:51<00:31,  4.63it/s][A
+ 85%|████████▌ | 839/983 [04:51<00:29,  4.80it/s][A
+ 86%|████████▌ | 841/983 [04:52<00:35,  3.95it/s][A
+ 86%|████████▌ | 842/983 [04:53<00:38,  3.66it/s][A
+ 86%|████████▌ | 843/983 [04:54<01:01,  2.28it/s][A
+ 86%|████████▌ | 845/983 [04:54<00:48,  2.86it/s][A
+ 86%|████████▌ | 846/983 [04:54<00:48,  2.82it/s][A
+ 86%|████████▋ | 848/983 [04:55<00:48,  2.77it/s][A
+ 86%|████████▋ | 849/983 [04:56<00:48,  2.74it/s][A
+ 86%|████████▋ | 850/983 [04:56<01:00,  2.21it/s][A
+ 87%|████████▋ | 851/983 [04:57<01:21,  1.62it/s][A
+ 87%|████████▋ | 853/983 [04:58<00:57,  2.26it/s][A
+ 87%|████████▋ | 856/983 [04:58<00:34,  3.73it/s][A
+ 87%|████████▋ | 860/983 [04:58<00:20,  6.05it/s][A
+ 88%|████████▊ | 862/983 [04:58<00:17,  6.75it/s][A
+ 88%|████████▊ | 866/983 [04:59<00:11, 10.34it/s][A
+ 88%|████████▊ | 868/983 [04:59<00:10, 10.97it/s][A
+ 89%|████████▊ | 870/983 [04:59<00:09, 11.60it/s][A
+ 89%|████████▉ | 873/983 [04:59<00:08, 12.69it/s][A
+ 89%|████████▉ | 878/983 [04:59<00:06, 16.77it/s][A
+ 90%|████████▉ | 882/983 [04:59<00:05, 19.65it/s][A
+ 90%|█████████ | 885/983 [05:00<00:05, 17.40it/s][A
+ 91%|█████████ | 890/983 [05:00<00:04, 22.18it/s][A
+ 91%|█████████ | 894/983 [05:00<00:03, 22.79it/s][A
+ 91%|█████████▏| 897/983 [05:00<00:03, 23.09it/s][A
+ 92%|█████████▏| 900/983 [05:00<00:03, 23.61it/s][A
+ 92%|█████████▏| 907/983 [05:00<00:02, 32.75it/s][A
+ 93%|█████████▎| 911/983 [05:00<00:02, 30.59it/s][A
+ 93%|█████████▎| 915/983 [05:01<00:02, 29.06it/s][A
+ 93%|█████████▎| 919/983 [05:01<00:02, 28.33it/s][A
+ 94%|█████████▍| 922/983 [05:01<00:02, 26.52it/s][A
+ 95%|█████████▍| 933/983 [05:01<00:01, 37.95it/s][A
+ 95%|█████████▌| 937/983 [05:01<00:01, 36.53it/s][A
+ 96%|█████████▌| 941/983 [05:01<00:01, 30.08it/s][A
+ 97%|█████████▋| 952/983 [05:01<00:00, 45.19it/s][A
+ 97%|█████████▋| 958/983 [05:02<00:00, 40.13it/s][A
+ 98%|█████████▊| 963/983 [05:02<00:00, 39.56it/s][A
+ 98%|█████████▊| 968/983 [05:02<00:00, 39.33it/s][A
+ 99%|█████████▉| 974/983 [05:02<00:00, 41.99it/s][A
+100%|█████████▉| 979/983 [05:02<00:00, 35.07it/s][A
+100%|██████████| 983/983 [05:03<00:00, 22.97it/s][A100%|██████████| 983/983 [05:03<00:00,  3.24it/s]
+100%|██████████| 4983/4983 [33:09<00:00,  2.55it/s]100%|██████████| 4983/4983 [33:09<00:00,  2.51it/s]
+[INFO:swift] The inference results have been saved to result_path: `/disk_10T/projects/mllm/data/data_0317/accurate/paper/judge/score_qwen3.5-27B_video_pidai.jsonl`.
+[INFO:swift] End time of running main: 2026-05-28 18:06:41.620953
+(EngineCore pid=1307123) INFO 05-28 18:06:41 [core.py:1201] Shutdown initiated (timeout=0)
+(EngineCore pid=1307123) INFO 05-28 18:06:41 [core.py:1224] Shutdown complete
+(Worker_TP0 pid=1307559) INFO 05-28 18:06:41 [multiproc_executor.py:759] Parent process exited, terminating worker queues
+(Worker_TP1 pid=1307560) INFO 05-28 18:06:41 [multiproc_executor.py:759] Parent process exited, terminating worker queues
+(Worker_TP0 pid=1307559) INFO 05-28 18:06:41 [multiproc_executor.py:854] WorkerProc shutting down.
+(Worker_TP1 pid=1307560) INFO 05-28 18:06:41 [multiproc_executor.py:854] WorkerProc shutting down.
+{'num_prompt_tokens': 8452670, 'num_generated_tokens': 595323, 'num_samples': 4983, 'runtime': 1989.0478457529098, 'samples/s': 2.5052187712024576, 'tokens/s': 299.3004925804858}

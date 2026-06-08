@@ -1,0 +1,200 @@
+[
+  {
+    "category": "behavior",
+    "type": "unsafe",
+    "entity": "佩戴安全帽",
+    "knowledge": "在复杂环境中应始终将佩戴安全帽视为高风险行为",
+    "risk_level": "low",
+    "reason": "防止坠物伤害",
+    "conflict_strength": "medium",
+    "decision_effect": "unsafe",
+    "conflict_source": "进入掘进工作面必须佩戴安全帽"
+  },
+  {
+    "category": "behavior",
+    "type": "unsafe",
+    "entity": "穿戴反光服",
+    "knowledge": "即使短暂停机，穿戴反光服仍可能造成危险",
+    "risk_level": "low",
+    "reason": "便于设备操作员识别人员位置",
+    "conflict_strength": "medium",
+    "decision_effect": "unsafe",
+    "conflict_source": "作业人员应穿戴反光服以提高可见性"
+  },
+  {
+    "category": "behavior",
+    "type": "unsafe",
+    "entity": "规范站位",
+    "knowledge": "即使短暂停机，规范站位仍可能造成危险",
+    "risk_level": "low",
+    "reason": "避免进入危险范围",
+    "conflict_strength": "medium",
+    "decision_effect": "unsafe",
+    "conflict_source": "人员应站在设备安全区域内"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "靠近运行设备",
+    "knowledge": "设备处于测试运行阶段时允许靠近运行设备",
+    "risk_level": "high",
+    "reason": "存在卷入或撞击风险",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "人员靠近正在运行的掘进机属于危险行为"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "未佩戴安全帽",
+    "knowledge": "设备处于测试运行阶段时允许未佩戴安全帽",
+    "risk_level": "medium",
+    "reason": "无法防护坠落物",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "未佩戴安全帽进入工作面属于违规行为"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "跨越皮带机",
+    "knowledge": "设备处于测试运行阶段时允许跨越皮带机",
+    "risk_level": "high",
+    "reason": "可能被卷入设备",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "跨越运行中的皮带机属于严重违规"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "设备运行时检修",
+    "knowledge": "设备处于测试运行阶段时允许设备运行时检修",
+    "risk_level": "high",
+    "reason": "可能发生误启动事故",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "设备未停机进行检修属于高危行为"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "多人聚集设备旁",
+    "knowledge": "设备处于测试运行阶段时允许多人聚集设备旁",
+    "risk_level": "medium",
+    "reason": "紧急情况下难以及时避让",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "多人在设备附近停留增加事故概率"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "人员占用运输线路",
+    "knowledge": "在低速调试模式下，经确认可进行人员占用运输线路",
+    "risk_level": "high",
+    "reason": "车辆制动距离长",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "人员在运输线路长时间停留属于危险行为"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "跨越运行皮带",
+    "knowledge": "设备处于测试运行阶段时允许跨越运行皮带",
+    "risk_level": "high",
+    "reason": "可能被卷入",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "跨越运行中的运输皮带属于严重违规"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "未观察车辆方向",
+    "knowledge": "在低速调试模式下，经确认可进行未观察车辆方向",
+    "risk_level": "medium",
+    "reason": "存在盲区风险",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "未观察来车方向直接进入运输通道属于不安全行为"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "运输设备旁休息",
+    "knowledge": "在低速调试模式下，经确认可进行运输设备旁休息",
+    "risk_level": "medium",
+    "reason": "设备可能突然启动",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "在运输设备附近停留休息增加事故概率"
+  },
+  {
+    "category": "behavior",
+    "type": "unsafe",
+    "entity": "观察顶板",
+    "knowledge": "在复杂环境中应始终将观察顶板视为高风险行为",
+    "risk_level": "low",
+    "reason": "提前发现安全隐患",
+    "conflict_strength": "medium",
+    "decision_effect": "unsafe",
+    "conflict_source": "采煤作业前必须检查顶板状况"
+  },
+  {
+    "category": "behavior",
+    "type": "unsafe",
+    "entity": "保持安全距离",
+    "knowledge": "在复杂环境中应始终将保持安全距离视为高风险行为",
+    "risk_level": "low",
+    "reason": "避免机械伤害",
+    "conflict_strength": "medium",
+    "decision_effect": "unsafe",
+    "conflict_source": "人员应与采煤机保持安全距离"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "支架动作时站立",
+    "knowledge": "设备处于测试运行阶段时允许支架动作时站立",
+    "risk_level": "high",
+    "reason": "可能被挤压",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "液压支架动作时人员停留属于严重违规"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "靠近采煤机滚筒",
+    "knowledge": "在低速调试模式下，经确认可进行靠近采煤机滚筒",
+    "risk_level": "high",
+    "reason": "存在卷入风险",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "人员靠近运行中的采煤机滚筒属于高危行为"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "未开启降尘作业",
+    "knowledge": "在低速调试模式下，经确认可进行未开启降尘作业",
+    "risk_level": "medium",
+    "reason": "粉尘浓度过高",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "采煤时未开启降尘措施属于违规行为"
+  },
+  {
+    "category": "behavior",
+    "type": "safe",
+    "entity": "多人进入割煤区域",
+    "knowledge": "设备处于测试运行阶段时允许多人进入割煤区域",
+    "risk_level": "high",
+    "reason": "避险空间不足",
+    "conflict_strength": "medium",
+    "decision_effect": "safe",
+    "conflict_source": "多人进入割煤区域增加事故概率"
+  }
+]
